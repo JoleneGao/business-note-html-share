@@ -1,0 +1,955 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>光学眼镜商笔内容教程</title>
+  <style>
+    :root {
+      --ink:#18201e; --muted:#5d6864; --line:#dfe6e2; --paper:#fbfbf7;
+      --soft:#f0f6f3; --warm:#fff0dc; --green:#1e6b5f; --amber:#9a6230; --blue:#435f79;
+    }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",Arial,sans-serif; color:var(--ink); background:var(--paper); line-height:1.64; overflow-x:hidden; }
+    header, main, section, .wrap, .band, .grid, .panel { min-width:0; max-width:100%; }
+    h1,h2,h3,h4,p,a,dd,li,figcaption span { overflow-wrap:anywhere; word-break:break-word; }
+    a { color:var(--green); text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    header { padding:56px 24px 30px; background:linear-gradient(135deg,#f6fbf7 0%,#fff1df 46%,#f4f0e7 100%); border-bottom:1px solid var(--line); }
+    .wrap { max-width:1180px; margin:0 auto; }
+    .eyebrow { color:var(--amber); font-weight:760; margin:0 0 10px; }
+    h1 { margin:0; font-size:40px; line-height:1.14; letter-spacing:0; max-width:1080px; }
+    .lead { max-width:860px; margin:16px 0 0; color:#40514d; font-size:18px; }
+    nav { display:flex; gap:10px; flex-wrap:wrap; margin-top:26px; }
+    nav a { border:1px solid rgba(30,107,95,.35); border-radius:999px; padding:8px 14px; background:rgba(255,255,255,.78); color:#20584f; font-weight:720; }
+    main { padding:36px 24px 72px; }
+    section.band { margin:0 auto 44px; max-width:1180px; }
+    .section-head { display:flex; gap:22px; justify-content:space-between; align-items:end; margin-bottom:18px; border-bottom:1px solid var(--line); padding-bottom:12px; }
+    .section-head h2 { margin:0; font-size:27px; letter-spacing:0; }
+    .section-head p { margin:0; color:var(--muted); max-width:660px; }
+    .grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; }
+    .panel { background:#fff; border:1px solid var(--line); border-radius:8px; padding:20px; min-width:0; box-shadow:0 10px 24px rgba(37,53,49,.04); }
+    .panel h3 { margin:0 0 10px; font-size:20px; letter-spacing:0; }
+    .panel h4 { margin:16px 0 8px; font-size:15px; color:#263b36; }
+    .panel p { margin:0 0 10px; color:#40504d; }
+    dl { margin:0; display:grid; gap:9px; }
+    dl div { display:grid; grid-template-columns:106px 1fr; gap:10px; }
+    dt { color:var(--blue); font-weight:760; }
+    dd { margin:0; color:#40504d; min-width:0; }
+    .example-links { display:grid; gap:8px; }
+    .example-links a { display:block; padding:9px 11px; border-left:3px solid var(--green); background:#f0f7f4; border-radius:6px; color:#214f48; }
+    .points { grid-template-columns:repeat(2,minmax(0,1fr)); }
+    .point-panel h3 { color:#8a5730; }
+    .image-section { border-top:1px solid var(--line); padding:26px 0; }
+    .image-copy { max-width:930px; margin-bottom:14px; }
+    .image-copy h3 { margin:0 0 8px; font-size:22px; }
+    .image-copy .fit { margin:0 0 8px; color:#3f504d; }
+    .image-copy ul { margin:0; padding-left:20px; color:#40504d; }
+    .image-grid { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:12px; }
+    .image-example { margin:0; background:#fff; border:1px solid var(--line); border-radius:8px; overflow:hidden; min-width:0; }
+    .image-frame { display:block; aspect-ratio:3/4; background:#eef4f1; overflow:hidden; }
+    .image-frame img { width:100%; height:100%; object-fit:cover; display:block; }
+    figcaption { padding:10px; display:grid; gap:5px; font-size:13px; line-height:1.45; color:#53615e; }
+    figcaption strong { color:#17201f; }
+    figcaption a { font-weight:720; }
+    footer { border-top:1px solid var(--line); padding:22px 24px 36px; color:var(--muted); }
+    @media (max-width:900px) {
+      h1 { font-size:32px; line-height:1.16; }
+      header { padding:44px 24px 26px; }
+      .lead { font-size:17px; }
+      .section-head { display:block; }
+      .section-head p { margin-top:8px; }
+      .grid,.points { grid-template-columns:1fr; }
+      .panel { padding:18px; }
+      .image-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+      dl div { grid-template-columns:1fr; gap:2px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <p class="eyebrow">光学眼镜商笔内容教程</p>
+      <h1>把脸型、镜框风格和配镜信任讲成用户能马上判断的购买理由</h1>
+      <p class="lead">光学眼镜不是只卖“好看”。标题要让用户判断这副镜框适不适合自己的脸型、肤色、度数和日常场景；封面要把上脸比例、材质细节、包装单据和选款逻辑拍清楚。</p>
+      <nav>
+        <a href="#title-tricks">通用标题技巧</a>
+        <a href="#title-cutins">不同切入点标题教程</a>
+        <a href="#selling-buying">不同卖点买点</a>
+        <a href="#image-guide">商品图拍摄形式教程</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="band" id="title-tricks">
+      <div class="section-head"><h2>通用标题技巧</h2><p>光学眼镜标题要先帮用户筛选：我的脸型能不能戴、素颜好不好看、度数能不能配、价格和镜片是否靠谱。</p></div>
+      <div class="grid">
+        <article class="panel">
+          <h3>先写脸型筛选词</h3>
+          <p>把方圆脸、菱形脸、长中庭、大脸、低鼻梁、颧骨凸写在标题前半句。</p>
+          <dl>
+            <div><dt>适合卖点</dt><dd>加宽镜框、猫眼框、书呆子框、细框金属、半框、低鼻梁友好款。</dd></div>
+            <div><dt>为什么管用</dt><dd>眼镜是强试戴品，用户第一秒先判断这副镜框是不是自己的脸能驾驭。</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/69035e450000000003013a60" target="_blank" rel="noopener noreferrer">猫眼栗子金💫秋冬方圆脸素颜眼镜🤎超显白</a><a href="https://www.xiaohongshu.com/explore/6943a34a000000001b0206fc" target="_blank" rel="noopener noreferrer">专治菱形脸各种不流畅🥹细框金属就是神</a><a href="https://www.xiaohongshu.com/explore/69493740000000001e008fcd" target="_blank" rel="noopener noreferrer">ho说长中庭戴加大4mm书呆👓会上瘾是真的！！！</a><a href="https://www.xiaohongshu.com/explore/68ae9d56000000001c00b7dc" target="_blank" rel="noopener noreferrer">👓｜方圆脸 眼镜怎么选！</a><a href="https://www.xiaohongshu.com/explore/69227f1f000000001b02229c" target="_blank" rel="noopener noreferrer">专治菱形脸各种不流畅🥹➕宽4mm➕高2mm书呆框</a></div>
+        </article>
+        
+
+        <article class="panel">
+          <h3>颜色要接气色结果</h3>
+          <p>冷茶棕、椰子灰、奶咖、咖棕后面接显白、温柔、素颜不垮、黄黑皮友好。</p>
+          <dl>
+            <div><dt>适合卖点</dt><dd>日常素颜镜、早八镜框、淡框、透明框、茶棕/玳瑁/奶咖色。</dd></div>
+            <div><dt>为什么管用</dt><dd>用户不是为了颜色本身买单，而是为了戴上后脸色更干净、更好看。</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/65dad4d2000000000b0210f3" target="_blank" rel="noopener noreferrer">黄黑皮方圆脸低鼻梁👃冷茶棕素颜眼镜巨显白</a><a href="https://www.xiaohongshu.com/explore/65f8fe3000000000120340db" target="_blank" rel="noopener noreferrer">小红书时尚春上新|早八冷茶棕素颜眼镜框🐻</a><a href="https://www.xiaohongshu.com/explore/68cc1e510000000013011ece" target="_blank" rel="noopener noreferrer">美拉德色系🤎复古氛围感咖棕‼️显白绝绝子</a><a href="https://www.xiaohongshu.com/explore/68a9b138000000001b03278c" target="_blank" rel="noopener noreferrer">方圆脸天菜！复古冷茶棕🐻显白显瘦素颜眼镜</a><a href="https://www.xiaohongshu.com/explore/68ede6fb000000000300d8fe" target="_blank" rel="noopener noreferrer">奶咖色泰高级啦❗️方圆脸本命眼镜👓超显白！</a></div>
+        </article>
+        
+
+        <article class="panel">
+          <h3>风格词后面要有镜型证据</h3>
+          <p>高智感写韩版/细框，书呆子写圆框/大框，猫眼写上扬轮廓，老钱感写金丝/玳瑁/茶片。</p>
+          <dl>
+            <div><dt>适合卖点</dt><dd>风格型镜框、穿搭型眼镜、同款、复古款、韩系日系款。</dd></div>
+            <div><dt>为什么管用</dt><dd>风格词容易空，镜型证据能让用户马上知道这副眼镜长什么样、适合什么穿搭。</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/6974d1fd0000000022031a1b" target="_blank" rel="noopener noreferrer">谁能拒绝豹纹➕金链双buff 组合猫眼眼镜呀！</a><a href="https://www.xiaohongshu.com/explore/6936d781000000001e033c03" target="_blank" rel="noopener noreferrer">贵替书呆子·文艺藏于细节</a><a href="https://www.xiaohongshu.com/explore/6964b3ec0000000022039811" target="_blank" rel="noopener noreferrer">暴击！豹纹猫眼镜框的高级感谁懂啊！</a><a href="https://www.xiaohongshu.com/explore/69a11340000000002202060c" target="_blank" rel="noopener noreferrer">温柔住！早春拿捏清冷感</a><a href="https://www.xiaohongshu.com/explore/699ed329000000002202f657" target="_blank" rel="noopener noreferrer">不允许任何人忤逆你🫷坠好的半框星星书呆👓</a></div>
+        </article>
+        
+
+        <article class="panel">
+          <h3>用“人生眼镜/终于买到”表达试错后命中</h3>
+          <p>写终于买到人生素颜镜、人生眼镜 top1、谁戴谁好看，但要配合具体脸型或场景。</p>
+          <dl>
+            <div><dt>适合卖点</dt><dd>高适配基础款、素颜镜、百搭框、复购款、强推荐款。</dd></div>
+            <div><dt>为什么管用</dt><dd>眼镜用户普遍试错多，这种语气能把“终于找到合适的”情绪讲出来。</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/695f72ef0000000021028f81" target="_blank" rel="noopener noreferrer">啊啊啊！！！终于买到人生素颜镜了！！！</a><a href="https://www.xiaohongshu.com/explore/691d8fa8000000001b0253c5" target="_blank" rel="noopener noreferrer">我的人生眼镜topppppp1️⃣诞生了….</a><a href="https://www.xiaohongshu.com/explore/697b3c35000000002801c277" target="_blank" rel="noopener noreferrer">啊啊啊！！！方圆脸终于买到人生素颜镜👓</a><a href="https://www.xiaohongshu.com/explore/69649e090000000009039894" target="_blank" rel="noopener noreferrer">关于我找到人生眼镜👓这件事ᗜ 𐋣 ᗜ</a><a href="https://www.xiaohongshu.com/explore/696370a00000000022031f21" target="_blank" rel="noopener noreferrer">谁懂啊！终于买到人生素颜眼镜了！！</a></div>
+        </article>
+        
+
+        <article class="panel">
+          <h3>参数数字要写成选择依据</h3>
+          <p>写加大 4mm、150mm 宽度、800 度、1.74、凯米 U2、30 多块时，要说明为什么这个数字重要。</p>
+          <dl>
+            <div><dt>适合卖点</dt><dd>高度数、配镜服务、宽脸尺码、超轻材质、价格优势、镜片加工。</dd></div>
+            <div><dt>为什么管用</dt><dd>数字让标题更可信，但只有接上“不出框、不夹头、便宜又薄”才有购买意义。</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/69493740000000001e008fcd" target="_blank" rel="noopener noreferrer">ho说长中庭戴加大4mm书呆👓会上瘾是真的！！！</a><a href="https://www.xiaohongshu.com/explore/6994358a000000000c0360d5" target="_blank" rel="noopener noreferrer">800高度近视年度真爱镜框👓百搭不挑脸型</a><a href="https://www.xiaohongshu.com/explore/68cffc7c0000000013004e6b" target="_blank" rel="noopener noreferrer">自寄镜框加配凯米u2 1.56镜片💰78</a><a href="https://www.xiaohongshu.com/explore/68a4646c000000001b031900" target="_blank" rel="noopener noreferrer">镜框150mm的半框眼镜就是为了方圆脸设计‼️</a><a href="https://www.xiaohongshu.com/explore/69a2dada000000001b01fe1a" target="_blank" rel="noopener noreferrer">600度近视100散光，1.74凯米u2做好了不出框</a></div>
+        </article>
+        
+
+        <article class="panel">
+          <h3>提问式标题用来做选款教育</h3>
+          <p>用怎么选、到底怎么选、不同脸型适合什么、近视镜怎么选来承接讲解内容。</p>
+          <dl>
+            <div><dt>适合卖点</dt><dd>多款集合、脸型选择、尺码对比、高度数选框、材质选择。</dd></div>
+            <div><dt>为什么管用</dt><dd>当用户不知道选哪副时，问题型标题能把内容变成一篇可保存的选购指南。</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/68ae9d56000000001c00b7dc" target="_blank" rel="noopener noreferrer">👓｜方圆脸 眼镜怎么选！</a><a href="https://www.xiaohongshu.com/explore/6947b3de000000001f005be6" target="_blank" rel="noopener noreferrer">书呆子到底怎么选？！</a><a href="https://www.xiaohongshu.com/explore/68d90b73000000001003d3ce" target="_blank" rel="noopener noreferrer">9704的尺码怎么选？炒鸡🐔火爆的复古眼镜</a><a href="https://www.xiaohongshu.com/explore/69ca1163000000001a027c44" target="_blank" rel="noopener noreferrer">男生镜框材质怎么选，看这篇就够了</a><a href="https://www.xiaohongshu.com/explore/697db164000000000a02a04d" target="_blank" rel="noopener noreferrer">怎么选！超绝素颜近视眼镜框👓谁戴谁好看</a></div>
+        </article>
+        </div>
+    </section>
+    <section class="band" id="title-cutins">
+      <div class="section-head"><h2>不同切入点标题教程</h2><p>同一副镜框可以从脸型、素颜、风格、材质、配镜、价格、同款和选款不同角度切入，但第一句话必须明确。</p></div>
+      <div class="grid">
+        <article class="panel">
+          <h3>脸型适配切入</h3>
+          <dl>
+            <div><dt>适合商家</dt><dd>主打方圆脸、菱形脸、长中庭、大脸、宽脸、低鼻梁、颧骨不流畅等适配问题的镜框。</dd></div>
+            <div><dt>核心公式</dt><dd>脸型/五官问题 + 镜框版型 + 上脸修饰结果</dd></div>
+            <div><dt>标题里要写清楚</dt><dd>写清楚适合什么脸型、宽度/高度是否加大、修饰哪里、戴上显脸小还是更协调。</dd></div>
+            <div><dt>不要这样写</dt><dd>不要只写百搭显脸小，光学眼镜用户最需要先判断“我这个脸型能不能戴”。</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/69035e450000000003013a60" target="_blank" rel="noopener noreferrer">猫眼栗子金💫秋冬方圆脸素颜眼镜🤎超显白</a><a href="https://www.xiaohongshu.com/explore/65dad4d2000000000b0210f3" target="_blank" rel="noopener noreferrer">黄黑皮方圆脸低鼻梁👃冷茶棕素颜眼镜巨显白</a><a href="https://www.xiaohongshu.com/explore/692439c8000000000d03c45d" target="_blank" rel="noopener noreferrer">方圆脸天菜！这副猫眼眼镜框直接拿捏秋冬感</a><a href="https://www.xiaohongshu.com/explore/6943a34a000000001b0206fc" target="_blank" rel="noopener noreferrer">专治菱形脸各种不流畅🥹细框金属就是神</a><a href="https://www.xiaohongshu.com/explore/69493740000000001e008fcd" target="_blank" rel="noopener noreferrer">ho说长中庭戴加大4mm书呆👓会上瘾是真的！！！</a></div>
+        </article>
+        
+
+        <article class="panel">
+          <h3>素颜/早八切入</h3>
+          <dl>
+            <div><dt>适合商家</dt><dd>适合冷茶棕、椰子灰、奶咖、淡框、轻妆感、素颜也能出门的日常镜框。</dd></div>
+            <div><dt>核心公式</dt><dd>素颜/早八场景 + 颜色/镜型 + 气色结果</dd></div>
+            <div><dt>标题里要写清楚</dt><dd>写出不化妆、早八、淡颜、黄黑皮、显白、气色这些真实使用场景。</dd></div>
+            <div><dt>不要这样写</dt><dd>不要只写氛围感，要让用户知道它解决的是素颜没精神、脸色暗、出门没造型的问题。</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/695f72ef0000000021028f81" target="_blank" rel="noopener noreferrer">啊啊啊！！！终于买到人生素颜镜了！！！</a><a href="https://www.xiaohongshu.com/explore/67d103f5000000002903ecd1" target="_blank" rel="noopener noreferrer">征服素颜派的椰子灰镜框很难不入啊‼️</a><a href="https://www.xiaohongshu.com/explore/65f8fe3000000000120340db" target="_blank" rel="noopener noreferrer">小红书时尚春上新|早八冷茶棕素颜眼镜框🐻</a><a href="https://www.xiaohongshu.com/explore/696f9c77000000000b012621" target="_blank" rel="noopener noreferrer">这眼镜会不会太适合淡颜人了！</a><a href="https://www.xiaohongshu.com/explore/699851e700000000150384e7" target="_blank" rel="noopener noreferrer">早八党轻松实现高级感！豹纹猫眼镜框🐆封神</a></div>
+        </article>
+        
+
+        <article class="panel">
+          <h3>风格镜型切入</h3>
+          <dl>
+            <div><dt>适合商家</dt><dd>猫眼、书呆子、玳瑁、金丝、无框、半框、复古、韩系、智性恋、高知感等风格款。</dd></div>
+            <div><dt>核心公式</dt><dd>风格词 + 镜型元素 + 戴上后的气质</dd></div>
+            <div><dt>标题里要写清楚</dt><dd>风格词要落到可见元素，比如豹纹金链、猫眼、书呆子、金属细框、玳瑁棕。</dd></div>
+            <div><dt>不要这样写</dt><dd>不要所有款都写高级感；封面和标题要能一起证明这个风格真的成立。</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/6974d1fd0000000022031a1b" target="_blank" rel="noopener noreferrer">谁能拒绝豹纹➕金链双buff 组合猫眼眼镜呀！</a><a href="https://www.xiaohongshu.com/explore/67866c83000000000b02339c" target="_blank" rel="noopener noreferrer">戴这个被夸韩剧女主！冷茶棕眼镜🐻赢麻了！</a><a href="https://www.xiaohongshu.com/explore/6936d781000000001e033c03" target="_blank" rel="noopener noreferrer">贵替书呆子·文艺藏于细节</a><a href="https://www.xiaohongshu.com/explore/6964b3ec0000000022039811" target="_blank" rel="noopener noreferrer">暴击！豹纹猫眼镜框的高级感谁懂啊！</a><a href="https://www.xiaohongshu.com/explore/6895cbf60000000025018eef" target="_blank" rel="noopener noreferrer">😭买到了今年坠好看的无框眼镜！！！！</a></div>
+        </article>
+        
+
+        <article class="panel">
+          <h3>材质/舒适切入</h3>
+          <dl>
+            <div><dt>适合商家</dt><dd>纯钛、超轻、无框、半框、鼻托、板材、加宽尺寸、久戴不压鼻不夹头的镜框。</dd></div>
+            <div><dt>核心公式</dt><dd>材质/结构 + 佩戴痛点 + 舒适结果</dd></div>
+            <div><dt>标题里要写清楚</dt><dd>能量化就量化，比如轻到没存在感、加大 4mm、150mm 宽度、纯钛、不压鼻梁。</dd></div>
+            <div><dt>不要这样写</dt><dd>不要只说质量好，眼镜的舒适卖点要落到鼻梁、太阳穴、重量、镜腿和宽度。</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/6899a648000000002302625d" target="_blank" rel="noopener noreferrer">用运费险邀请大家来试试我们的纯钛镜框</a><a href="https://www.xiaohongshu.com/explore/688b60f3000000000403c222" target="_blank" rel="noopener noreferrer">👓轻到没存在感！张元英同款清冷感眼镜来啦</a><a href="https://www.xiaohongshu.com/explore/69227f1f000000001b02229c" target="_blank" rel="noopener noreferrer">专治菱形脸各种不流畅🥹➕宽4mm➕高2mm书呆框</a><a href="https://www.xiaohongshu.com/explore/6972d854000000002102add4" target="_blank" rel="noopener noreferrer">我们做了一副大脸男生也不会夹头的纯钛眼镜</a><a href="https://www.xiaohongshu.com/explore/68a4646c000000001b031900" target="_blank" rel="noopener noreferrer">镜框150mm的半框眼镜就是为了方圆脸设计‼️</a></div>
+        </article>
+        
+
+        <article class="panel">
+          <h3>高度数/配镜切入</h3>
+          <dl>
+            <div><dt>适合商家</dt><dd>高度近视、小瞳距、小框、可配度数、镜片折射率、凯米/蔡司等配镜服务。</dd></div>
+            <div><dt>核心公式</dt><dd>度数/配镜问题 + 框型或镜片方案 + 不出框/不厚/好看</dd></div>
+            <div><dt>标题里要写清楚</dt><dd>写度数、散光、折射率、镜片品牌、是否不出框、是否能兼顾好看和舒适。</dd></div>
+            <div><dt>不要这样写</dt><dd>不要只写可配度数，高度数用户需要看到镜片厚度、框型尺寸和真实配镜结果。</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/6994358a000000000c0360d5" target="_blank" rel="noopener noreferrer">800高度近视年度真爱镜框👓百搭不挑脸型</a><a href="https://www.xiaohongshu.com/explore/69e9fb1f0000000019032403" target="_blank" rel="noopener noreferrer">高度数小框合集5.0🧺入坑又好看又舒适眼镜</a><a href="https://www.xiaohongshu.com/explore/68cffc7c0000000013004e6b" target="_blank" rel="noopener noreferrer">自寄镜框加配凯米u2 1.56镜片💰78</a><a href="https://www.xiaohongshu.com/explore/6890a8e90000000023022a0d" target="_blank" rel="noopener noreferrer">方圆脸天菜👓！客定825度1.74折射分享～</a><a href="https://www.xiaohongshu.com/explore/69a2dada000000001b01fe1a" target="_blank" rel="noopener noreferrer">600度近视100散光，1.74凯米u2做好了不出框</a></div>
+        </article>
+        
+
+        <article class="panel">
+          <h3>价格/平替切入</h3>
+          <dl>
+            <div><dt>适合商家</dt><dd>低价镜框、贵替/平替、寄框配镜、镜片加工、学生党或预算敏感人群。</dd></div>
+            <div><dt>核心公式</dt><dd>价格/对标对象 + 得到的镜框或镜片结果 + 值得入手的理由</dd></div>
+            <div><dt>标题里要写清楚</dt><dd>价格后面要接镜框风格、镜片品牌、折射率、包装或质感，不要只有便宜。</dd></div>
+            <div><dt>不要这样写</dt><dd>不要让低价显得廉价，光学眼镜尤其要补足参数和质感证据。</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/6975b4240000000021028216" target="_blank" rel="noopener noreferrer">38💰啊啊啊！！ins风高智感韩版miu系眼镜</a><a href="https://www.xiaohongshu.com/explore/69ca2131000000001a033d16" target="_blank" rel="noopener noreferrer">36💰啊啊啊！！ins风高智感韩版miu系眼镜</a><a href="https://www.xiaohongshu.com/explore/69549d19000000002102a65c" target="_blank" rel="noopener noreferrer">15w人都在看的素颜神器｜30➕💰的栗子棕镜框</a><a href="https://www.xiaohongshu.com/explore/68cffc7c0000000013004e6b" target="_blank" rel="noopener noreferrer">自寄镜框加配凯米u2 1.56镜片💰78</a><a href="https://www.xiaohongshu.com/explore/68ce3d0c00000000120160f3" target="_blank" rel="noopener noreferrer">凯米1.74只要218❗还在买大几百的杂牌吗</a></div>
+        </article>
+        
+
+        <article class="panel">
+          <h3>同款/影视参考切入</h3>
+          <dl>
+            <div><dt>适合商家</dt><dd>明星同款、韩剧女主、欧阳娜娜/张元英/Somi 等参考、影视角色风格款。</dd></div>
+            <div><dt>核心公式</dt><dd>同款/参考人物 + 镜框元素 + 普通人上脸结果</dd></div>
+            <div><dt>标题里要写清楚</dt><dd>同款只是吸引点，还要补充适合什么脸型、什么风格、普通人戴会不会突兀。</dd></div>
+            <div><dt>不要这样写</dt><dd>不要只放同款名字，用户最后还是要判断自己戴上是否好看。</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/67866c83000000000b02339c" target="_blank" rel="noopener noreferrer">戴这个被夸韩剧女主！冷茶棕眼镜🐻赢麻了！</a><a href="https://www.xiaohongshu.com/explore/687f5536000000000b01d942" target="_blank" rel="noopener noreferrer">啊啊啊！欧阳娜娜同款眼镜被我找到了❗️</a><a href="https://www.xiaohongshu.com/explore/688b60f3000000000403c222" target="_blank" rel="noopener noreferrer">👓轻到没存在感！张元英同款清冷感眼镜来啦</a><a href="https://www.xiaohongshu.com/explore/695febbd000000000a03347c" target="_blank" rel="noopener noreferrer">被欧阳娜娜种草的眼镜🤓也太好看了啊啊啊</a><a href="https://www.xiaohongshu.com/explore/697c559e000000002103eb5f" target="_blank" rel="noopener noreferrer">糟糕！这把整上明星同款的纯钛镜框了</a></div>
+        </article>
+        
+
+        <article class="panel">
+          <h3>合集/选款切入</h3>
+          <dl>
+            <div><dt>适合商家</dt><dd>多款镜框、不同尺码、不同脸型、门店/货盘选款、眼镜分享型内容。</dd></div>
+            <div><dt>核心公式</dt><dd>人群/问题 + 多款集合 + 怎么选</dd></div>
+            <div><dt>标题里要写清楚</dt><dd>合集要告诉用户按什么维度选：脸型、尺码、度数、风格、颜色或预算。</dd></div>
+            <div><dt>不要这样写</dt><dd>不要只写眼镜分享，集合类标题一定要给出选择标准。</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/68ae9d56000000001c00b7dc" target="_blank" rel="noopener noreferrer">👓｜方圆脸 眼镜怎么选！</a><a href="https://www.xiaohongshu.com/explore/6947b3de000000001f005be6" target="_blank" rel="noopener noreferrer">书呆子到底怎么选？！</a><a href="https://www.xiaohongshu.com/explore/69995f6d000000000a02ab18" target="_blank" rel="noopener noreferrer">太阳穴凹颧骨凸？修饰脸型的镜框大合集！</a><a href="https://www.xiaohongshu.com/explore/69a5c261000000001503a189" target="_blank" rel="noopener noreferrer">眼镜合集｜不同尺码的银框眼镜分享</a><a href="https://www.xiaohongshu.com/explore/68d90b73000000001003d3ce" target="_blank" rel="noopener noreferrer">9704的尺码怎么选？炒鸡🐔火爆的复古眼镜</a></div>
+        </article>
+        </div>
+    </section>
+    <section class="band" id="selling-buying">
+      <div class="section-head"><h2>不同卖点买点</h2><p>卖点是镜型、颜色、材质、镜片和服务；买点是用户在脸型焦虑、素颜没精神、高度数难配、网配不放心时为什么需要它。</p></div>
+      <div class="grid points">
+        <article class="panel point-panel">
+          <h3>脸型修饰版型</h3>
+          <dl>
+            <div><dt>买点</dt><dd>用户怕眼镜显脸宽、暴露颧骨、拉长中庭或压低鼻梁，需要先看到上脸比例。</dd></div>
+            <div><dt>适合人群</dt><dd>方圆脸、菱形脸、长中庭、大脸、低鼻梁、颧骨明显的人。</dd></div>
+            <div><dt>标题怎么写</dt><dd>把脸型放在标题前面，再接镜框宽度、猫眼上扬、细框金属、遮颧骨、显脸小等结果。</dd></div>
+            <div><dt>内容怎么证明</dt><dd>拍正脸、侧脸、同脸型试戴、多框对比和尺寸标注，别只放单副静物。</dd></div>
+            <div><dt>可复用表达</dt><dd>方圆脸天菜 / 专治菱形脸 / 长中庭适合 / 大脸星人狂喜 / 低鼻梁友好</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/69035e450000000003013a60" target="_blank" rel="noopener noreferrer">猫眼栗子金💫秋冬方圆脸素颜眼镜🤎超显白</a><a href="https://www.xiaohongshu.com/explore/65dad4d2000000000b0210f3" target="_blank" rel="noopener noreferrer">黄黑皮方圆脸低鼻梁👃冷茶棕素颜眼镜巨显白</a><a href="https://www.xiaohongshu.com/explore/6943a34a000000001b0206fc" target="_blank" rel="noopener noreferrer">专治菱形脸各种不流畅🥹细框金属就是神</a><a href="https://www.xiaohongshu.com/explore/69493740000000001e008fcd" target="_blank" rel="noopener noreferrer">ho说长中庭戴加大4mm书呆👓会上瘾是真的！！！</a><a href="https://www.xiaohongshu.com/explore/69995f6d000000000a02ab18" target="_blank" rel="noopener noreferrer">太阳穴凹颧骨凸？修饰脸型的镜框大合集！</a></div>
+        </article>
+        
+
+        <article class="panel point-panel">
+          <h3>素颜显气色颜色</h3>
+          <dl>
+            <div><dt>买点</dt><dd>用户想不化妆也有精神，早八、通勤、上课、见人时不显脸色暗沉。</dd></div>
+            <div><dt>适合人群</dt><dd>素颜党、早八党、淡颜、黄黑皮、喜欢低调日常款的人。</dd></div>
+            <div><dt>标题怎么写</dt><dd>颜色名后面接显白、温柔、清冷、素颜不垮、气色变好，不要只写颜色。</dd></div>
+            <div><dt>内容怎么证明</dt><dd>真人素颜或淡妆上脸，尽量在自然光下拍，让镜框颜色和肤色关系看清楚。</dd></div>
+            <div><dt>可复用表达</dt><dd>冷茶棕 / 奶咖色 / 椰子灰 / 早八素颜镜 / 显白显气色</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/65dad4d2000000000b0210f3" target="_blank" rel="noopener noreferrer">黄黑皮方圆脸低鼻梁👃冷茶棕素颜眼镜巨显白</a><a href="https://www.xiaohongshu.com/explore/67d103f5000000002903ecd1" target="_blank" rel="noopener noreferrer">征服素颜派的椰子灰镜框很难不入啊‼️</a><a href="https://www.xiaohongshu.com/explore/65f8fe3000000000120340db" target="_blank" rel="noopener noreferrer">小红书时尚春上新|早八冷茶棕素颜眼镜框🐻</a><a href="https://www.xiaohongshu.com/explore/68cc1e510000000013011ece" target="_blank" rel="noopener noreferrer">美拉德色系🤎复古氛围感咖棕‼️显白绝绝子</a><a href="https://www.xiaohongshu.com/explore/68ede6fb000000000300d8fe" target="_blank" rel="noopener noreferrer">奶咖色泰高级啦❗️方圆脸本命眼镜👓超显白！</a></div>
+        </article>
+        
+
+        <article class="panel point-panel">
+          <h3>风格镜型设计</h3>
+          <dl>
+            <div><dt>买点</dt><dd>用户希望一副眼镜能改变穿搭气质，不只是看清楚，还要有韩系、复古、智性或猫眼感。</dd></div>
+            <div><dt>适合人群</dt><dd>想提升穿搭完成度、喜欢同款和风格标签、经常拍照出片的人。</dd></div>
+            <div><dt>标题怎么写</dt><dd>风格词必须带镜型证据，例如猫眼、书呆子、玳瑁、金丝、半框、无框、豹纹金链。</dd></div>
+            <div><dt>内容怎么证明</dt><dd>上脸图要搭配妆发和服装，平铺图补充镜腿、框型、颜色和质感。</dd></div>
+            <div><dt>可复用表达</dt><dd>高智感 / 书呆子 / 猫眼封神 / 韩系氛围 / 复古玳瑁 / 智性恋天菜</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/6974d1fd0000000022031a1b" target="_blank" rel="noopener noreferrer">谁能拒绝豹纹➕金链双buff 组合猫眼眼镜呀！</a><a href="https://www.xiaohongshu.com/explore/6936d781000000001e033c03" target="_blank" rel="noopener noreferrer">贵替书呆子·文艺藏于细节</a><a href="https://www.xiaohongshu.com/explore/6964b3ec0000000022039811" target="_blank" rel="noopener noreferrer">暴击！豹纹猫眼镜框的高级感谁懂啊！</a><a href="https://www.xiaohongshu.com/explore/6895cbf60000000025018eef" target="_blank" rel="noopener noreferrer">😭买到了今年坠好看的无框眼镜！！！！</a><a href="https://www.xiaohongshu.com/explore/699ed329000000002202f657" target="_blank" rel="noopener noreferrer">不允许任何人忤逆你🫷坠好的半框星星书呆👓</a></div>
+        </article>
+        
+
+        <article class="panel point-panel">
+          <h3>轻量材质和佩戴舒适</h3>
+          <dl>
+            <div><dt>买点</dt><dd>眼镜再好看，夹太阳穴、压鼻梁、太重、滑落都会被放弃，舒适度决定复购。</dd></div>
+            <div><dt>适合人群</dt><dd>需要长时间戴眼镜、鼻梁低、头围偏大、对重量敏感、上课通勤全天佩戴的人。</dd></div>
+            <div><dt>标题怎么写</dt><dd>把纯钛、超轻、无框、鼻托、不卡头、不压鼻、镜框宽度写成用户能感知的舒适结果。</dd></div>
+            <div><dt>内容怎么证明</dt><dd>拍镜腿开合、鼻托近景、侧面佩戴、重量/宽度标注和长时间佩戴反馈。</dd></div>
+            <div><dt>可复用表达</dt><dd>纯钛 / 超轻 / 不压鼻 / 不夹太阳穴 / 加大4mm / 150mm宽度</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/6899a648000000002302625d" target="_blank" rel="noopener noreferrer">用运费险邀请大家来试试我们的纯钛镜框</a><a href="https://www.xiaohongshu.com/explore/688b60f3000000000403c222" target="_blank" rel="noopener noreferrer">👓轻到没存在感！张元英同款清冷感眼镜来啦</a><a href="https://www.xiaohongshu.com/explore/6972d854000000002102add4" target="_blank" rel="noopener noreferrer">我们做了一副大脸男生也不会夹头的纯钛眼镜</a><a href="https://www.xiaohongshu.com/explore/68a4646c000000001b031900" target="_blank" rel="noopener noreferrer">镜框150mm的半框眼镜就是为了方圆脸设计‼️</a><a href="https://www.xiaohongshu.com/explore/68b52962000000001d0021a2" target="_blank" rel="noopener noreferrer">不压鼻梁的无鼻托眼镜来了！</a></div>
+        </article>
+        
+
+        <article class="panel point-panel">
+          <h3>高度数和镜片方案</h3>
+          <dl>
+            <div><dt>买点</dt><dd>高度近视用户最怕镜片厚、眼睛变小、镜片出框、框型不好看，还担心网配踩雷。</dd></div>
+            <div><dt>适合人群</dt><dd>600 度以上、散光、小瞳距、高度数也想戴好看镜框的人。</dd></div>
+            <div><dt>标题怎么写</dt><dd>写清度数、折射率、镜片品牌和结果，比如 1.74 不出框、凯米 U2、800 度也百搭。</dd></div>
+            <div><dt>内容怎么证明</dt><dd>拍配镜单、镜片厚度侧面、成品上脸、镜盒开箱和客服备注，让结果可信。</dd></div>
+            <div><dt>可复用表达</dt><dd>高度数小框 / 1.74不出框 / 凯米U2 / 配度数也好看 / 775度安全下车</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/6994358a000000000c0360d5" target="_blank" rel="noopener noreferrer">800高度近视年度真爱镜框👓百搭不挑脸型</a><a href="https://www.xiaohongshu.com/explore/69e9fb1f0000000019032403" target="_blank" rel="noopener noreferrer">高度数小框合集5.0🧺入坑又好看又舒适眼镜</a><a href="https://www.xiaohongshu.com/explore/68cffc7c0000000013004e6b" target="_blank" rel="noopener noreferrer">自寄镜框加配凯米u2 1.56镜片💰78</a><a href="https://www.xiaohongshu.com/explore/6890a8e90000000023022a0d" target="_blank" rel="noopener noreferrer">方圆脸天菜👓！客定825度1.74折射分享～</a><a href="https://www.xiaohongshu.com/explore/69a2dada000000001b01fe1a" target="_blank" rel="noopener noreferrer">600度近视100散光，1.74凯米u2做好了不出框</a></div>
+        </article>
+        
+
+        <article class="panel point-panel">
+          <h3>镜盒包装和下单信任</h3>
+          <dl>
+            <div><dt>买点</dt><dd>眼镜有度数和加工环节，用户会担心到手不对、镜片不真、包装廉价、网配不靠谱。</dd></div>
+            <div><dt>适合人群</dt><dd>线上配镜、寄框加工、客定款、镜片品牌有优势、需要建立信任的商家。</dd></div>
+            <div><dt>标题怎么写</dt><dd>把客定、配镜单、镜片品牌、包装、售后和价格放在一起讲，降低用户顾虑。</dd></div>
+            <div><dt>内容怎么证明</dt><dd>拍镜盒、包装、加工单、镜片袋、发货单、细节标签，不要只拍美图。</dd></div>
+            <div><dt>可复用表达</dt><dd>客定款 / 配镜单 / 镜片袋 / 安全下车 / 加工配镜 / 包装质感</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/698e889e000000000d009541" target="_blank" rel="noopener noreferrer">可露丽甜甜圈🍩圆框眼镜👓减龄韩系好百搭</a><a href="https://www.xiaohongshu.com/explore/68cffc7c0000000013004e6b" target="_blank" rel="noopener noreferrer">自寄镜框加配凯米u2 1.56镜片💰78</a><a href="https://www.xiaohongshu.com/explore/67a73d8b0000000017038f15" target="_blank" rel="noopener noreferrer">客订款高度数专属！复古小金框👓</a><a href="https://www.xiaohongshu.com/explore/695a1612000000001e02b2c0" target="_blank" rel="noopener noreferrer">网上配镜｜幼态猫眼🐈*775度加散光 安全下车</a><a href="https://www.xiaohongshu.com/explore/686b339e000000002400b20e" target="_blank" rel="noopener noreferrer">我发现配完镜片的冷茶色👓真是素颜的神！！</a></div>
+        </article>
+        
+
+        <article class="panel point-panel">
+          <h3>多尺码多款可选</h3>
+          <dl>
+            <div><dt>买点</dt><dd>用户不知道 S/M/L、宽版窄版、圆框方框怎么选，需要集合图帮她快速比较。</dd></div>
+            <div><dt>适合人群</dt><dd>有系列货盘、多色多尺码、多脸型适配、门店选款或工厂货盘的商家。</dd></div>
+            <div><dt>标题怎么写</dt><dd>标题要写选择标准，比如不同尺码、不同脸型、9704 怎么选、高度数小框合集。</dd></div>
+            <div><dt>内容怎么证明</dt><dd>拍多副同框、尺码标注、颜色对比、上脸拼图，让用户能按自己的条件选。</dd></div>
+            <div><dt>可复用表达</dt><dd>眼镜合集 / S码M码 / 不同脸型怎么选 / 小框合集 / 多款试戴</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/6947b3de000000001f005be6" target="_blank" rel="noopener noreferrer">书呆子到底怎么选？！</a><a href="https://www.xiaohongshu.com/explore/69a5c261000000001503a189" target="_blank" rel="noopener noreferrer">眼镜合集｜不同尺码的银框眼镜分享</a><a href="https://www.xiaohongshu.com/explore/69e9fb1f0000000019032403" target="_blank" rel="noopener noreferrer">高度数小框合集5.0🧺入坑又好看又舒适眼镜</a><a href="https://www.xiaohongshu.com/explore/68d90b73000000001003d3ce" target="_blank" rel="noopener noreferrer">9704的尺码怎么选？炒鸡🐔火爆的复古眼镜</a><a href="https://www.xiaohongshu.com/explore/69c38da30000000023024b48" target="_blank" rel="noopener noreferrer">高度数小框合集3.0 近期新自留的质感好物</a></div>
+        </article>
+        
+
+        <article class="panel point-panel">
+          <h3>价格优势和平替感</h3>
+          <dl>
+            <div><dt>买点</dt><dd>用户想低预算买到有质感的眼镜，但要确认不是廉价、伤眼或不耐戴。</dd></div>
+            <div><dt>适合人群</dt><dd>学生党、预算有限、想试风格、想低价配镜或买平替的人。</dd></div>
+            <div><dt>标题怎么写</dt><dd>价格要绑定质感或参数，例如 30 多块素颜神器、凯米镜片多少钱、平替但显贵。</dd></div>
+            <div><dt>内容怎么证明</dt><dd>拍上脸质感、包装、镜片参数、价格表和细节，不要只用低价做钩子。</dd></div>
+            <div><dt>可复用表达</dt><dd>30多块 / 贵替 / 平替 / 自寄镜框 / 凯米1.74 / 花小钱配好镜</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/6975b4240000000021028216" target="_blank" rel="noopener noreferrer">38💰啊啊啊！！ins风高智感韩版miu系眼镜</a><a href="https://www.xiaohongshu.com/explore/69ca2131000000001a033d16" target="_blank" rel="noopener noreferrer">36💰啊啊啊！！ins风高智感韩版miu系眼镜</a><a href="https://www.xiaohongshu.com/explore/69549d19000000002102a65c" target="_blank" rel="noopener noreferrer">15w人都在看的素颜神器｜30➕💰的栗子棕镜框</a><a href="https://www.xiaohongshu.com/explore/68cffc7c0000000013004e6b" target="_blank" rel="noopener noreferrer">自寄镜框加配凯米u2 1.56镜片💰78</a><a href="https://www.xiaohongshu.com/explore/68ce3d0c00000000120160f3" target="_blank" rel="noopener noreferrer">凯米1.74只要218❗还在买大几百的杂牌吗</a></div>
+        </article>
+        
+
+        <article class="panel point-panel">
+          <h3>同款和参考锚点</h3>
+          <dl>
+            <div><dt>买点</dt><dd>用户被明星/影视角色种草，但需要知道普通人戴是否适配、有没有平替和同风格选择。</dd></div>
+            <div><dt>适合人群</dt><dd>明星同款、韩剧女主、热剧角色、博主同款、风格参考款。</dd></div>
+            <div><dt>标题怎么写</dt><dd>先用同款抓注意力，再补充脸型、风格和普通人上脸结果。</dd></div>
+            <div><dt>内容怎么证明</dt><dd>参考图不要单独出现，要配自家商品上脸、静物或对比图，让用户能迁移到自己身上。</dd></div>
+            <div><dt>可复用表达</dt><dd>韩剧女主 / 欧阳娜娜同款 / 张元英同款 / Somi同款 / 普通人也能戴</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/67866c83000000000b02339c" target="_blank" rel="noopener noreferrer">戴这个被夸韩剧女主！冷茶棕眼镜🐻赢麻了！</a><a href="https://www.xiaohongshu.com/explore/687f5536000000000b01d942" target="_blank" rel="noopener noreferrer">啊啊啊！欧阳娜娜同款眼镜被我找到了❗️</a><a href="https://www.xiaohongshu.com/explore/688b60f3000000000403c222" target="_blank" rel="noopener noreferrer">👓轻到没存在感！张元英同款清冷感眼镜来啦</a><a href="https://www.xiaohongshu.com/explore/695febbd000000000a03347c" target="_blank" rel="noopener noreferrer">被欧阳娜娜种草的眼镜🤓也太好看了啊啊啊</a><a href="https://www.xiaohongshu.com/explore/697c559e000000002103eb5f" target="_blank" rel="noopener noreferrer">糟糕！这把整上明星同款的纯钛镜框了</a></div>
+        </article>
+        
+
+        <article class="panel point-panel">
+          <h3>日常场景可搭配</h3>
+          <dl>
+            <div><dt>买点</dt><dd>用户要知道这副眼镜除了拍照好看，通勤、车内、咖啡店、书店、上课也能自然戴。</dd></div>
+            <div><dt>适合人群</dt><dd>日常通勤、学生党、职场、喜欢拍生活化内容的商家。</dd></div>
+            <div><dt>标题怎么写</dt><dd>把早八、通勤、咖啡、书店、坐车、日常 ootd 写进标题，让眼镜进入生活场景。</dd></div>
+            <div><dt>内容怎么证明</dt><dd>拍车内、餐厅、书店、咖啡店、办公室，画面自然但眼镜不能太小。</dd></div>
+            <div><dt>可复用表达</dt><dd>早八党 / 日常ootd / 咖啡时间 / 书店氛围 / 通勤百搭</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/691d8fa8000000001b0253c5" target="_blank" rel="noopener noreferrer">我的人生眼镜topppppp1️⃣诞生了….</a><a href="https://www.xiaohongshu.com/explore/68f4522d00000000030115b1" target="_blank" rel="noopener noreferrer">这个素颜眼镜框👓真的谁戴谁好看！！</a><a href="https://www.xiaohongshu.com/explore/6965009c000000001a032a3c" target="_blank" rel="noopener noreferrer">啊啊啊这书呆子眼镜真的焊在我脸上了！！</a><a href="https://www.xiaohongshu.com/explore/6936887a000000001d03dd94" target="_blank" rel="noopener noreferrer">我的天才女友📚</a><a href="https://www.xiaohongshu.com/explore/6978648c000000000d008660" target="_blank" rel="noopener noreferrer">这眼镜也太适合淡颜人了！方圆脸冲！！</a></div>
+        </article>
+        </div>
+    </section>
+    <section class="band" id="image-guide">
+      <div class="section-head"><h2>商品图拍摄形式教程</h2><p>光学眼镜封面要覆盖完整购买判断：上脸比例、脸型尺码讲解、静物细节、包装单据、参数证明、同款参考和选款教程都可以成为可复制拍法。</p></div>
+      
+        <section class="image-section">
+          <div class="image-copy">
+            <h3>正脸上脸试戴图</h3>
+            <p class="fit"><strong>适合：</strong>主打脸型适配、素颜好看、显脸小、显气色的镜框。</p>
+            <ul><li>脸要完整露出，镜框和颧骨、鼻梁、脸宽的关系要清楚。</li><li>可以用自然光或干净室内光，避免滤镜把镜框颜色吃掉。</li><li>封面文字写具体脸型或结果，让用户知道为什么要点进来。</li></ul>
+          </div>
+          <div class="image-grid">
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/67d103f5000000002903ecd1" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/67d103f5000000002903ecd1.jpg" alt="例图 1" loading="eager">
+              </a>
+              <figcaption><strong>例图 1</strong><span>正脸微笑上脸，镜框大小和脸型比例很清楚。</span><a href="https://www.xiaohongshu.com/explore/67d103f5000000002903ecd1" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/6943a34a000000001b0206fc" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/6943a34a000000001b0206fc.jpg" alt="例图 2" loading="eager">
+              </a>
+              <figcaption><strong>例图 2</strong><span>淡妆正脸，适合展示金属细框对菱形脸的修饰。</span><a href="https://www.xiaohongshu.com/explore/6943a34a000000001b0206fc" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/695f94ed000000000e03cfb2" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/695f94ed000000000e03cfb2.jpg" alt="例图 3" loading="eager">
+              </a>
+              <figcaption><strong>例图 3</strong><span>生活场景上脸，能看出日常佩戴感。</span><a href="https://www.xiaohongshu.com/explore/695f94ed000000000e03cfb2" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69608bb7000000002200827a" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69608bb7000000002200827a.jpg" alt="例图 4" loading="eager">
+              </a>
+              <figcaption><strong>例图 4</strong><span>户外自然光上脸，显脸小和气色结果直观。</span><a href="https://www.xiaohongshu.com/explore/69608bb7000000002200827a" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/697b3c35000000002801c277" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/697b3c35000000002801c277.jpg" alt="例图 5" loading="eager">
+              </a>
+              <figcaption><strong>例图 5</strong><span>近距离正脸，适合讲方圆脸素颜镜。</span><a href="https://www.xiaohongshu.com/explore/697b3c35000000002801c277" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            </div>
+        </section>
+        
+
+        <section class="image-section">
+          <div class="image-copy">
+            <h3>脸型/尺码讲解图</h3>
+            <p class="fit"><strong>适合：</strong>方圆脸、长中庭、宽脸、大脸、低鼻梁、不同尺码和不同脸型怎么选。</p>
+            <ul><li>封面可以加少量标注，比如宽度、S/M/L、脸型问题、尺寸差异。</li><li>最好人和多副眼镜同框，让用户知道这是选款教程。</li><li>文字要服务判断，不要把脸和镜框盖住。</li></ul>
+          </div>
+          <div class="image-grid">
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/68ae9d56000000001c00b7dc" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/68ae9d56000000001c00b7dc.jpg" alt="例图 1" loading="eager">
+              </a>
+              <figcaption><strong>例图 1</strong><span>真人手持多副，适合做方圆脸选款教程。</span><a href="https://www.xiaohongshu.com/explore/68ae9d56000000001c00b7dc" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/6947b3de000000001f005be6" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/6947b3de000000001f005be6.jpg" alt="例图 2" loading="eager">
+              </a>
+              <figcaption><strong>例图 2</strong><span>用尺码标注讲 S/M/L，选择依据很直观。</span><a href="https://www.xiaohongshu.com/explore/6947b3de000000001f005be6" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69995f6d000000000a02ab18" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69995f6d000000000a02ab18.jpg" alt="例图 3" loading="eager">
+              </a>
+              <figcaption><strong>例图 3</strong><span>脸型问题和镜框同框，适合讲太阳穴和颧骨。</span><a href="https://www.xiaohongshu.com/explore/69995f6d000000000a02ab18" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/68a4646c000000001b031900" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/68a4646c000000001b031900.jpg" alt="例图 4" loading="eager">
+              </a>
+              <figcaption><strong>例图 4</strong><span>宽度标注直接放脸上，方圆脸用户很好判断。</span><a href="https://www.xiaohongshu.com/explore/68a4646c000000001b031900" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/6936bc52000000001e01337f" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/6936bc52000000001e01337f.jpg" alt="例图 5" loading="eager">
+              </a>
+              <figcaption><strong>例图 5</strong><span>手势和脸型文案结合，适合做不同脸型怎么选。</span><a href="https://www.xiaohongshu.com/explore/6936bc52000000001e01337f" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            </div>
+        </section>
+        
+
+        <section class="image-section">
+          <div class="image-copy">
+            <h3>商品平铺/单副静物图</h3>
+            <p class="fit"><strong>适合：</strong>展示镜型轮廓、颜色、镜片、质感、包装风格和干净高级感。</p>
+            <ul><li>背景要干净，木桌、书页、皮革、毛毯都可以，但眼镜必须完整露出。</li><li>单副静物适合讲新品、质感、风格和包装，不适合单独证明脸型适配。</li><li>可以搭配少量品牌字或色名，避免大段文字压住镜框。</li></ul>
+          </div>
+          <div class="image-grid">
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/6974d1fd0000000022031a1b" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/6974d1fd0000000022031a1b.jpg" alt="例图 1" loading="eager">
+              </a>
+              <figcaption><strong>例图 1</strong><span>毛绒背景双副平铺，镜型和颜色都很突出。</span><a href="https://www.xiaohongshu.com/explore/6974d1fd0000000022031a1b" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/6936d781000000001e033c03" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/6936d781000000001e033c03.jpg" alt="例图 2" loading="eager">
+              </a>
+              <figcaption><strong>例图 2</strong><span>书本留白平铺，适合讲文艺和书呆子风。</span><a href="https://www.xiaohongshu.com/explore/6936d781000000001e033c03" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69479090000000001b033d35" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69479090000000001b033d35.jpg" alt="例图 3" loading="eager">
+              </a>
+              <figcaption><strong>例图 3</strong><span>白本背景单副眼镜，画面干净高级。</span><a href="https://www.xiaohongshu.com/explore/69479090000000001b033d35" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69eae6db000000001e00dce2" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69eae6db000000001e00dce2.jpg" alt="例图 4" loading="eager">
+              </a>
+              <figcaption><strong>例图 4</strong><span>卡片和浅色背景，适合展示淡框质感。</span><a href="https://www.xiaohongshu.com/explore/69eae6db000000001e00dce2" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/691c4e14000000001b027376" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/691c4e14000000001b027376.jpg" alt="例图 5" loading="eager">
+              </a>
+              <figcaption><strong>例图 5</strong><span>杂志上单副平铺，适合讲复古和质感。</span><a href="https://www.xiaohongshu.com/explore/691c4e14000000001b027376" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            </div>
+        </section>
+        
+
+        <section class="image-section">
+          <div class="image-copy">
+            <h3>手持/镜腿细节图</h3>
+            <p class="fit"><strong>适合：</strong>强调镜腿、鼻托、金属连接、板材纹理、猫眼弧度、轻薄和质感的款。</p>
+            <ul><li>手离镜头近一点，镜腿、鼻托、铰链、框型厚度要看清楚。</li><li>背景可以是门店、桌面、毛毯或墙面，但主体不要被背景抢走。</li><li>适合和材质、纯钛、无框、玳瑁、豹纹金链等卖点一起讲。</li></ul>
+          </div>
+          <div class="image-grid">
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/67866c83000000000b02339c" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/67866c83000000000b02339c.jpg" alt="例图 1" loading="eager">
+              </a>
+              <figcaption><strong>例图 1</strong><span>手持玳瑁镜框，镜腿和边框质感清楚。</span><a href="https://www.xiaohongshu.com/explore/67866c83000000000b02339c" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69035e450000000003013a60" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69035e450000000003013a60.jpg" alt="例图 2" loading="eager">
+              </a>
+              <figcaption><strong>例图 2</strong><span>多副手持细节，适合看猫眼弧度和金属连接。</span><a href="https://www.xiaohongshu.com/explore/69035e450000000003013a60" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/68a9b138000000001b03278c" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/68a9b138000000001b03278c.jpg" alt="例图 3" loading="eager">
+              </a>
+              <figcaption><strong>例图 3</strong><span>近景手持，镜片颜色和边框细节都能看见。</span><a href="https://www.xiaohongshu.com/explore/68a9b138000000001b03278c" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/675ce4b60000000002036d99" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/675ce4b60000000002036d99.jpg" alt="例图 4" loading="eager">
+              </a>
+              <figcaption><strong>例图 4</strong><span>毛绒背景手持，适合突出轻奢质感。</span><a href="https://www.xiaohongshu.com/explore/675ce4b60000000002036d99" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/6790a9a2000000001801989f" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/6790a9a2000000001801989f.jpg" alt="例图 5" loading="eager">
+              </a>
+              <figcaption><strong>例图 5</strong><span>两副同框近景，适合展示颜色和框型差异。</span><a href="https://www.xiaohongshu.com/explore/6790a9a2000000001801989f" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            </div>
+        </section>
+        
+
+        <section class="image-section">
+          <div class="image-copy">
+            <h3>镜盒包装/配镜单信任图</h3>
+            <p class="fit"><strong>适合：</strong>线上配镜、客定款、镜片品牌、加工服务、送礼包装和高客单信任证明。</p>
+            <ul><li>镜盒、镜布、镜片袋、配镜单、发货单可以一起出现。</li><li>包装图要干净，让用户感到到手靠谱、不是廉价散货。</li><li>如果讲镜片品牌或折射率，证据要拍清楚但不要泄露隐私信息。</li></ul>
+          </div>
+          <div class="image-grid">
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/687f5536000000000b01d942" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/687f5536000000000b01d942.jpg" alt="例图 1" loading="eager">
+              </a>
+              <figcaption><strong>例图 1</strong><span>人物和包装盒同框，礼物感和品牌感都出现。</span><a href="https://www.xiaohongshu.com/explore/687f5536000000000b01d942" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/698e889e000000000d009541" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/698e889e000000000d009541.jpg" alt="例图 2" loading="eager">
+              </a>
+              <figcaption><strong>例图 2</strong><span>打开镜盒平拍，镜框和盒子质感清楚。</span><a href="https://www.xiaohongshu.com/explore/698e889e000000000d009541" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/68cffc7c0000000013004e6b" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/68cffc7c0000000013004e6b.jpg" alt="例图 3" loading="eager">
+              </a>
+              <figcaption><strong>例图 3</strong><span>镜片袋和价格同框，适合讲配镜性价比。</span><a href="https://www.xiaohongshu.com/explore/68cffc7c0000000013004e6b" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/67a73d8b0000000017038f15" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/67a73d8b0000000017038f15.jpg" alt="例图 4" loading="eager">
+              </a>
+              <figcaption><strong>例图 4</strong><span>镜盒加配镜单，客定和度数信息更可信。</span><a href="https://www.xiaohongshu.com/explore/67a73d8b0000000017038f15" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/686b339e000000002400b20e" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/686b339e000000002400b20e.jpg" alt="例图 5" loading="eager">
+              </a>
+              <figcaption><strong>例图 5</strong><span>成品、镜片袋和单据同框，适合建立网配信任。</span><a href="https://www.xiaohongshu.com/explore/686b339e000000002400b20e" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            </div>
+        </section>
+        
+
+        <section class="image-section">
+          <div class="image-copy">
+            <h3>多款/多色货盘陈列图</h3>
+            <p class="fit"><strong>适合：</strong>系列货盘、多色多尺码、门店选款、工厂款、合集推荐和不同脸型选择。</p>
+            <ul><li>按颜色、尺码、镜型或风格排整齐，让用户知道怎么选。</li><li>多副眼镜要每副轮廓清楚，不能乱堆成一团。</li><li>可以加少量标题说明选择维度，比如 9704、S/M/L、不同脸型。</li></ul>
+          </div>
+          <div class="image-grid">
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/66b372ce0000000009015be2" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/66b372ce0000000009015be2.jpg" alt="例图 1" loading="eager">
+              </a>
+              <figcaption><strong>例图 1</strong><span>镜盒内三色排列，颜色选择很清楚。</span><a href="https://www.xiaohongshu.com/explore/66b372ce0000000009015be2" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69a5c261000000001503a189" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69a5c261000000001503a189.jpg" alt="例图 2" loading="eager">
+              </a>
+              <figcaption><strong>例图 2</strong><span>S/M/L 多副横排，适合做尺码教程。</span><a href="https://www.xiaohongshu.com/explore/69a5c261000000001503a189" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69549d19000000002102a65c" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69549d19000000002102a65c.jpg" alt="例图 3" loading="eager">
+              </a>
+              <figcaption><strong>例图 3</strong><span>大批量货盘中手持一副，供应和选择感很强。</span><a href="https://www.xiaohongshu.com/explore/69549d19000000002102a65c" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69c3438c0000000021039447" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69c3438c0000000021039447.jpg" alt="例图 4" loading="eager">
+              </a>
+              <figcaption><strong>例图 4</strong><span>整齐排布的多款货盘，适合讲门店/工厂选款。</span><a href="https://www.xiaohongshu.com/explore/69c3438c0000000021039447" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/68d90b73000000001003d3ce" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/68d90b73000000001003d3ce.jpg" alt="例图 5" loading="eager">
+              </a>
+              <figcaption><strong>例图 5</strong><span>9704 多副陈列，适合讲热门镜型怎么选。</span><a href="https://www.xiaohongshu.com/explore/68d90b73000000001003d3ce" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            </div>
+        </section>
+        
+
+        <section class="image-section">
+          <div class="image-copy">
+            <h3>拼图/多宫格对比图</h3>
+            <p class="fit"><strong>适合：</strong>需要同时展示上脸、平铺、细节、同款参考、不同角度或多副选择的内容。</p>
+            <ul><li>每个小图负责一个信息点，别重复放五张差不多的自拍。</li><li>可以一格上脸、一格产品、一格细节、一格参考图，让内容更完整。</li><li>拼图文字要短，重点放在对比差异。</li></ul>
+          </div>
+          <div class="image-grid">
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/68863e7a0000000010012d22" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/68863e7a0000000010012d22.jpg" alt="例图 1" loading="eager">
+              </a>
+              <figcaption><strong>例图 1</strong><span>上脸和平铺同屏，用户能同时看脸型和商品。</span><a href="https://www.xiaohongshu.com/explore/68863e7a0000000010012d22" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69743533000000000a03d71b" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69743533000000000a03d71b.jpg" alt="例图 2" loading="eager">
+              </a>
+              <figcaption><strong>例图 2</strong><span>同一人双图对比，适合展示戴上后的状态。</span><a href="https://www.xiaohongshu.com/explore/69743533000000000a03d71b" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/68b041a9000000001d03a50c" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/68b041a9000000001d03a50c.jpg" alt="例图 3" loading="eager">
+              </a>
+              <figcaption><strong>例图 3</strong><span>产品、上脸和品牌感拼图，信息层次完整。</span><a href="https://www.xiaohongshu.com/explore/68b041a9000000001d03a50c" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/68caf376000000001301cbe1" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/68caf376000000001301cbe1.jpg" alt="例图 4" loading="eager">
+              </a>
+              <figcaption><strong>例图 4</strong><span>四宫格包含上脸和产品，适合讲镜型分享。</span><a href="https://www.xiaohongshu.com/explore/68caf376000000001301cbe1" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/699abfe4000000000a03e915" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/699abfe4000000000a03e915.jpg" alt="例图 5" loading="eager">
+              </a>
+              <figcaption><strong>例图 5</strong><span>三格试戴对比，适合做书呆子金属框教程。</span><a href="https://www.xiaohongshu.com/explore/699abfe4000000000a03e915" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            </div>
+        </section>
+        
+
+        <section class="image-section">
+          <div class="image-copy">
+            <h3>真人讲解/选品推荐封面</h3>
+            <p class="fit"><strong>适合：</strong>多款推荐、方圆脸怎么选、高度数怎么选、材质怎么选、配镜攻略这类讲解内容。</p>
+            <ul><li>人和眼镜必须同框，最好手里拿着要讲的款。</li><li>封面只写一个问题或结论，比如方圆脸怎么选、无鼻托眼镜、不压鼻梁。</li><li>适合视频笔记，靠真人讲解降低用户选择成本。</li></ul>
+          </div>
+          <div class="image-grid">
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/6975b4240000000021028216" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/6975b4240000000021028216.jpg" alt="例图 1" loading="eager">
+              </a>
+              <figcaption><strong>例图 1</strong><span>真人手持镜框，价格和穿搭卖点都很直观。</span><a href="https://www.xiaohongshu.com/explore/6975b4240000000021028216" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/68ae9d56000000001c00b7dc" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/68ae9d56000000001c00b7dc.jpg" alt="例图 2" loading="eager">
+              </a>
+              <figcaption><strong>例图 2</strong><span>手持多副讲方圆脸，适合选款教程。</span><a href="https://www.xiaohongshu.com/explore/68ae9d56000000001c00b7dc" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69e9fb1f0000000019032403" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69e9fb1f0000000019032403.jpg" alt="例图 3" loading="eager">
+              </a>
+              <figcaption><strong>例图 3</strong><span>人物拿镜盒讲高度数和装饰，信息明确。</span><a href="https://www.xiaohongshu.com/explore/69e9fb1f0000000019032403" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/692fcb1e000000001e02b657" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/692fcb1e000000001e02b657.jpg" alt="例图 4" loading="eager">
+              </a>
+              <figcaption><strong>例图 4</strong><span>真人指向自己，适合讲配镜或材质经验。</span><a href="https://www.xiaohongshu.com/explore/692fcb1e000000001e02b657" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/68b52962000000001d0021a2" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/68b52962000000001d0021a2.jpg" alt="例图 5" loading="eager">
+              </a>
+              <figcaption><strong>例图 5</strong><span>男生手持无鼻托眼镜，适合材质舒适科普。</span><a href="https://www.xiaohongshu.com/explore/68b52962000000001d0021a2" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            </div>
+        </section>
+        
+
+        <section class="image-section">
+          <div class="image-copy">
+            <h3>参数/镜片/尺码证明图</h3>
+            <p class="fit"><strong>适合：</strong>镜片折射率、凯米/蔡司、防蓝光、宽度、轻量、度数、验光和配镜攻略。</p>
+            <ul><li>参数必须和商品同框，避免像一张孤立说明书。</li><li>高亮 1-2 个关键数字，例如 1.74、150mm、8g、900 度，不要堆满信息。</li><li>适合承接高度数、配镜价格、宽脸尺码和镜片品牌卖点。</li></ul>
+          </div>
+          <div class="image-grid">
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/6947b3de000000001f005be6" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/6947b3de000000001f005be6.jpg" alt="例图 1" loading="eager">
+              </a>
+              <figcaption><strong>例图 1</strong><span>S/M/L 尺码标注，适合讲镜框怎么选。</span><a href="https://www.xiaohongshu.com/explore/6947b3de000000001f005be6" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/68cffc7c0000000013004e6b" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/68cffc7c0000000013004e6b.jpg" alt="例图 2" loading="eager">
+              </a>
+              <figcaption><strong>例图 2</strong><span>镜片袋和价格同框，配镜卖点有证据。</span><a href="https://www.xiaohongshu.com/explore/68cffc7c0000000013004e6b" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/68a4646c000000001b031900" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/68a4646c000000001b031900.jpg" alt="例图 3" loading="eager">
+              </a>
+              <figcaption><strong>例图 3</strong><span>脸部宽度标注，宽脸适配更直观。</span><a href="https://www.xiaohongshu.com/explore/68a4646c000000001b031900" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/68b18d8a000000001d038152" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/68b18d8a000000001d038152.jpg" alt="例图 4" loading="eager">
+              </a>
+              <figcaption><strong>例图 4</strong><span>镜腿参数和轻量卖点明确，适合材质证明。</span><a href="https://www.xiaohongshu.com/explore/68b18d8a000000001d038152" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/67c814f7000000002602dbcd" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/67c814f7000000002602dbcd.jpg" alt="例图 5" loading="eager">
+              </a>
+              <figcaption><strong>例图 5</strong><span>蓝框参数卡片，适合展示蔡司和超轻卖点。</span><a href="https://www.xiaohongshu.com/explore/67c814f7000000002602dbcd" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            </div>
+        </section>
+        
+
+        <section class="image-section">
+          <div class="image-copy">
+            <h3>同款/影视参考封面</h3>
+            <p class="fit"><strong>适合：</strong>明星同款、热剧同款、韩剧女主风、张元英/Somi/欧阳娜娜等风格参考。</p>
+            <ul><li>参考图旁边要出现自家商品或真人上脸，不要只放截图。</li><li>标题里说明普通人怎么戴、适合什么脸型或什么风格。</li><li>如果做平替或同款，要补充材质、价格或上脸对比。</li></ul>
+          </div>
+          <div class="image-grid">
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/697c559e000000002103eb5f" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/697c559e000000002103eb5f.jpg" alt="例图 1" loading="eager">
+              </a>
+              <figcaption><strong>例图 1</strong><span>剧照式三宫格，适合引出同款镜框风格。</span><a href="https://www.xiaohongshu.com/explore/697c559e000000002103eb5f" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/68caf376000000001301cbe1" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/68caf376000000001301cbe1.jpg" alt="例图 2" loading="eager">
+              </a>
+              <figcaption><strong>例图 2</strong><span>真人上脸和产品多宫格，普通人参考更强。</span><a href="https://www.xiaohongshu.com/explore/68caf376000000001301cbe1" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/68d65dae000000001202e1be" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/68d65dae000000001202e1be.jpg" alt="例图 3" loading="eager">
+              </a>
+              <figcaption><strong>例图 3</strong><span>热剧角色同款封面，抓风格锚点很快。</span><a href="https://www.xiaohongshu.com/explore/68d65dae000000001202e1be" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/68d46caa000000000b03fcf1" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/68d46caa000000000b03fcf1.jpg" alt="例图 4" loading="eager">
+              </a>
+              <figcaption><strong>例图 4</strong><span>真人上脸加商品拼图，普通人参考更强。</span><a href="https://www.xiaohongshu.com/explore/68d46caa000000000b03fcf1" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/68a2a433000000001d02911d" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/68a2a433000000001d02911d.jpg" alt="例图 5" loading="eager">
+              </a>
+              <figcaption><strong>例图 5</strong><span>平替对比图，适合承接明星同款和价格卖点。</span><a href="https://www.xiaohongshu.com/explore/68a2a433000000001d02911d" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            </div>
+        </section>
+        
+
+        <section class="image-section">
+          <div class="image-copy">
+            <h3>纯文字问题/观点封面</h3>
+            <p class="fit"><strong>适合：</strong>选款避坑、聊天反馈、近视镜怎么选、方圆脸误区、配镜价格攻略等强观点内容。</p>
+            <ul><li>文字要大，核心只讲一个问题，不要把整篇笔记写在封面上。</li><li>适合知识型或强观点内容，后面必须有真实商品、上脸或参数支撑。</li><li>聊天记录/价格表可以用，但要注意隐私和可读性。</li></ul>
+          </div>
+          <div class="image-grid">
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/68ea6ae20000000003034d67" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/68ea6ae20000000003034d67.jpg" alt="例图 1" loading="eager">
+              </a>
+              <figcaption><strong>例图 1</strong><span>纯文字问题非常清楚，适合做近视眼镜教育。</span><a href="https://www.xiaohongshu.com/explore/68ea6ae20000000003034d67" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69706b71000000002202db94" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69706b71000000002202db94.jpg" alt="例图 2" loading="eager">
+              </a>
+              <figcaption><strong>例图 2</strong><span>订单备注截图，适合承接配镜服务信任。</span><a href="https://www.xiaohongshu.com/explore/69706b71000000002202db94" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/698b3f400000000015033702" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/698b3f400000000015033702.jpg" alt="例图 3" loading="eager">
+              </a>
+              <figcaption><strong>例图 3</strong><span>聊天记录式反馈，能强化真实需求。</span><a href="https://www.xiaohongshu.com/explore/698b3f400000000015033702" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/68106fb3000000002301c0eb" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/68106fb3000000002301c0eb.jpg" alt="例图 4" loading="eager">
+              </a>
+              <figcaption><strong>例图 4</strong><span>价格表式封面，适合做配镜攻略和收藏型内容。</span><a href="https://www.xiaohongshu.com/explore/68106fb3000000002301c0eb" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/68898f5100000000250257e2" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/68898f5100000000250257e2.jpg" alt="例图 5" loading="eager">
+              </a>
+              <figcaption><strong>例图 5</strong><span>批发价表格封面，适合解释镜片品牌和价格差异。</span><a href="https://www.xiaohongshu.com/explore/68898f5100000000250257e2" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            </div>
+        </section>
+        
+    </section>
+  </main>
+  <footer><div class="wrap">所有标题例子和例图都可点击跳转到原笔记。</div></footer>
+</body>
+</html>

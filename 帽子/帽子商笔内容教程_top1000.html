@@ -1,0 +1,1037 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>帽子商笔内容教程</title>
+  <style>
+    :root {
+      --ink:#16201b;
+      --muted:#69746f;
+      --line:#dfe6e1;
+      --paper:#fbfaf6;
+      --soft:#f1f6ef;
+      --accent:#225b45;
+      --accent-2:#b95d34;
+      --accent-3:#3b6f9d;
+      --white:#fffefb;
+    }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body {
+      margin:0;
+      font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",Arial,sans-serif;
+      color:var(--ink);
+      background:var(--paper);
+      line-height:1.72;
+      letter-spacing:0;
+    }
+    a { color:inherit; }
+    .hero {
+      padding:56px 28px 28px;
+      background:
+        linear-gradient(120deg, rgba(34,91,69,.92), rgba(59,111,157,.76)),
+        url("outputs/covers/69e63ba900000000230103cf.jpg") center 24% / cover;
+      color:white;
+    }
+    .hero-inner, main { max-width:1180px; margin:0 auto; }
+    .eyebrow { font-size:14px; opacity:.86; margin:0 0 10px; }
+    h1 { font-size:clamp(34px, 6vw, 76px); line-height:1.02; margin:0 0 16px; letter-spacing:0; max-width:880px; }
+    .hero p { max-width:760px; margin:0; font-size:18px; opacity:.92; }
+    .nav {
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px;
+      padding:20px 0 4px;
+    }
+    .nav a {
+      display:inline-flex;
+      align-items:center;
+      min-height:36px;
+      padding:7px 13px;
+      border:1px solid rgba(255,255,255,.58);
+      border-radius:999px;
+      text-decoration:none;
+      font-size:14px;
+      background:rgba(255,255,255,.14);
+      backdrop-filter:blur(8px);
+    }
+    main { padding:34px 24px 72px; }
+    .section-title {
+      display:flex;
+      align-items:end;
+      justify-content:space-between;
+      gap:20px;
+      margin:42px 0 18px;
+      border-bottom:1px solid var(--line);
+      padding-bottom:12px;
+    }
+    .section-title h2 { margin:0; font-size:30px; line-height:1.2; }
+    .section-title p { margin:0; max-width:560px; color:var(--muted); font-size:15px; }
+    .grid-2, .grid-3 {
+      display:grid;
+      gap:16px;
+      min-width:0;
+    }
+    .grid-2 { grid-template-columns:repeat(2, minmax(0,1fr)); }
+    .grid-3 { grid-template-columns:repeat(3, minmax(0,1fr)); }
+    .lesson-card, .cutin-card, .sb-card {
+      background:var(--white);
+      border:1px solid var(--line);
+      border-radius:8px;
+      padding:18px;
+      min-width:0;
+      box-shadow:0 8px 22px rgba(35,48,38,.05);
+    }
+    h3 { margin:0 0 10px; font-size:20px; line-height:1.28; }
+    p { overflow-wrap:anywhere; }
+    .lesson-card p, .cutin-card p, .sb-card p { margin:8px 0; color:#2f3833; }
+    .examples {
+      display:flex;
+      flex-direction:column;
+      gap:8px;
+      margin-top:12px;
+    }
+    .title-example {
+      display:block;
+      padding:10px 12px;
+      border-radius:6px;
+      background:var(--soft);
+      border:1px solid #d7e4d7;
+      text-decoration:none;
+      color:#173d31;
+      font-size:14px;
+      line-height:1.5;
+      overflow-wrap:anywhere;
+    }
+    .title-example:hover { border-color:#99b99d; background:#e9f3e8; }
+    .sb-card .buy-point {
+      color:var(--accent);
+      font-weight:700;
+      margin-bottom:12px;
+    }
+    dl {
+      display:grid;
+      grid-template-columns:86px minmax(0,1fr);
+      gap:6px 10px;
+      margin:10px 0;
+      font-size:14px;
+    }
+    dt { color:var(--accent-2); font-weight:700; }
+    dd { margin:0; color:#39443e; min-width:0; overflow-wrap:anywhere; }
+    .image-section {
+      display:grid;
+      grid-template-columns:minmax(240px,320px) minmax(0,1fr);
+      gap:18px;
+      padding:20px 0;
+      border-bottom:1px solid var(--line);
+    }
+    .image-copy {
+      position:sticky;
+      top:12px;
+      align-self:start;
+      background:var(--paper);
+      padding-right:8px;
+    }
+    .image-copy ul { padding-left:20px; margin:10px 0 0; color:#37423c; }
+    .image-grid {
+      display:grid;
+      grid-template-columns:repeat(5, minmax(0,1fr));
+      gap:12px;
+      min-width:0;
+    }
+    .image-card {
+      background:var(--white);
+      border:1px solid var(--line);
+      border-radius:8px;
+      overflow:hidden;
+      min-width:0;
+      box-shadow:0 8px 20px rgba(35,48,38,.05);
+    }
+    .image-card img {
+      display:block;
+      width:100%;
+      aspect-ratio:3/4;
+      object-fit:cover;
+      background:#eef1ed;
+    }
+    .image-caption { padding:10px 10px 4px; font-size:13px; line-height:1.45; color:#354039; }
+    .image-caption strong { display:block; color:var(--accent); margin-bottom:2px; }
+    .image-caption span { overflow-wrap:anywhere; }
+    .source-link {
+      display:inline-flex;
+      margin:4px 10px 12px;
+      color:var(--accent-3);
+      font-size:12px;
+      text-decoration:none;
+      border-bottom:1px solid currentColor;
+    }
+    .note {
+      margin:30px 0 0;
+      padding:16px 18px;
+      background:#fff7eb;
+      border:1px solid #efd3aa;
+      border-radius:8px;
+      color:#5a412a;
+    }
+    @media (max-width: 960px) {
+      .grid-2, .grid-3 { grid-template-columns:1fr; }
+      .section-title { align-items:start; flex-direction:column; }
+      .image-section { grid-template-columns:1fr; }
+      .image-copy { position:static; padding-right:0; }
+      .image-grid { grid-template-columns:repeat(3, minmax(0,1fr)); }
+    }
+    @media (max-width: 560px) {
+      .hero { padding:42px 18px 22px; }
+      main { padding:24px 14px 52px; }
+      h1 { font-size:38px; }
+      .hero p { font-size:16px; }
+      .section-title h2 { font-size:25px; }
+      .image-grid { grid-template-columns:repeat(2, minmax(0,1fr)); gap:10px; }
+      .lesson-card, .cutin-card, .sb-card { padding:15px; }
+      dl { grid-template-columns:1fr; }
+      dt { margin-top:4px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">小红书帽子商笔内容教程</p>
+      <h1>把帽子从“好看”讲成“我也能戴好看”</h1>
+      <p>帽子类内容不要只卖单品，要让用户快速判断脸型、头围、季节、风格和佩戴结果。下面的标题与拍摄方法都配有真实笔记例子，可以直接点开学习。</p>
+      <nav class="nav"><a href="#通用标题技巧">通用标题技巧</a><a href="#不同切入点标题教程">不同切入点标题教程</a><a href="#不同卖点买点">不同卖点买点</a><a href="#商品图拍摄形式教程">商品图拍摄形式教程</a></nav>
+    </div>
+  </header>
+  <main>
+    <section id="通用标题技巧">
+      <div class="section-title">
+        <h2>通用标题技巧</h2>
+        <p>帽子标题要把脸型、头围、帽型、场景和可信证据写清楚，让用户先判断“是不是适合我”。</p>
+      </div>
+      <div class="grid-2">
+            <article class="lesson-card">
+              <h3>先写脸型，再写帽型</h3>
+              <p><b>具体怎么写：</b>把方圆脸、圆脸、脸宽、颧骨高、大头围放在标题前半句，再接棒球帽、冷帽、空顶帽、草帽等帽型。</p>
+              <p><b>适合什么卖点：</b>显脸小、遮颧骨、头包脸、加宽帽檐、短圆蓬松帽型。</p>
+              <p><b>为什么管用：</b>帽子购买先判断自己能不能戴，脸型词能直接筛出高意向用户。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69e63ba900000000230103cf" target="_blank" rel="noopener">大女主清冷感‼️遮留白遮颧骨脸窄了</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68fe390e0000000005002de5" target="_blank" rel="noopener">分享篇～加宽加深大脸戴显脸小帽子</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69ad72610000000026031ad4" target="_blank" rel="noopener">侧脸宽胖必试！加大加宽棒球帽！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69d632390000000021038cc9" target="_blank" rel="noopener">方圆脸➕59大头围选对棒球帽‼️遮颧骨轻轻松</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6921b6b7000000001e02d492" target="_blank" rel="noopener">大头围方圆脸天菜贝雷帽‼️</a></div>
+            </article>
+            
+            <article class="lesson-card">
+              <h3>数字要变成判断依据</h3>
+              <p><b>具体怎么写：</b>写 59 头围、60-65、15000+人验证、卖了24万顶、UPF50+、零下20度，并说明这些数字对应什么体验。</p>
+              <p><b>适合什么卖点：</b>头围尺寸、加大版、防晒指数、销量验证、保暖场景。</p>
+              <p><b>为什么管用：</b>帽子尺码和功能很容易买错，数字能把好看变成可判断。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69b4d21a000000001a020ff7" target="_blank" rel="noopener">🍎被15000+人验证过的I’m Alive，到底有多绝</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6944227e000000001e02f116" target="_blank" rel="noopener">卖了24万顶的贝雷帽还是太权威了🔥</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69145d560000000004015e12" target="_blank" rel="noopener">去哈尔滨戴这个 零下20度可以🦋</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69d632390000000021038cc9" target="_blank" rel="noopener">方圆脸➕59大头围选对棒球帽‼️遮颧骨轻轻松</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69aff8ca000000001600ad70" target="_blank" rel="noopener">UPF50+！国外商场340+大帽檐遮阳编织草帽</a></div>
+            </article>
+            
+            <article class="lesson-card">
+              <h3>把戴前戴后做成结果</h3>
+              <p><b>具体怎么写：</b>标题里写选对帽子像换脸、帽型选对效果翻倍、有帽撑 vs 无帽撑、before/after。</p>
+              <p><b>适合什么卖点：</b>帽撑、帽檐、帽桶、短圆蓬松、加大版、空顶帽戴法。</p>
+              <p><b>为什么管用：</b>帽子效果很依赖上头对比，结果型标题比单品名更容易停留。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/696599eb000000001a02ddf9" target="_blank" rel="noopener">有帽撑VS无帽撑戴了有没有区别</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69661707000000001a025ca4" target="_blank" rel="noopener">一定要试试“短圆+蓬松”针织帽‼️超有氛围～</a><a class="title-example" href="https://www.xiaohongshu.com/explore/693941a4000000001e0294d5" target="_blank" rel="noopener">求求了‼️一定要试试“更蓬松+短圆”针织帽‼️</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6926fc6a000000000d03ea68" target="_blank" rel="noopener">选对棒球帽就像换了一张脸‼️</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69356075000000001e029d4b" target="_blank" rel="noopener">一定要试试“蓬松+短圆”针织帽‼️超有氛围感～</a></div>
+            </article>
+            
+            <article class="lesson-card">
+              <h3>季节场景要具体</h3>
+              <p><b>具体怎么写：</b>写哈尔滨、雪乡、夏天、户外骑行、通勤、素颜出门、海边度假，而不是只写日常百搭。</p>
+              <p><b>适合什么卖点：</b>保暖帽、防晒帽、草帽、渔夫帽、通勤棒球帽、空顶帽。</p>
+              <p><b>为什么管用：</b>帽子是场景感很强的配饰，场景能帮用户想象什么时候戴。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69145d560000000004015e12" target="_blank" rel="noopener">去哈尔滨戴这个 零下20度可以🦋</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69dcc7ec00000000220039dc" target="_blank" rel="noopener">清爽过夏天！日常出门松弛感拉满~</a><a class="title-example" href="https://www.xiaohongshu.com/explore/693161d5000000001e029a34" target="_blank" rel="noopener">这一套去雪乡太合适了❄️</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69a28c87000000001b0154e3" target="_blank" rel="noopener">好喜欢我的遮阳帽！法式复古感满满！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/647076860000000007039f23" target="_blank" rel="noopener">户外骑行防晒帽测评‼️</a></div>
+            </article>
+            
+            <article class="lesson-card">
+              <h3>风格词和帽型词一起出现</h3>
+              <p><b>具体怎么写：</b>用韩系、松弛感、法式、老钱风、大女主、甜酷、马术感，再接具体帽型和颜色。</p>
+              <p><b>适合什么卖点：</b>风格款、草帽、渔夫帽、贝雷帽、针织帽、鸭舌帽。</p>
+              <p><b>为什么管用：</b>用户买帽子常常是在补穿搭风格，帽型加风格比单独写颜色更有画面。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69dcb933000000002102ebf8" target="_blank" rel="noopener">春夏松弛感渔夫帽，巨显脸小‼️</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69a80c26000000001a01e1ce" target="_blank" rel="noopener">超显脸小！永远相信鸭舌帽！韩里韩气！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6990a5bb0000000015032c02" target="_blank" rel="noopener">年度最爱草帽｜天然咸草AYESHA｜咸草销冠✨</a><a class="title-example" href="https://www.xiaohongshu.com/explore/699bdcfb0000000028008ced" target="_blank" rel="noopener">开始期待夏天了！！这小渔夫帽真的好爱！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/694e5866000000001e02a19c" target="_blank" rel="noopener">通知一下黑玫瑰帽子补货在途</a></div>
+            </article>
+            
+            <article class="lesson-card">
+              <h3>信任信息要跟结果绑定</h3>
+              <p><b>具体怎么写：</b>写卖了多少、被多少人验证、发货实拍、仓库打包、博主推荐后，补一句为什么值得买。</p>
+              <p><b>适合什么卖点：</b>热销款、复购款、现货款、同款、仓储包装有优势的款。</p>
+              <p><b>为什么管用：</b>热卖信息能降低试错感，但必须接上显脸小、保暖、出片、百搭等可感知结果。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69acf5b3000000001a02fe6a" target="_blank" rel="noopener">报告🙇🏻‍♀️你的春天陆续发货啦🩰</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69b4d21a000000001a020ff7" target="_blank" rel="noopener">🍎被15000+人验证过的I’m Alive，到底有多绝</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6944227e000000001e02f116" target="_blank" rel="noopener">卖了24万顶的贝雷帽还是太权威了🔥</a><a class="title-example" href="https://www.xiaohongshu.com/explore/693d453d000000001f005d2e" target="_blank" rel="noopener">仓库打包📦米菲兔针织帽🐰好软好暖和！爆🔥！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6961a9a7000000000a03db46" target="_blank" rel="noopener">热销2.2W➕的小雪宝也太权威了...</a></div>
+            </article>
+            </div>
+    </section>
+    <section id="不同切入点标题教程">
+      <div class="section-title">
+        <h2>不同切入点标题教程</h2>
+        <p>每个切入点都要落到真实用户决策，不要只写风格词。以下例子都可以点击回到原笔记。</p>
+      </div>
+      <div class="grid-2">
+            <article class="cutin-card">
+              <h3>脸型/头型修饰切入</h3>
+              <p><b>适合商家：</b>主打显脸小、遮颧骨、遮留白、头包脸、圆脸/方圆脸/脸宽脸胖友好的棒球帽、冷帽、贝雷帽、渔夫帽。</p>
+              <p><b>核心公式：</b>具体脸型痛点 + 帽檐/帽桶/蓬松度 + 上头结果</p>
+              <p><b>标题里要写清楚：</b>写清楚修饰的是颧骨、太阳穴、侧脸、头顶还是大腮帮子，不要只写显脸小。</p>
+              <p><b>不要这样写：</b>不要泛泛写百搭显脸小，要让用户知道自己是哪类脸型能戴。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69e63ba900000000230103cf" target="_blank" rel="noopener">大女主清冷感‼️遮留白遮颧骨脸窄了</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69cfaf3e000000002202b8ec" target="_blank" rel="noopener">没帽撑依旧饱满头型‼️脸宽脸胖必试的显脸小</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69a9b1060000000023039ae4" target="_blank" rel="noopener">不得不说加宽版棒球帽显脸小修饰脸型绝了</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69ad72610000000026031ad4" target="_blank" rel="noopener">侧脸宽胖必试！加大加宽棒球帽！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69a86491000000001502367c" target="_blank" rel="noopener">颧骨遮的明明白白‼️侧脸宽胖戴上巨修饰脸型</a></div>
+            </article>
+            
+            <article class="cutin-card">
+              <h3>大头围/加大版切入</h3>
+              <p><b>适合商家：</b>适合加大版、加宽加深、可调节、有帽撑、帽桶更饱满、60cm 以上头围也能戴的款。</p>
+              <p><b>核心公式：</b>头围/大头问题 + 加大结构 + 不压头/不显头大</p>
+              <p><b>标题里要写清楚：</b>最好写头围、加大版、帽深、帽檐宽度、有无帽撑、调节方式，让用户判断能不能戴。</p>
+              <p><b>不要这样写：</b>不要只写大头可戴，帽子类用户很在意具体尺寸和版型差异。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/68441904000000002100dc6c" target="_blank" rel="noopener">大头姐妹进❗️两个尺码的棒球帽🧢拍一发2</a><a class="title-example" href="https://www.xiaohongshu.com/explore/696599eb000000001a02ddf9" target="_blank" rel="noopener">有帽撑VS无帽撑戴了有没有区别</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6837c407000000000303d3d0" target="_blank" rel="noopener">不是头大是你没选对❗大头围的加大版帽子</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69d632390000000021038cc9" target="_blank" rel="noopener">方圆脸➕59大头围选对棒球帽‼️遮颧骨轻轻松</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69aaef2d0000000026032dc1" target="_blank" rel="noopener">来报恩的大头围帽子～找不到词夸它 了🧢</a></div>
+            </article>
+            
+            <article class="cutin-card">
+              <h3>帽型品类/风格种草切入</h3>
+              <p><b>适合商家：</b>适合草帽、渔夫帽、贝雷帽、针织帽、鸭舌帽、猫耳帽、雷锋帽、马术帽等帽型辨识度强的款。</p>
+              <p><b>核心公式：</b>帽型名称 + 风格关键词 + 适配穿搭/季节</p>
+              <p><b>标题里要写清楚：</b>把帽型和风格放在前面，例如法式、韩系、松弛感、老钱风、甜酷、冬日氛围。</p>
+              <p><b>不要这样写：</b>不要只写新款帽子，帽子类用户先被帽型和风格吸引。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69dcb933000000002102ebf8" target="_blank" rel="noopener">春夏松弛感渔夫帽，巨显脸小‼️</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69a80c26000000001a01e1ce" target="_blank" rel="noopener">超显脸小！永远相信鸭舌帽！韩里韩气！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69661707000000001a025ca4" target="_blank" rel="noopener">一定要试试“短圆+蓬松”针织帽‼️超有氛围～</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6990a5bb0000000015032c02" target="_blank" rel="noopener">年度最爱草帽｜天然咸草AYESHA｜咸草销冠✨</a><a class="title-example" href="https://www.xiaohongshu.com/explore/699bdcfb0000000028008ced" target="_blank" rel="noopener">开始期待夏天了！！这小渔夫帽真的好爱！</a></div>
+            </article>
+            
+            <article class="cutin-card">
+              <h3>季节/场景需求切入</h3>
+              <p><b>适合商家：</b>适合防晒遮阳、雪乡/哈尔滨保暖、通勤素颜、旅行度假、户外骑行、海边拍照等场景明确的帽子。</p>
+              <p><b>核心公式：</b>具体场景 + 佩戴痛点 + 帽子解决结果</p>
+              <p><b>标题里要写清楚：</b>要写夏天、防晒、零下、素颜、通勤、旅行、户外这些使用时机，不要停在好看。</p>
+              <p><b>不要这样写：</b>不要只写四季百搭，场景越具体，用户越容易代入自己的衣柜和行程。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69145d560000000004015e12" target="_blank" rel="noopener">去哈尔滨戴这个 零下20度可以🦋</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69dcc7ec00000000220039dc" target="_blank" rel="noopener">清爽过夏天！日常出门松弛感拉满~</a><a class="title-example" href="https://www.xiaohongshu.com/explore/693161d5000000001e029a34" target="_blank" rel="noopener">这一套去雪乡太合适了❄️</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69b8f91a00000000230077f2" target="_blank" rel="noopener">今年还是很喜欢的遮阳帽！！本大头真的好爱</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69a28c87000000001b0154e3" target="_blank" rel="noopener">好喜欢我的遮阳帽！法式复古感满满！</a></div>
+            </article>
+            
+            <article class="cutin-card">
+              <h3>材质/功能参数切入</h3>
+              <p><b>适合商家：</b>适合有 100% 澳毛、羊毛兔毛、UPF50+、加绒保暖、可折叠、透气网纱、帽撑结构等证据的款。</p>
+              <p><b>核心公式：</b>材质/参数 + 体感结果 + 适用季节</p>
+              <p><b>标题里要写清楚：</b>材质后面要接体感，例如暖、不塌、轻、不闷、抗晒、可折叠、头皮也能防晒。</p>
+              <p><b>不要这样写：</b>不要只堆材质名，用户更关心这个材质带来的佩戴结果。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/68ebbbed0000000005003208" target="_blank" rel="noopener">巨显白的“蓝调”羊毛三件套💙～100%澳毛！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/695531d400000000220325eb" target="_blank" rel="noopener">感谢小红书🙏让6000＋人选择这个保暖雷锋帽</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69aff8ca000000001600ad70" target="_blank" rel="noopener">UPF50+！国外商场340+大帽檐遮阳编织草帽</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6a012ef9000000003501da86" target="_blank" rel="noopener">怕热星人戴这顶！ ！夏天戴超凉快又显脸小🧊</a><a class="title-example" href="https://www.xiaohongshu.com/explore/647076860000000007039f23" target="_blank" rel="noopener">户外骑行防晒帽测评‼️</a></div>
+            </article>
+            
+            <article class="cutin-card">
+              <h3>热卖/验证/同款信任切入</h3>
+              <p><b>适合商家：</b>适合有销量、用户验证、博主推荐、同款、断货王、长期热卖、评论反馈的款。</p>
+              <p><b>核心公式：</b>验证人数/热卖事实 + 帽型名 + 为什么值得跟</p>
+              <p><b>标题里要写清楚：</b>写被多少人验证、卖了多少、热销多久、谁推荐、为什么不是盲跟。</p>
+              <p><b>不要这样写：</b>不要只写爆款同款，最好补一个可判断的结果，比如显脸小、保暖、出片、百搭。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69b4d21a000000001a020ff7" target="_blank" rel="noopener">🍎被15000+人验证过的I’m Alive，到底有多绝</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6944227e000000001e02f116" target="_blank" rel="noopener">卖了24万顶的贝雷帽还是太权威了🔥</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69a678d0000000001b01d8e2" target="_blank" rel="noopener">戴了两年还是很爱!热卖2W顶的网纱发箍帽</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69b669ec000000002102fd02" target="_blank" rel="noopener">🍎被20000人验证过的I&#x27;m Alive，到底有多绝</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6961a9a7000000000a03db46" target="_blank" rel="noopener">热销2.2W➕的小雪宝也太权威了...</a></div>
+            </article>
+            
+            <article class="cutin-card">
+              <h3>选购/戴法教程切入</h3>
+              <p><b>适合商家：</b>适合需要教育用户怎么选帽型、怎么调节、怎么戴稳、怎么修饰脸型的商品。</p>
+              <p><b>核心公式：</b>人群/脸型 + 选购或戴法 + 具体步骤/结果</p>
+              <p><b>标题里要写清楚：</b>要出现选购、戴法、教程、3 步、10 秒、亲测、前后对比等教程信号。</p>
+              <p><b>不要这样写：</b>不要只把教程写在正文里，标题就要让用户知道点进去能学会。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69f0c6370000000038037b9a" target="_blank" rel="noopener">方圆脸空顶帽选购+戴法‼️10s学会稳固又高级</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69036ff60000000005030438" target="_blank" rel="noopener">一个调节贝雷帽大小的教程‼️</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6926fc6a000000000d03ea68" target="_blank" rel="noopener">选对棒球帽就像换了一张脸‼️</a><a class="title-example" href="https://www.xiaohongshu.com/explore/67fc99f3000000000f03b732" target="_blank" rel="noopener">方圆脸｜高颧骨‼️空顶帽就这么选</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6988dfe40000000015032a05" target="_blank" rel="noopener">方圆脸选帽子技巧！不翻车版‼️超显脸小</a></div>
+            </article>
+            
+            <article class="cutin-card">
+              <h3>上新/发货/现货信任切入</h3>
+              <p><b>适合商家：</b>适合有发货实拍、仓库打包、现货到仓、大货颜色、包装质感、复购补货的款。</p>
+              <p><b>核心公式：</b>发货/仓储状态 + 商品亮点 + 到手安全感</p>
+              <p><b>标题里要写清楚：</b>写清楚发货、仓库、包装、现货、颜色批次、质感和到手状态。</p>
+              <p><b>不要这样写：</b>不要只说已发货，要让用户看到货是真的、颜色是真的、包装也可靠。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69acf5b3000000001a02fe6a" target="_blank" rel="noopener">报告🙇🏻‍♀️你的春天陆续发货啦🩰</a><a class="title-example" href="https://www.xiaohongshu.com/explore/693d453d000000001f005d2e" target="_blank" rel="noopener">仓库打包📦米菲兔针织帽🐰好软好暖和！爆🔥！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/699e7d04000000000e00d5d1" target="_blank" rel="noopener">报告🙇🏻‍♀️你的春天已发出🩰</a><a class="title-example" href="https://www.xiaohongshu.com/explore/695483aa000000001e0266be" target="_blank" rel="noopener">发货实拍📦米菲针织帽➕耳罩🐰好可爱！好暖🔥</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69c29f0300000000210073f6" target="_blank" rel="noopener">感谢博主推荐俺家帽子❕仓库大货实拍来啦~</a></div>
+            </article>
+            </div>
+    </section>
+    <section id="不同卖点买点">
+      <div class="section-title">
+        <h2>不同卖点买点</h2>
+        <p>卖点是帽子的结构、材质和功能；买点是用户为什么在某个脸型、场景、季节里需要它。</p>
+      </div>
+      <div class="grid-2">
+            <article class="sb-card">
+              <h3>帽檐加宽、帽桶加深、帽撑不塌</h3>
+              <p class="buy-point">用户想遮颧骨、遮侧脸、显脸小，还担心帽子贴头、显脸大、头顶扁。</p>
+              <dl>
+                <dt>适合人群</dt><dd>方圆脸、圆脸、脸宽脸胖、大头围、扁头用户。</dd>
+                <dt>标题怎么写</dt><dd>用脸型痛点开头，接加宽帽檐、加深帽桶、有帽撑、头包脸这些结构词。</dd>
+                <dt>内容怎么证明</dt><dd>拍正面、侧面、俯视帽桶和有无帽撑对比，让用户看到脸型变化。</dd>
+                <dt>可复用表达</dt><dd>遮颧骨 / 头包脸 / 加宽帽檐 / 有帽撑 / 加深帽桶</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69e63ba900000000230103cf" target="_blank" rel="noopener">大女主清冷感‼️遮留白遮颧骨脸窄了</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69cfaf3e000000002202b8ec" target="_blank" rel="noopener">没帽撑依旧饱满头型‼️脸宽脸胖必试的显脸小</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69a9b1060000000023039ae4" target="_blank" rel="noopener">不得不说加宽版棒球帽显脸小修饰脸型绝了</a><a class="title-example" href="https://www.xiaohongshu.com/explore/696599eb000000001a02ddf9" target="_blank" rel="noopener">有帽撑VS无帽撑戴了有没有区别</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69d632390000000021038cc9" target="_blank" rel="noopener">方圆脸➕59大头围选对棒球帽‼️遮颧骨轻轻松</a></div>
+            </article>
+            
+            <article class="sb-card">
+              <h3>大头围友好和可调节尺码</h3>
+              <p class="buy-point">大头用户最怕勒头、压头发、帽子戴不进去，需要看到真实头围也能戴。</p>
+              <dl>
+                <dt>适合人群</dt><dd>58cm 以上头围、发量多、头顶扁、戴普通帽子容易勒的人。</dd>
+                <dt>标题怎么写</dt><dd>写大头围、加大版、两个尺码、60-65、调节扣，让用户快速判断尺码。</dd>
+                <dt>内容怎么证明</dt><dd>拍尺码标、调节扣、帽围对比、真人头围说明和普通版对比。</dd>
+                <dt>可复用表达</dt><dd>大头围 / 加大版 / 60-65 / 不勒头 / 两个尺码</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/68441904000000002100dc6c" target="_blank" rel="noopener">大头姐妹进❗️两个尺码的棒球帽🧢拍一发2</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6837c407000000000303d3d0" target="_blank" rel="noopener">不是头大是你没选对❗大头围的加大版帽子</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69aaef2d0000000026032dc1" target="_blank" rel="noopener">来报恩的大头围帽子～找不到词夸它 了🧢</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6810c591000000002102cd12" target="_blank" rel="noopener">大头围救星❗️还有超级加大❗️拍一发2有运险</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68e9cefc000000000300eb63" target="_blank" rel="noopener">大头围！显脸小棒球帽🧢怎么选？</a></div>
+            </article>
+            
+            <article class="sb-card">
+              <h3>针织、羊毛、兔毛、雷锋帽保暖材质</h3>
+              <p class="buy-point">秋冬用户要暖、软、蓬松、有氛围，同时不能显头大或起静电。</p>
+              <dl>
+                <dt>适合人群</dt><dd>秋冬通勤、旅行去雪乡/哈尔滨、怕冷、喜欢韩系冬日穿搭的人。</dd>
+                <dt>标题怎么写</dt><dd>材质词后面接体感：零下可戴、软糯、蓬松、显白、保暖但不显头大。</dd>
+                <dt>内容怎么证明</dt><dd>拍毛感近景、上头效果、低温场景、颜色搭配和厚度细节。</dd>
+                <dt>可复用表达</dt><dd>羊毛 / 兔毛 / 针织冷帽 / 零下20度 / 蓬松短圆</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69145d560000000004015e12" target="_blank" rel="noopener">去哈尔滨戴这个 零下20度可以🦋</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68ebbbed0000000005003208" target="_blank" rel="noopener">巨显白的“蓝调”羊毛三件套💙～100%澳毛！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/695531d400000000220325eb" target="_blank" rel="noopener">感谢小红书🙏让6000＋人选择这个保暖雷锋帽</a><a class="title-example" href="https://www.xiaohongshu.com/explore/693161d5000000001e029a34" target="_blank" rel="noopener">这一套去雪乡太合适了❄️</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6944fc75000000001b024786" target="_blank" rel="noopener">替黄皮踩坑了！这个奶蓝色针织帽白到发光~</a></div>
+            </article>
+            
+            <article class="sb-card">
+              <h3>防晒遮阳、UPF、空顶透气</h3>
+              <p class="buy-point">夏天用户要遮脸、防晒、不闷头，还要能配裙子、旅行和户外运动。</p>
+              <dl>
+                <dt>适合人群</dt><dd>夏季通勤、户外骑行、海边旅行、怕晒、需要防晒又不想闷的人。</dd>
+                <dt>标题怎么写</dt><dd>写防晒/遮阳/UPF/空顶，再接不闷、稳固、显脸小、旅行出片。</dd>
+                <dt>内容怎么证明</dt><dd>拍帽檐长度、遮脸面积、空顶结构、户外阳光和防晒测试。</dd>
+                <dt>可复用表达</dt><dd>UPF50+ / 遮阳 / 空顶帽 / 户外骑行 / 夏天不闷</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69f0c6370000000038037b9a" target="_blank" rel="noopener">方圆脸空顶帽选购+戴法‼️10s学会稳固又高级</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69b8f91a00000000230077f2" target="_blank" rel="noopener">今年还是很喜欢的遮阳帽！！本大头真的好爱</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69a28c87000000001b0154e3" target="_blank" rel="noopener">好喜欢我的遮阳帽！法式复古感满满！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69aff8ca000000001600ad70" target="_blank" rel="noopener">UPF50+！国外商场340+大帽檐遮阳编织草帽</a><a class="title-example" href="https://www.xiaohongshu.com/explore/647076860000000007039f23" target="_blank" rel="noopener">户外骑行防晒帽测评‼️</a></div>
+            </article>
+            
+            <article class="sb-card">
+              <h3>多色、色系和衣柜百搭</h3>
+              <p class="buy-point">用户想按肤色、发色、衣服色系选帽子，怕颜色显黑或不搭衣服。</p>
+              <dl>
+                <dt>适合人群</dt><dd>想囤基础色、做穿搭搭配、黄皮/素颜用户、风格党。</dd>
+                <dt>标题怎么写</dt><dd>用显白、素颜、黄皮、春夏色、秋冬色、百搭色系切入。</dd>
+                <dt>内容怎么证明</dt><dd>拍同款多色集合、不同穿搭搭配、肤色对比和上头效果。</dd>
+                <dt>可复用表达</dt><dd>显白 / 素颜友好 / 每个颜色都好喜欢 / 低饱和 / 衣柜百搭</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/699dbfc70000000022038abc" target="_blank" rel="noopener">GOLDARTIST |最近超爱的梅粉色棒球帽！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6944fc75000000001b024786" target="_blank" rel="noopener">替黄皮踩坑了！这个奶蓝色针织帽白到发光~</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69df47420000000021013378" target="_blank" rel="noopener">显脸小的渔夫帽每个颜色都好喜欢~</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69994b55000000001a02bfe1" target="_blank" rel="noopener">最适合春天的颜色帽子出现了！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69620c68000000000d00a1a1" target="_blank" rel="noopener">💰30+捡漏！芬兰小众D羊毛混纺毛线针织帽</a></div>
+            </article>
+            
+            <article class="sb-card">
+              <h3>草帽、渔夫帽、贝雷帽、马术帽等风格帽型</h3>
+              <p class="buy-point">用户买的是穿搭风格和出片感，不只是遮头发。</p>
+              <dl>
+                <dt>适合人群</dt><dd>法式、韩系、老钱风、度假、甜酷、复古、松弛感穿搭用户。</dd>
+                <dt>标题怎么写</dt><dd>帽型名加风格词，例如草帽+度假、贝雷帽+法式、渔夫帽+春夏松弛感。</dd>
+                <dt>内容怎么证明</dt><dd>拍全身穿搭、侧脸轮廓、场景氛围和帽子与衣服颜色呼应。</dd>
+                <dt>可复用表达</dt><dd>法式 / 老钱风 / 松弛感 / 草帽 / 贝雷帽 / 渔夫帽</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69dcb933000000002102ebf8" target="_blank" rel="noopener">春夏松弛感渔夫帽，巨显脸小‼️</a><a class="title-example" href="https://www.xiaohongshu.com/explore/680e2929000000002002b4c5" target="_blank" rel="noopener">买家秀｜温柔的白月光！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6990a5bb0000000015032c02" target="_blank" rel="noopener">年度最爱草帽｜天然咸草AYESHA｜咸草销冠✨</a><a class="title-example" href="https://www.xiaohongshu.com/explore/699bdcfb0000000028008ced" target="_blank" rel="noopener">开始期待夏天了！！这小渔夫帽真的好爱！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/694e5866000000001e02a19c" target="_blank" rel="noopener">通知一下黑玫瑰帽子补货在途</a></div>
+            </article>
+            
+            <article class="sb-card">
+              <h3>热卖验证、博主推荐、同款参考</h3>
+              <p class="buy-point">用户想降低试错成本，看到很多人买过、戴过、推荐过会更敢下单。</p>
+              <dl>
+                <dt>适合人群</dt><dd>爆款同款、长期热销、复购款、博主推荐款。</dd>
+                <dt>标题怎么写</dt><dd>写被多少人验证、卖了多少顶、断货王、同款，但要接上实际佩戴结果。</dd>
+                <dt>内容怎么证明</dt><dd>用买家秀、实拍、评论、出货图和上头效果补信任。</dd>
+                <dt>可复用表达</dt><dd>被15000+人验证 / 卖了24万顶 / 热销2.2W / 博主推荐 / 同款</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69b4d21a000000001a020ff7" target="_blank" rel="noopener">🍎被15000+人验证过的I’m Alive，到底有多绝</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6944227e000000001e02f116" target="_blank" rel="noopener">卖了24万顶的贝雷帽还是太权威了🔥</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69a678d0000000001b01d8e2" target="_blank" rel="noopener">戴了两年还是很爱!热卖2W顶的网纱发箍帽</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6961a9a7000000000a03db46" target="_blank" rel="noopener">热销2.2W➕的小雪宝也太权威了...</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6691eced0000000025003f59" target="_blank" rel="noopener">她是谁？很有名吗？帽子那么受欢迎？🧢</a></div>
+            </article>
+            
+            <article class="sb-card">
+              <h3>仓库打包、发货实拍和包装质感</h3>
+              <p class="buy-point">用户想确认货是真的、颜色没偏差、发货及时、包装不廉价。</p>
+              <dl>
+                <dt>适合人群</dt><dd>预售/上新、补货、组合套装、礼品包装、有现货仓储的商家。</dd>
+                <dt>标题怎么写</dt><dd>写发货、仓库、大货实拍、包装、颜色批次，再接商品卖点。</dd>
+                <dt>内容怎么证明</dt><dd>拍成箱货、打包、吊牌、塑封包装、礼盒和实物颜色。</dd>
+                <dt>可复用表达</dt><dd>仓库打包 / 发货实拍 / 春天已发出 / 大货实拍 / 包装也好看</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69acf5b3000000001a02fe6a" target="_blank" rel="noopener">报告🙇🏻‍♀️你的春天陆续发货啦🩰</a><a class="title-example" href="https://www.xiaohongshu.com/explore/693d453d000000001f005d2e" target="_blank" rel="noopener">仓库打包📦米菲兔针织帽🐰好软好暖和！爆🔥！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/695483aa000000001e0266be" target="_blank" rel="noopener">发货实拍📦米菲针织帽➕耳罩🐰好可爱！好暖🔥</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69c29f0300000000210073f6" target="_blank" rel="noopener">感谢博主推荐俺家帽子❕仓库大货实拍来啦~</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69c9207d0000000023010214" target="_blank" rel="noopener">🎊我们的包装也太好看了吧</a></div>
+            </article>
+            </div>
+    </section>
+    <section id="商品图拍摄形式教程">
+      <div class="section-title">
+        <h2>商品图拍摄形式教程</h2>
+        <p>帽子封面要让用户看见“上头效果”和“选择依据”。不同拍法适合不同卖点，不建议全都拍成同一种自拍图。</p>
+      </div>
+      
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>脸型测评/上脸正面图</h3>
+                <p><b>适合：</b>主打显脸小、遮颧骨、头包脸、圆脸/方圆脸/大头友好的帽子。</p>
+                <ul><li>镜头放在胸口到头顶之间，帽子和脸型同时清楚出现。</li><li>封面文字直接写脸型痛点，例如大头、大脸、方圆脸、侧脸宽。</li><li>帽檐边缘、帽桶高度和脸部留白要露出来，用户才能判断修饰效果。</li></ul>
+              </div>
+              <div class="image-grid">
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69e63ba900000000230103cf" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69e63ba900000000230103cf.jpg" alt="帽子拍摄例图 1">
+              </a>
+              <div class="image-caption"><strong>例图 1</strong><span>正面上头配大字痛点，让大头大脸用户一眼停住。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69e63ba900000000230103cf" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/68fe390e0000000005002de5" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/68fe390e0000000005002de5.jpg" alt="帽子拍摄例图 2">
+              </a>
+              <div class="image-caption"><strong>例图 2</strong><span>手持多色帽子，先告诉用户这是脸型友好款。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/68fe390e0000000005002de5" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69a9b1060000000023039ae4" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69a9b1060000000023039ae4.jpg" alt="帽子拍摄例图 3">
+              </a>
+              <div class="image-caption"><strong>例图 3</strong><span>真人正面戴蓝色棒球帽，适合讲高颧骨和宽脸修饰。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69a9b1060000000023039ae4" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69d632390000000021038cc9" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69d632390000000021038cc9.jpg" alt="帽子拍摄例图 4">
+              </a>
+              <div class="image-caption"><strong>例图 4</strong><span>白衬衫上脸，脸宽脸胖人群的代入感更强。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69d632390000000021038cc9" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/690c48a00000000005000a28" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/690c48a00000000005000a28.jpg" alt="帽子拍摄例图 5">
+              </a>
+              <div class="image-caption"><strong>例图 5</strong><span>冷帽合集加真人脸型，适合秋冬显脸小款。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/690c48a00000000005000a28" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            </div>
+            </section>
+            
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>帽型对比/before after图</h3>
+                <p><b>适合：</b>需要教育用户怎么选帽型、怎么避开显脸大、怎么区分普通版和加大版的款。</p>
+                <ul><li>左右对比同一人、同一角度，差异才可信。</li><li>可以把普通版/加大版、有帽撑/无帽撑、before/after 直接写在画面里。</li><li>对比图不要太碎，用户能看清脸宽、帽檐、帽桶变化就够。</li></ul>
+              </div>
+              <div class="image-grid">
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69a80c26000000001a01e1ce" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69a80c26000000001a01e1ce.jpg" alt="帽子拍摄例图 1">
+              </a>
+              <div class="image-caption"><strong>例图 1</strong><span>三步选帽 before/after，直接展示选择结果。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69a80c26000000001a01e1ce" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69661707000000001a025ca4" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69661707000000001a025ca4.jpg" alt="帽子拍摄例图 2">
+              </a>
+              <div class="image-caption"><strong>例图 2</strong><span>口罩同角度对比，突出帽型选对后比例变化。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69661707000000001a025ca4" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/693941a4000000001e0294d5" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/693941a4000000001e0294d5.jpg" alt="帽子拍摄例图 3">
+              </a>
+              <div class="image-caption"><strong>例图 3</strong><span>针织帽前后对比，适合讲短圆蓬松。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/693941a4000000001e0294d5" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/692fbef8000000001f00d8d4" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/692fbef8000000001f00d8d4.jpg" alt="帽子拍摄例图 4">
+              </a>
+              <div class="image-caption"><strong>例图 4</strong><span>双图对比让帽型效果更直观。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/692fbef8000000001f00d8d4" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69356075000000001e029d4b" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69356075000000001e029d4b.jpg" alt="帽子拍摄例图 5">
+              </a>
+              <div class="image-caption"><strong>例图 5</strong><span>同一人前后对比，适合教程型封面。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69356075000000001e029d4b" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            </div>
+            </section>
+            
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>穿搭上头/全身场景图</h3>
+                <p><b>适合：</b>风格款、草帽、渔夫帽、贝雷帽、马术帽、通勤棒球帽等需要看整体搭配的帽子。</p>
+                <ul><li>把帽子放进一套完整穿搭里，不要只拍头部。</li><li>场景要服务风格：咖啡店、旅行、海边、街头、通勤镜前都可以。</li><li>帽子颜色最好和衣服、包、眼镜或围巾有呼应。</li></ul>
+              </div>
+              <div class="image-grid">
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/6891bc84000000002501b21b" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/6891bc84000000002501b21b.jpg" alt="帽子拍摄例图 1">
+              </a>
+              <div class="image-caption"><strong>例图 1</strong><span>黑 T 配红帽，帽子是整套穿搭的颜色重点。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/6891bc84000000002501b21b" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/680e2929000000002002b4c5" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/680e2929000000002002b4c5.jpg" alt="帽子拍摄例图 2">
+              </a>
+              <div class="image-caption"><strong>例图 2</strong><span>草帽配背心和餐厅场景，度假感直接出来。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/680e2929000000002002b4c5" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/699bdcfb0000000028008ced" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/699bdcfb0000000028008ced.jpg" alt="帽子拍摄例图 3">
+              </a>
+              <div class="image-caption"><strong>例图 3</strong><span>法式草帽配露肩上衣，适合讲风格帽型。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/699bdcfb0000000028008ced" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/6964e6520000000022032071" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/6964e6520000000022032071.jpg" alt="帽子拍摄例图 4">
+              </a>
+              <div class="image-caption"><strong>例图 4</strong><span>镜前全身穿搭，能看懂帽子如何融入衣柜。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/6964e6520000000022032071" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69bf503b000000001b021ff8" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69bf503b000000001b021ff8.jpg" alt="帽子拍摄例图 5">
+              </a>
+              <div class="image-caption"><strong>例图 5</strong><span>侧身全身图，适合展示草帽和包袋的组合。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69bf503b000000001b021ff8" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            </div>
+            </section>
+            
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>秋冬保暖/低温氛围图</h3>
+                <p><b>适合：</b>针织帽、毛线帽、雷锋帽、耳罩帽、兔毛帽、羊毛贝雷帽等秋冬款。</p>
+                <ul><li>可以用雪地、羽绒服、围巾、毛绒外套强化低温场景。</li><li>画面里要露出毛感和厚度，别只拍远景氛围。</li><li>标题文字可以写零下、哈尔滨、雪乡、保暖、蓬松这些具体词。</li></ul>
+              </div>
+              <div class="image-grid">
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69145d560000000004015e12" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69145d560000000004015e12.jpg" alt="帽子拍摄例图 1">
+              </a>
+              <div class="image-caption"><strong>例图 1</strong><span>雪地蓝色套装，低温场景一眼可感知。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69145d560000000004015e12" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/695531d400000000220325eb" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/695531d400000000220325eb.jpg" alt="帽子拍摄例图 2">
+              </a>
+              <div class="image-caption"><strong>例图 2</strong><span>雷锋帽平铺和细节，适合讲毛绒保暖。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/695531d400000000220325eb" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/693161d5000000001e029a34" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/693161d5000000001e029a34.jpg" alt="帽子拍摄例图 3">
+              </a>
+              <div class="image-caption"><strong>例图 3</strong><span>冬日自拍上头，蓝色帽子和围巾形成记忆点。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/693161d5000000001e029a34" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/692c7768000000001e02f8ef" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/692c7768000000001e02f8ef.jpg" alt="帽子拍摄例图 4">
+              </a>
+              <div class="image-caption"><strong>例图 4</strong><span>雪地雷锋帽上身，保暖需求很明确。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/692c7768000000001e02f8ef" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69410ebb000000001e02fadb" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69410ebb000000001e02fadb.jpg" alt="帽子拍摄例图 5">
+              </a>
+              <div class="image-caption"><strong>例图 5</strong><span>蓝色毛线帽配围巾，适合讲冬日氛围和显白。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69410ebb000000001e02fadb" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            </div>
+            </section>
+            
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>商品平铺/单品静物图</h3>
+                <p><b>适合：</b>颜色、版型、材质、帽檐轮廓比较强，或者真人上头不方便做首图的商品。</p>
+                <ul><li>背景要干净，帽子轮廓完整，不要让衣服和杂物抢主体。</li><li>棒球帽拍正面、侧面或俯拍；针织帽拍蓬松度；草帽拍帽檐和编织纹理。</li><li>如果是品牌感款，可以用留白和小字排版，但主体不能太小。</li></ul>
+              </div>
+              <div class="image-grid">
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69faea300000000022029537" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69faea300000000022029537.jpg" alt="帽子拍摄例图 1">
+              </a>
+              <div class="image-caption"><strong>例图 1</strong><span>两顶棒球帽放在布面上，颜色和刺绣都清楚。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69faea300000000022029537" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/699e7d04000000000e00d5d1" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/699e7d04000000000e00d5d1.jpg" alt="帽子拍摄例图 2">
+              </a>
+              <div class="image-caption"><strong>例图 2</strong><span>帽子平铺带包装感，适合讲到手质感。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/699e7d04000000000e00d5d1" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69b23d65000000001d025c4d" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69b23d65000000001d025c4d.jpg" alt="帽子拍摄例图 3">
+              </a>
+              <div class="image-caption"><strong>例图 3</strong><span>阳光下单品静物，帽型和颜色干净突出。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69b23d65000000001d025c4d" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69bcb5a100000000230123fe" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69bcb5a100000000230123fe.jpg" alt="帽子拍摄例图 4">
+              </a>
+              <div class="image-caption"><strong>例图 4</strong><span>蓝色棒球帽白底图，适合突出单品本身。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69bcb5a100000000230123fe" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69c171f8000000001e00ed95" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69c171f8000000001e00ed95.jpg" alt="帽子拍摄例图 5">
+              </a>
+              <div class="image-caption"><strong>例图 5</strong><span>帽子叠在衣服上，天然带出搭配感。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69c171f8000000001e00ed95" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            </div>
+            </section>
+            
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>手持/局部细节证明图</h3>
+                <p><b>适合：</b>要讲帽撑、帽檐、调节扣、材质厚度、刺绣、包装塑封、折叠结构的商品。</p>
+                <ul><li>手持帽子时把细节靠近镜头，别只拿着当道具。</li><li>可以拍帽子内部、背面调节扣、帽檐厚度、材质纹理。</li><li>细节图最好配一句短文字，告诉用户这张图证明什么。</li></ul>
+              </div>
+              <div class="image-grid">
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69cfaf3e000000002202b8ec" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69cfaf3e000000002202b8ec.jpg" alt="帽子拍摄例图 1">
+              </a>
+              <div class="image-caption"><strong>例图 1</strong><span>手持帽子内部，适合讲有没有帽撑和帽桶结构。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69cfaf3e000000002202b8ec" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/6810c591000000002102cd12" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/6810c591000000002102cd12.jpg" alt="帽子拍摄例图 2">
+              </a>
+              <div class="image-caption"><strong>例图 2</strong><span>普通版 vs 加大版内部对比，差异清楚。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/6810c591000000002102cd12" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69a946e3000000001a03706c" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69a946e3000000001a03706c.jpg" alt="帽子拍摄例图 3">
+              </a>
+              <div class="image-caption"><strong>例图 3</strong><span>帽子背面细节单独展示，适合讲调节和结构。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69a946e3000000001a03706c" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69b296060000000004002db8" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69b296060000000004002db8.jpg" alt="帽子拍摄例图 4">
+              </a>
+              <div class="image-caption"><strong>例图 4</strong><span>透明帽檐近景，功能材质一眼可见。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69b296060000000004002db8" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69b2d9c1000000000600c757" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69b2d9c1000000000600c757.jpg" alt="帽子拍摄例图 5">
+              </a>
+              <div class="image-caption"><strong>例图 5</strong><span>拆大货手持实物，颜色和材质更可信。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69b2d9c1000000000600c757" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            </div>
+            </section>
+            
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>多色货盘/陈列图</h3>
+                <p><b>适合：</b>同款多色、多尺码、组合套装、春夏色系、秋冬色系丰富的商家。</p>
+                <ul><li>多色尽量按色系排整齐，让用户一眼知道选择很多。</li><li>货盘图可以和真人上头小窗结合，但主画面要看得清颜色。</li><li>不要只堆货，要用文字告诉用户怎么选色或哪个色最显白。</li></ul>
+              </div>
+              <div class="image-grid">
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69737bfe000000000a03e5d2" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69737bfe000000000a03e5d2.jpg" alt="帽子拍摄例图 1">
+              </a>
+              <div class="image-caption"><strong>例图 1</strong><span>多顶棒球帽堆叠，适合展示颜色丰富度。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69737bfe000000000a03e5d2" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69a96d9c000000002603f45b" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69a96d9c000000002603f45b.jpg" alt="帽子拍摄例图 2">
+              </a>
+              <div class="image-caption"><strong>例图 2</strong><span>真人桌前多色陈列，颜色选择和上头参考同时出现。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69a96d9c000000002603f45b" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/6944fc75000000001b024786" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/6944fc75000000001b024786.jpg" alt="帽子拍摄例图 3">
+              </a>
+              <div class="image-caption"><strong>例图 3</strong><span>蓝色系多帽平铺，颜色选择清楚。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/6944fc75000000001b024786" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/6943bb14000000001f00ffd2" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/6943bb14000000001f00ffd2.jpg" alt="帽子拍摄例图 4">
+              </a>
+              <div class="image-caption"><strong>例图 4</strong><span>仓储箱内成排陈列，适合展示现货和货盘深度。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/6943bb14000000001f00ffd2" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/693a7a2f000000001e023f76" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/693a7a2f000000001e023f76.jpg" alt="帽子拍摄例图 5">
+              </a>
+              <div class="image-caption"><strong>例图 5</strong><span>多色针织帽手持，适合做色系选择封面。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/693a7a2f000000001e023f76" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            </div>
+            </section>
+            
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>包装/仓库/发货信任图</h3>
+                <p><b>适合：</b>有现货、预售发货、礼盒包装、吊牌塑封、仓库打包能力的商家。</p>
+                <ul><li>拍发货实物、包装、仓库、吊牌、塑封袋，减少用户对质量和时效的担心。</li><li>画面里可以出现多件货，但要挑一个主商品作为视觉焦点。</li><li>适合和上新、补货、被催发货、现货到仓这些标题搭配。</li></ul>
+              </div>
+              <div class="image-grid">
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69acf5b3000000001a02fe6a" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69acf5b3000000001a02fe6a.jpg" alt="帽子拍摄例图 1">
+              </a>
+              <div class="image-caption"><strong>例图 1</strong><span>塑封帽子平铺，颜色和到手状态都清楚。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69acf5b3000000001a02fe6a" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/693d453d000000001f005d2e" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/693d453d000000001f005d2e.jpg" alt="帽子拍摄例图 2">
+              </a>
+              <div class="image-caption"><strong>例图 2</strong><span>仓库实拍加大字，适合强调现货和热卖。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/693d453d000000001f005d2e" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/695483aa000000001e0266be" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/695483aa000000001e0266be.jpg" alt="帽子拍摄例图 3">
+              </a>
+              <div class="image-caption"><strong>例图 3</strong><span>组合套装发货图，适合可爱款和礼物款。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/695483aa000000001e0266be" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69c29f0300000000210073f6" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69c29f0300000000210073f6.jpg" alt="帽子拍摄例图 4">
+              </a>
+              <div class="image-caption"><strong>例图 4</strong><span>大货实拍，适合补充真实颜色和库存信任。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69c29f0300000000210073f6" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69c9207d0000000023010214" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69c9207d0000000023010214.jpg" alt="帽子拍摄例图 5">
+              </a>
+              <div class="image-caption"><strong>例图 5</strong><span>包装盒打开的画面，到手感更强。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69c9207d0000000023010214" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            </div>
+            </section>
+            
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>纯文字/参数说明封面</h3>
+                <p><b>适合：</b>需要解释尺码、帽檐宽度、戴法、避坑逻辑、材质参数的商品。</p>
+                <ul><li>文字要少而准，最好围绕一个问题：为什么显脸小、怎么选、哪里不同。</li><li>参数卡要配清晰产品图，不要满屏小字。</li><li>适合做选购指南、尺寸差异、防晒参数、帽型科普。</li></ul>
+              </div>
+              <div class="image-grid">
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/699dbfc70000000022038abc" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/699dbfc70000000022038abc.jpg" alt="帽子拍摄例图 1">
+              </a>
+              <div class="image-caption"><strong>例图 1</strong><span>粉色参数卡，帽檐尺寸和帽深一眼能懂。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/699dbfc70000000022038abc" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69aaef2d0000000026032dc1" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69aaef2d0000000026032dc1.jpg" alt="帽子拍摄例图 2">
+              </a>
+              <div class="image-caption"><strong>例图 2</strong><span>紫色参数卡，适合同款多色和版型说明。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69aaef2d0000000026032dc1" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/694ff40c000000001e03b924" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/694ff40c000000001e03b924.jpg" alt="帽子拍摄例图 3">
+              </a>
+              <div class="image-caption"><strong>例图 3</strong><span>猫耳帽产品卡，风格和颜色选择都清楚。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/694ff40c000000001e03b924" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69634482000000000a02b1fb" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69634482000000000a02b1fb.jpg" alt="帽子拍摄例图 4">
+              </a>
+              <div class="image-caption"><strong>例图 4</strong><span>蓝底参数卡，适合讲帽檐、帽深和适用头围。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69634482000000000a02b1fb" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/6a012ef9000000003501da86" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/6a012ef9000000003501da86.jpg" alt="帽子拍摄例图 5">
+              </a>
+              <div class="image-caption"><strong>例图 5</strong><span>纯文字问题卡，适合做需求钩子。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/6a012ef9000000003501da86" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            </div>
+            </section>
+            
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>真人讲解/手持说明封面</h3>
+                <p><b>适合：</b>商家自己出镜讲帽型、戴法、尺码、颜色、现货和选购建议。</p>
+                <ul><li>人和帽子都要出现，帽子不能被手挡住关键结构。</li><li>封面文字写一个可学到的点，例如方圆脸怎么选、普通版和加大版区别。</li><li>适合短视频讲解，也适合商家用低成本方式建立专业感。</li></ul>
+              </div>
+              <div class="image-grid">
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/696599eb000000001a02ddf9" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/696599eb000000001a02ddf9.jpg" alt="帽子拍摄例图 1">
+              </a>
+              <div class="image-caption"><strong>例图 1</strong><span>真人手持两顶帽子，适合讲有帽撑和无帽撑差异。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/696599eb000000001a02ddf9" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69f0c5e6000000003701d94c" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69f0c5e6000000003701d94c.jpg" alt="帽子拍摄例图 2">
+              </a>
+              <div class="image-caption"><strong>例图 2</strong><span>手持空顶帽讲扎发场景，结构和使用方式都清楚。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69f0c5e6000000003701d94c" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69c7cfcb000000001a02c1f8" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69c7cfcb000000001a02c1f8.jpg" alt="帽子拍摄例图 3">
+              </a>
+              <div class="image-caption"><strong>例图 3</strong><span>讲解式上身加手持，能同时看人和货。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69c7cfcb000000001a02c1f8" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/691de9a8000000001e0171dd" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/691de9a8000000001e0171dd.jpg" alt="帽子拍摄例图 4">
+              </a>
+              <div class="image-caption"><strong>例图 4</strong><span>真人拿帽讲大头/圆脸，适合人群筛选。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/691de9a8000000001e0171dd" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69319bcf000000001f008208" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69319bcf000000001f008208.jpg" alt="帽子拍摄例图 5">
+              </a>
+              <div class="image-caption"><strong>例图 5</strong><span>手持两顶冷帽，适合讲颜色和版型。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69319bcf000000001f008208" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            </div>
+            </section>
+            
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>版本对比/防踩坑信任图</h3>
+                <p><b>适合：</b>原版仿版、不同版本、平台同款、调包退货、买贵避坑等需要解释差异的帽子。</p>
+                <ul><li>对比图要把差异点写在画面上，例如帽檐弧度、帽型饱满度、材质、扣子、版型。</li><li>最好同角度拍两件实物，少用纯截图堆砌，用户才能相信差异是真的。</li><li>标题可以写买对了吗、别买错、版本差异、调包退货对比，但内容里要给清楚判断标准。</li></ul>
+              </div>
+              <div class="image-grid">
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/694a4439000000001e017e89" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/694a4439000000001e017e89.jpg" alt="帽子拍摄例图 1">
+              </a>
+              <div class="image-caption"><strong>例图 1</strong><span>啾家/仿版同框对比，差异点一眼能看懂。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/694a4439000000001e017e89" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69522445000000001d03d802" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69522445000000001d03d802.jpg" alt="帽子拍摄例图 2">
+              </a>
+              <div class="image-caption"><strong>例图 2</strong><span>调包退货品质对比，适合强调做工和版型。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69522445000000001d03d802" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69073566000000000402ab03" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69073566000000000402ab03.jpg" alt="帽子拍摄例图 3">
+              </a>
+              <div class="image-caption"><strong>例图 3</strong><span>原版 vs 仿版大字封面，适合可爱款防踩坑。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69073566000000000402ab03" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69b62d40000000001d0182cc" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69b62d40000000001d0182cc.jpg" alt="帽子拍摄例图 4">
+              </a>
+              <div class="image-caption"><strong>例图 4</strong><span>不同版本登山帽同框，适合讲帽檐和帽型差异。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69b62d40000000001d0182cc" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/686a5e5a000000000b01f926" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/686a5e5a000000000b01f926.jpg" alt="帽子拍摄例图 5">
+              </a>
+              <div class="image-caption"><strong>例图 5</strong><span>平台款和自家款对比，直接标出软塌与挺阔差异。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/686a5e5a000000000b01f926" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            </div>
+            </section>
+            
+      <div class="note">做帽子内容时，可以先从“脸型/头围能不能戴”建立点击，再用材质、场景、货盘、发货实拍补充信任。封面和标题说的是同一件事，用户才会觉得这条笔记值得点开。</div>
+    </section>
+  </main>
+</body>
+</html>

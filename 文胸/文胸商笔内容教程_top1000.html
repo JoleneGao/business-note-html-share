@@ -1,0 +1,915 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>文胸商笔内容教程</title>
+  <style>
+    :root {
+      --ink:#17211f; --muted:#60706c; --line:#d9e2dd; --paper:#fbfcf8;
+      --mint:#dbeee4; --rose:#f4d9d6; --clay:#bd725d; --green:#2f725d; --blue:#536e8f;
+    }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", Arial, sans-serif; color:var(--ink); background:var(--paper); line-height:1.65; overflow-x:hidden; }
+    header, main, section, .wrap, .band, .grid, .panel { min-width:0; max-width:100%; }
+    h1, h2, h3, h4, p, a, dd, li, figcaption span { overflow-wrap:anywhere; word-break:break-all; }
+    a { color:var(--green); text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    header { padding:56px 24px 28px; background:linear-gradient(135deg, #f7eee5 0%, #eaf3ed 52%, #f7f6f0 100%); border-bottom:1px solid var(--line); }
+    .wrap { max-width:1180px; margin:0 auto; }
+    .eyebrow { color:var(--clay); font-weight:700; letter-spacing:0; margin:0 0 10px; }
+    h1 { margin:0; font-size:44px; line-height:1.12; letter-spacing:0; overflow-wrap:anywhere; }
+    .lead { max-width:760px; margin:16px 0 0; color:#40514d; font-size:18px; }
+    nav { display:flex; gap:10px; flex-wrap:wrap; margin-top:26px; }
+    nav a { border:1px solid rgba(47,114,93,.35); border-radius:999px; padding:8px 14px; background:rgba(255,255,255,.62); color:#244d41; font-weight:650; }
+    main { padding:36px 24px 72px; }
+    section.band { margin:0 auto 44px; max-width:1180px; }
+    .section-head { display:flex; gap:22px; justify-content:space-between; align-items:end; margin-bottom:18px; border-bottom:1px solid var(--line); padding-bottom:12px; }
+    .section-head h2 { margin:0; font-size:27px; letter-spacing:0; }
+    .section-head p { margin:0; color:var(--muted); max-width:620px; }
+    .grid { display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:14px; }
+    .panel { background:#fff; border:1px solid var(--line); border-radius:8px; padding:20px; min-width:0; overflow-wrap:anywhere; }
+    .panel h3 { margin:0 0 10px; font-size:20px; letter-spacing:0; }
+    .panel h4 { margin:16px 0 8px; font-size:15px; color:#263b35; letter-spacing:0; }
+    .panel p { margin:0 0 10px; color:#40514d; }
+    dl { margin:0; display:grid; gap:9px; }
+    dl div { display:grid; grid-template-columns:104px 1fr; gap:10px; }
+    dt { color:var(--blue); font-weight:750; }
+    dd { margin:0; color:#40514d; min-width:0; }
+    .example-links { display:grid; gap:8px; }
+    .example-links a { display:block; padding:9px 11px; border-left:3px solid var(--green); background:#f3f8f4; border-radius:6px; color:#254b40; overflow-wrap:anywhere; }
+    .points { grid-template-columns:repeat(2, minmax(0, 1fr)); }
+    .point-panel h3 { color:#8c4d3f; }
+    .image-section { border-top:1px solid var(--line); padding:26px 0; }
+    .image-copy { max-width:920px; margin-bottom:14px; }
+    .image-copy h3 { margin:0 0 8px; font-size:22px; }
+    .image-copy .fit { margin:0 0 8px; color:#3f504d; }
+    .image-copy ul { margin:0; padding-left:20px; color:#40514d; }
+    .image-grid { display:grid; grid-template-columns:repeat(5, minmax(0, 1fr)); gap:12px; }
+    .image-example { margin:0; background:#fff; border:1px solid var(--line); border-radius:8px; overflow:hidden; min-width:0; }
+    .image-frame { display:block; aspect-ratio:3/4; background:#eef3ef; overflow:hidden; }
+    .image-frame img { width:100%; height:100%; object-fit:cover; display:block; }
+    figcaption { padding:10px; display:grid; gap:5px; font-size:13px; line-height:1.45; color:#53615e; }
+    figcaption strong { color:#17211f; }
+    figcaption a { font-weight:700; }
+    footer { border-top:1px solid var(--line); padding:22px 24px 36px; color:var(--muted); }
+    @media (max-width: 900px) {
+      h1 { font-size:32px; line-height:1.16; }
+      header { padding:44px 24px 26px; }
+      .lead { font-size:17px; }
+      .section-head { display:block; }
+      .section-head p { margin-top:8px; }
+      .grid, .points { grid-template-columns:1fr; }
+      .panel { padding:18px; }
+      .image-grid { grid-template-columns:repeat(2, minmax(0, 1fr)); }
+      dl div { grid-template-columns:1fr; gap:2px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <p class="eyebrow">文胸商笔内容教程</p>
+      <h1>把胸型痛点、穿衣场景和商品结构讲清楚</h1>
+      <p class="lead">这份教程围绕文胸商笔常见的标题写法、卖点买点和封面拍摄方式，帮助商家把“为什么需要这件内衣”表达得更具体、更可拍、更容易被用户代入。</p>
+      <nav>
+        <a href="#title-tricks">通用标题技巧</a>
+        <a href="#title-cutins">不同切入点标题教程</a>
+        <a href="#selling-buying">不同卖点买点</a>
+        <a href="#image-guide">商品图拍摄形式教程</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="band" id="title-tricks">
+      <div class="section-head"><h2>通用标题技巧</h2><p>标题要从用户正在遇到的问题出发，再把商品的结构、材质或结果讲具体。</p></div>
+      <div class="grid">
+        <article class="panel">
+          <h3>数字要写能帮用户判断的数字</h3>
+          <p>写杯型、尺码、销量、厚度、价格、使用次数，而不是为了有数字硬塞数字。</p>
+          <dl>
+            <div><dt>适合卖点</dt><dd>尺码明确、销量强、参数强、价格带清晰、改版迭代款。</dd></div>
+            <div><dt>为什么管用</dt><dd>数字能降低判断成本，让用户知道这件内衣强在哪里。</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/69fdeee9000000003601f04d" target="_blank" rel="noopener noreferrer">一句“夏天不用戴胸贴”，已售5.7w件！</a><a href="https://www.xiaohongshu.com/explore/67d574d1000000001c00f069" target="_blank" rel="noopener noreferrer">30+💰能让我直接穿着睡觉👙！穿了和没穿一样</a><a href="https://www.xiaohongshu.com/explore/68dce7310000000005000813" target="_blank" rel="noopener noreferrer">70E大胸博主平时都在穿什么显瘦内衣👙</a><a href="https://www.xiaohongshu.com/explore/69a03760000000001d011f1f" target="_blank" rel="noopener noreferrer">不愧是卖了11w件的圆圆王……</a><a href="https://www.xiaohongshu.com/explore/69d5bd86000000001a02bcd1" target="_blank" rel="noopener noreferrer">0.1cm！！够了吗🥹</a></div>
+        </article>
+        
+
+        <article class="panel">
+          <h3>先写痛点，再写产品</h3>
+          <p>用“空杯/不透/下垂/胸贴/勒痕/宽胸距”等用户原话开头，再接解决方式。</p>
+          <dl>
+            <div><dt>适合卖点</dt><dd>痛点明确、解决方案清晰、视觉效果明显的产品。</dd></div>
+            <div><dt>为什么管用</dt><dd>用户先被自己的问题抓住，再愿意看商品怎么解决。</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/688c95fd000000002501983a" target="_blank" rel="noopener noreferrer">胸贴党都超爱的无痕内衣！</a><a href="https://www.xiaohongshu.com/explore/67fe3312000000000b02c96c" target="_blank" rel="noopener noreferrer">离大谱！大胸秒变平A！谁有这个需求！</a><a href="https://www.xiaohongshu.com/explore/69de0cef000000001d01994d" target="_blank" rel="noopener noreferrer">低领的安全感真的很重要！别再戴胸贴了！！</a><a href="https://www.xiaohongshu.com/explore/69871eff000000000e03dd10" target="_blank" rel="noopener noreferrer">底围紧却空杯的真正原因 90%的人都不了解‼️</a><a href="https://www.xiaohongshu.com/explore/690dd08f00000000040165ab" target="_blank" rel="noopener noreferrer">偶买噶，垂了20年的🐻，被这件内衣救活了‼️</a></div>
+        </article>
+        
+
+        <article class="panel">
+          <h3>人群和胸型不要省略</h3>
+          <p>把 75A、70E、80D、BCD 杯、大胸、小胸、圆盘胸、宽胸距直接写进标题。</p>
+          <dl>
+            <div><dt>适合卖点</dt><dd>适配性强、尺码焦虑强、胸型差异明显的文胸。</dd></div>
+            <div><dt>为什么管用</dt><dd>用户会先判断“是不是我能穿”，越具体越像在对她说话。</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/68d1f3cd0000000013011562" target="_blank" rel="noopener noreferrer">夯！80D拯救下垂🐻！多维度实测提拉显小</a><a href="https://www.xiaohongshu.com/explore/694ff09d000000001e013186" target="_blank" rel="noopener noreferrer">听劝！75A圆盘胸+宽胸距的姐妹集合啦！😭</a><a href="https://www.xiaohongshu.com/explore/68dce7310000000005000813" target="_blank" rel="noopener noreferrer">70E大胸博主平时都在穿什么显瘦内衣👙</a><a href="https://www.xiaohongshu.com/explore/69de11c2000000001a0306c7" target="_blank" rel="noopener noreferrer">牛❗️外扩下垂❗️终于可以穿上美背细肩带了❗️</a><a href="https://www.xiaohongshu.com/explore/67cb11b8000000002901d663" target="_blank" rel="noopener noreferrer">大胸别找了‼️这真的是我找到最稳的无肩带👙</a></div>
+        </article>
+        
+
+        <article class="panel">
+          <h3>把穿衣场景写具体</h3>
+          <p>写白 T、薄透正肩 T、低领、吊带、露背、婚纱照、运动、上课通勤等场景。</p>
+          <dl>
+            <div><dt>适合卖点</dt><dd>隐形、美背、低领、无肩带、速干、无痕类产品。</dd></div>
+            <div><dt>为什么管用</dt><dd>文胸不是孤立购买，用户买的是某件衣服终于能穿出门。</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/68a58ba9000000001d038ebd" target="_blank" rel="noopener noreferrer">一衣五穿的美背内衣 穿搭博主实名认证！</a><a href="https://www.xiaohongshu.com/explore/688b2eb000000000030272a0" target="_blank" rel="noopener noreferrer">穿露背装小吊带也不用担心内衣外露啦</a><a href="https://www.xiaohongshu.com/explore/69e8d5bc000000001d01c3a8" target="_blank" rel="noopener noreferrer">低领内衣“三姐妹”…凑齐了！夏天大杀四方！</a><a href="https://www.xiaohongshu.com/explore/69de0cef000000001d01994d" target="_blank" rel="noopener noreferrer">低领的安全感真的很重要！别再戴胸贴了！！</a><a href="https://www.xiaohongshu.com/explore/67f88468000000001c01c1a5" target="_blank" rel="noopener noreferrer">薄透正肩T里的隐形内衣：29.9+全固定杯！</a></div>
+        </article>
+        
+
+        <article class="panel">
+          <h3>把用户反馈写成信任感</h3>
+          <p>写回购、听劝、评论区反馈、看过人数、已售、姐妹反馈，不要只写品牌自夸。</p>
+          <dl>
+            <div><dt>适合卖点</dt><dd>复购强、老客多、评论反馈多、改版回应快的商品。</dd></div>
+            <div><dt>为什么管用</dt><dd>用户会觉得这件产品已经被同类人验证过。</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/697e0acc000000000a02b0f7" target="_blank" rel="noopener noreferrer">啊啊啊啊啊！9万多人看过甜妹内衣盲盒来咯！</a><a href="https://www.xiaohongshu.com/explore/68d138d7000000001302850a" target="_blank" rel="noopener noreferrer">我真的听劝！！大胸显小内衣新增全罩杯款啦🉑</a><a href="https://www.xiaohongshu.com/explore/68d4d2fc000000000b03f23e" target="_blank" rel="noopener noreferrer">这件内衣被回购了一件又一件!</a><a href="https://www.xiaohongshu.com/explore/69636621000000000d00bf91" target="_blank" rel="noopener noreferrer">一个颜色我能买五件！！因为这个颜色巨隐形！！</a><a href="https://www.xiaohongshu.com/explore/695ba0bf000000000a03fd73" target="_blank" rel="noopener noreferrer">又又又回购的内衣！！便宜又好穿！！十分推荐🔥</a></div>
+        </article>
+        
+
+        <article class="panel">
+          <h3>参数和结构要翻译成体感</h3>
+          <p>写 0.1cm、纸片、低领、细肩带、全罩杯、侧收，再补它带来的安全感或舒适感。</p>
+          <dl>
+            <div><dt>适合卖点</dt><dd>结构、面料、杯型、肩带、支撑设计有差异的款。</dd></div>
+            <div><dt>为什么管用</dt><dd>用户不一定懂结构，但能听懂“更隐形、更稳、更不空杯”。</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/68fb31a9000000000503122d" target="_blank" rel="noopener noreferrer">内衣分享 | 微聚拢+蕾丝的貌美组合</a><a href="https://www.xiaohongshu.com/explore/68a994f7000000001d009f7d" target="_blank" rel="noopener noreferrer">能兜住大胸的纸片人内衣！有承托还隐形不透</a><a href="https://www.xiaohongshu.com/explore/69b56dea0000000023016366" target="_blank" rel="noopener noreferrer">薄如纸片 稳稳托胸！纸片人粉底液内衣！</a><a href="https://www.xiaohongshu.com/explore/6a030b430000000037037f90" target="_blank" rel="noopener noreferrer">同行还在抄？姐已经nextlevel 0.5肩带了……</a><a href="https://www.xiaohongshu.com/explore/69d5bd86000000001a02bcd1" target="_blank" rel="noopener noreferrer">0.1cm！！够了吗🥹</a></div>
+        </article>
+        </div>
+    </section>
+    <section class="band" id="title-cutins">
+      <div class="section-head"><h2>不同切入点标题教程</h2><p>不同产品不要套同一个标题模板，先判断这条内容是从胸型、场景、功能、结构还是信任感切入。</p></div>
+      <div class="grid">
+        <article class="panel">
+          <h3>胸型痛点切入</h3>
+          <dl>
+            <div><dt>适合商家</dt><dd>主打大胸显小、小胸聚拢、圆盘胸/宽胸距、空杯、下垂、副乳等明确胸型问题的款。</dd></div>
+            <div><dt>核心公式</dt><dd>胸型问题 + 结果变化 + 适配人群/杯型</dd></div>
+            <div><dt>标题里要写清楚</dt><dd>先点出用户自己的胸型困扰，再写产品带来的可见结果，比如显小、上托、圆胸、不卡杯。</dd></div>
+            <div><dt>不要这样写</dt><dd>不要只写“显瘦内衣/聚拢内衣”，没有胸型和结果，用户不知道是不是为自己准备的。</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/69733bad0000000028022683" target="_blank" rel="noopener noreferrer">终于有懂我的内衣了！大胸显小提拉防下垂！</a><a href="https://www.xiaohongshu.com/explore/69649712000000000d00a2fc" target="_blank" rel="noopener noreferrer">大胸爆改平A，选对内衣显瘦易如反掌！</a><a href="https://www.xiaohongshu.com/explore/67fe3312000000000b02c96c" target="_blank" rel="noopener noreferrer">离大谱！大胸秒变平A！谁有这个需求！</a><a href="https://www.xiaohongshu.com/explore/69871eff000000000e03dd10" target="_blank" rel="noopener noreferrer">底围紧却空杯的真正原因 90%的人都不了解‼️</a><a href="https://www.xiaohongshu.com/explore/69d894c8000000001a02bdf9" target="_blank" rel="noopener noreferrer">原来宽胸距圆盘也能有沟？我泰激动了老婆😍</a></div>
+        </article>
+        
+
+        <article class="panel">
+          <h3>穿衣场景切入</h3>
+          <dl>
+            <div><dt>适合商家</dt><dd>适合美背、低领、露背、吊带、白 T、正肩 T、衬衫、婚纱照、通勤穿搭等场景款。</dd></div>
+            <div><dt>核心公式</dt><dd>具体衣服/场景 + 原本尴尬 + 这件内衣怎么解决</dd></div>
+            <div><dt>标题里要写清楚</dt><dd>把衣服场景写具体，让用户立刻联想到衣柜里的那件衣服。</dd></div>
+            <div><dt>不要这样写</dt><dd>不要只写“百搭/好穿”，要写“穿露背装”“薄透正肩 T”“低领不用胸贴”。</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/68a58ba9000000001d038ebd" target="_blank" rel="noopener noreferrer">一衣五穿的美背内衣 穿搭博主实名认证！</a><a href="https://www.xiaohongshu.com/explore/688b2eb000000000030272a0" target="_blank" rel="noopener noreferrer">穿露背装小吊带也不用担心内衣外露啦</a><a href="https://www.xiaohongshu.com/explore/69de0cef000000001d01994d" target="_blank" rel="noopener noreferrer">低领的安全感真的很重要！别再戴胸贴了！！</a><a href="https://www.xiaohongshu.com/explore/69cb1f35000000002301f671" target="_blank" rel="noopener noreferrer">好看到没边了，可以搭配露肩装的bra</a><a href="https://www.xiaohongshu.com/explore/67f88468000000001c01c1a5" target="_blank" rel="noopener noreferrer">薄透正肩T里的隐形内衣：29.9+全固定杯！</a></div>
+        </article>
+        
+
+        <article class="panel">
+          <h3>功能结果切入</h3>
+          <dl>
+            <div><dt>适合商家</dt><dd>适合主打无痕、透气、速干、无肩带、防滑、可睡觉穿、久穿不勒的功能型产品。</dd></div>
+            <div><dt>核心公式</dt><dd>功能卖点 + 使用时长/场景 + 体感结果</dd></div>
+            <div><dt>标题里要写清楚</dt><dd>不要停留在功能词本身，要补一句用户能感受到的结果。</dd></div>
+            <div><dt>不要这样写</dt><dd>不要只堆“无痕透气舒适”，可以写成“夏天不用戴胸贴”“穿着睡觉也不勒”。</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/695485f7000000001e02e4c6" target="_blank" rel="noopener noreferrer">为长时间运动而生的速干内衣！</a><a href="https://www.xiaohongshu.com/explore/684ce5d10000000022007cc8" target="_blank" rel="noopener noreferrer">夏日超薄一片式内衣💗穿衣显瘦没得说！</a><a href="https://www.xiaohongshu.com/explore/69b56dea0000000023016366" target="_blank" rel="noopener noreferrer">薄如纸片 稳稳托胸！纸片人粉底液内衣！</a><a href="https://www.xiaohongshu.com/explore/67d574d1000000001c00f069" target="_blank" rel="noopener noreferrer">30+💰能让我直接穿着睡觉👙！穿了和没穿一样</a><a href="https://www.xiaohongshu.com/explore/6846a884000000000f038bf6" target="_blank" rel="noopener noreferrer">不勒轮胎印！裸感无束缚！显小显圆提拉！</a></div>
+        </article>
+        
+
+        <article class="panel">
+          <h3>材质结构切入</h3>
+          <dl>
+            <div><dt>适合商家</dt><dd>适合有杯型、肩带、侧比、蕾丝、薄杯、0.1cm、全罩杯、低领结构等可解释细节的款。</dd></div>
+            <div><dt>核心公式</dt><dd>结构/材质细节 + 为什么这样设计 + 解决哪个问题</dd></div>
+            <div><dt>标题里要写清楚</dt><dd>把看得见的结构词写出来，并解释它对应的胸型或穿衣问题。</dd></div>
+            <div><dt>不要这样写</dt><dd>不要只说“版型好”，要写清楚是低领、细肩带、全罩杯、薄杯还是蕾丝承托。</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/68fb31a9000000000503122d" target="_blank" rel="noopener noreferrer">内衣分享 | 微聚拢+蕾丝的貌美组合</a><a href="https://www.xiaohongshu.com/explore/693418df000000001e02a9ac" target="_blank" rel="noopener noreferrer">舒服蕾奶皮搭扣款🆚奶油蕾丝详解！</a><a href="https://www.xiaohongshu.com/explore/68a994f7000000001d009f7d" target="_blank" rel="noopener noreferrer">能兜住大胸的纸片人内衣！有承托还隐形不透</a><a href="https://www.xiaohongshu.com/explore/6a030b430000000037037f90" target="_blank" rel="noopener noreferrer">同行还在抄？姐已经nextlevel 0.5肩带了……</a><a href="https://www.xiaohongshu.com/explore/69d5bd86000000001a02bcd1" target="_blank" rel="noopener noreferrer">0.1cm！！够了吗🥹</a></div>
+        </article>
+        
+
+        <article class="panel">
+          <h3>反馈信任切入</h3>
+          <dl>
+            <div><dt>适合商家</dt><dd>适合有回购、销量、评论反馈、听劝改版、老客催更、订单反馈的产品。</dd></div>
+            <div><dt>核心公式</dt><dd>用户反馈/销量信号 + 商家回应 + 产品结果</dd></div>
+            <div><dt>标题里要写清楚</dt><dd>先让用户知道不是商家自夸，而是被真实需求推着做出来。</dd></div>
+            <div><dt>不要这样写</dt><dd>不要空泛写“很多人喜欢”，要写回购、看过人数、已售、听劝、反馈等具体信号。</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/697e0acc000000000a02b0f7" target="_blank" rel="noopener noreferrer">啊啊啊啊啊！9万多人看过甜妹内衣盲盒来咯！</a><a href="https://www.xiaohongshu.com/explore/69fdeee9000000003601f04d" target="_blank" rel="noopener noreferrer">一句“夏天不用戴胸贴”，已售5.7w件！</a><a href="https://www.xiaohongshu.com/explore/68d138d7000000001302850a" target="_blank" rel="noopener noreferrer">我真的听劝！！大胸显小内衣新增全罩杯款啦🉑</a><a href="https://www.xiaohongshu.com/explore/68d4d2fc000000000b03f23e" target="_blank" rel="noopener noreferrer">这件内衣被回购了一件又一件!</a><a href="https://www.xiaohongshu.com/explore/695ba0bf000000000a03fd73" target="_blank" rel="noopener noreferrer">又又又回购的内衣！！便宜又好穿！！十分推荐🔥</a></div>
+        </article>
+        </div>
+    </section>
+    <section class="band" id="selling-buying">
+      <div class="section-head"><h2>不同卖点买点</h2><p>卖点是产品有什么，买点是用户为什么现在需要它。商笔标题和封面要同时回答这两个问题。</p></div>
+      <div class="grid points">
+        <article class="panel point-panel">
+          <h3>大胸显小、提拉、防下垂</h3>
+          <dl>
+            <div><dt>买点</dt><dd>大胸用户想让上半身更薄、更利落，通勤、上课、拍照时不显壮不下垂。</dd></div>
+            <div><dt>适合人群</dt><dd>D 杯以上、大胸下垂、副乳明显、希望视觉显瘦的用户。</dd></div>
+            <div><dt>标题怎么写</dt><dd>把杯型/胸型写出来，再写显小、提拉、防下垂的可见变化。</dd></div>
+            <div><dt>内容怎么证明</dt><dd>用上身对比、侧面厚度、衣服外观、承托细节来证明。</dd></div>
+            <div><dt>可复用表达</dt><dd>大胸爆改平A / 80D拯救下垂 / 大胸显小提拉 / 承托还隐形</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/68d1f3cd0000000013011562" target="_blank" rel="noopener noreferrer">夯！80D拯救下垂🐻！多维度实测提拉显小</a><a href="https://www.xiaohongshu.com/explore/69733bad0000000028022683" target="_blank" rel="noopener noreferrer">终于有懂我的内衣了！大胸显小提拉防下垂！</a><a href="https://www.xiaohongshu.com/explore/69649712000000000d00a2fc" target="_blank" rel="noopener noreferrer">大胸爆改平A，选对内衣显瘦易如反掌！</a><a href="https://www.xiaohongshu.com/explore/67fe3312000000000b02c96c" target="_blank" rel="noopener noreferrer">离大谱！大胸秒变平A！谁有这个需求！</a><a href="https://www.xiaohongshu.com/explore/68356b6f000000001101eb03" target="_blank" rel="noopener noreferrer">大胸显小就是很显瘦啊！视觉显瘦20斤！</a></div>
+        </article>
+        
+
+        <article class="panel point-panel">
+          <h3>小胸聚拢、圆盘胸/宽胸距调整</h3>
+          <dl>
+            <div><dt>买点</dt><dd>小胸用户想要自然饱满、不空杯、不假大空，穿衣服更有曲线。</dd></div>
+            <div><dt>适合人群</dt><dd>A/B 杯、小胸、圆盘胸、宽胸距、容易空杯的人。</dd></div>
+            <div><dt>标题怎么写</dt><dd>直接写胸型问题，再写聚拢、圆胸、上托、不卡杯。</dd></div>
+            <div><dt>内容怎么证明</dt><dd>用手持结构、上身前后、杯型贴合和低领效果证明。</dd></div>
+            <div><dt>可复用表达</dt><dd>75A圆盘胸 / 宽胸距集合 / 告别假大空 / 妈生自然饱满</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/694ff09d000000001e013186" target="_blank" rel="noopener noreferrer">听劝！75A圆盘胸+宽胸距的姐妹集合啦！😭</a><a href="https://www.xiaohongshu.com/explore/673d34ff0000000007028698" target="_blank" rel="noopener noreferrer">稳稳上托敲自然～小胸找到本命内衣了💓</a><a href="https://www.xiaohongshu.com/explore/6920238a000000001e0279ba" target="_blank" rel="noopener noreferrer">小胸快看！！告别假大空 get妈生自然饱满</a><a href="https://www.xiaohongshu.com/explore/69871eff000000000e03dd10" target="_blank" rel="noopener noreferrer">底围紧却空杯的真正原因 90%的人都不了解‼️</a><a href="https://www.xiaohongshu.com/explore/69d894c8000000001a02bdf9" target="_blank" rel="noopener noreferrer">原来宽胸距圆盘也能有沟？我泰激动了老婆😍</a></div>
+        </article>
+        
+
+        <article class="panel point-panel">
+          <h3>无痕、薄杯、透气、凉感</h3>
+          <dl>
+            <div><dt>买点</dt><dd>夏天、薄衣服、贴身 T 恤下不想露边、不想闷、不想有痕迹。</dd></div>
+            <div><dt>适合人群</dt><dd>夏季通勤、薄 T/衬衫、怕闷热、怕内衣边印的人。</dd></div>
+            <div><dt>标题怎么写</dt><dd>把薄、透气、无痕和具体衣服一起写。</dd></div>
+            <div><dt>内容怎么证明</dt><dd>用强光、白 T、手持厚度、透气/凉感画面证明。</dd></div>
+            <div><dt>可复用表达</dt><dd>薄如纸片 / 0.1cm / 会呼吸 / 强光下不透 / 夏日超薄</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/684ce5d10000000022007cc8" target="_blank" rel="noopener noreferrer">夏日超薄一片式内衣💗穿衣显瘦没得说！</a><a href="https://www.xiaohongshu.com/explore/69b56dea0000000023016366" target="_blank" rel="noopener noreferrer">薄如纸片 稳稳托胸！纸片人粉底液内衣！</a><a href="https://www.xiaohongshu.com/explore/68664316000000002203fec4" target="_blank" rel="noopener noreferrer">只想焊在身上 被这件“会呼吸”的内衣拿捏</a><a href="https://www.xiaohongshu.com/explore/69737310000000000b01015c" target="_blank" rel="noopener noreferrer">强光下live图！字透的很清楚！内衣是一点没透</a><a href="https://www.xiaohongshu.com/explore/69d5bd86000000001a02bcd1" target="_blank" rel="noopener noreferrer">0.1cm！！够了吗🥹</a></div>
+        </article>
+        
+
+        <article class="panel point-panel">
+          <h3>美背、低领、露背、吊带适配</h3>
+          <dl>
+            <div><dt>买点</dt><dd>用户想穿漂亮衣服时不露内衣、不靠胸贴、不破坏穿搭。</dd></div>
+            <div><dt>适合人群</dt><dd>爱穿吊带、露背、低领、正肩 T、婚纱照或度假穿搭的人。</dd></div>
+            <div><dt>标题怎么写</dt><dd>具体写衣服场景，再写不用胸贴/不外露/低领安全感。</dd></div>
+            <div><dt>内容怎么证明</dt><dd>用同一件衣服的上身图、多角度背面、领口高度展示。</dd></div>
+            <div><dt>可复用表达</dt><dd>穿露背装不用担心 / 低领安全感 / 吊带可以随便穿 / 胸贴出局</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/68a58ba9000000001d038ebd" target="_blank" rel="noopener noreferrer">一衣五穿的美背内衣 穿搭博主实名认证！</a><a href="https://www.xiaohongshu.com/explore/688b2eb000000000030272a0" target="_blank" rel="noopener noreferrer">穿露背装小吊带也不用担心内衣外露啦</a><a href="https://www.xiaohongshu.com/explore/69de0cef000000001d01994d" target="_blank" rel="noopener noreferrer">低领的安全感真的很重要！别再戴胸贴了！！</a><a href="https://www.xiaohongshu.com/explore/69cb1f35000000002301f671" target="_blank" rel="noopener noreferrer">好看到没边了，可以搭配露肩装的bra</a><a href="https://www.xiaohongshu.com/explore/695cdaa6000000000d009999" target="_blank" rel="noopener noreferrer">有了这个美背内衣，胸贴直接出局out</a></div>
+        </article>
+        
+
+        <article class="panel point-panel">
+          <h3>无肩带、防滑、胸贴替代</h3>
+          <dl>
+            <div><dt>买点</dt><dd>穿抹胸、婚纱、一字肩时，需要稳、不掉、不勒、比胸贴更舒服。</dd></div>
+            <div><dt>适合人群</dt><dd>无肩带穿搭、婚纱照、礼服、肩颈露肤场景。</dd></div>
+            <div><dt>标题怎么写</dt><dd>把“不要胸贴/不掉/防滑/无肩带”写成场景解决方案。</dd></div>
+            <div><dt>内容怎么证明</dt><dd>用抬手、转身、上身活动、结构细节和侧面稳定性证明。</dd></div>
+            <div><dt>可复用表达</dt><dd>别再戴胸贴 / 不掉无肩带 / 胸贴党爱用 / 稳到离谱</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/688c95fd000000002501983a" target="_blank" rel="noopener noreferrer">胸贴党都超爱的无痕内衣！</a><a href="https://www.xiaohongshu.com/explore/683066fc0000000023012f6f" target="_blank" rel="noopener noreferrer">平胸小胸不掉无肩带内衣🔥姐做出来啦！</a><a href="https://www.xiaohongshu.com/explore/69de0cef000000001d01994d" target="_blank" rel="noopener noreferrer">低领的安全感真的很重要！别再戴胸贴了！！</a><a href="https://www.xiaohongshu.com/explore/69a7f8dc000000001a026794" target="_blank" rel="noopener noreferrer">75E姐妹说这张照片是穿着我家无肩带拍的📷</a><a href="https://www.xiaohongshu.com/explore/685e3f3d00000000230051ed" target="_blank" rel="noopener noreferrer">内衣想防震显小千万不要买太贵的</a></div>
+        </article>
+        
+
+        <article class="panel point-panel">
+          <h3>运动支撑、速干、防震</h3>
+          <dl>
+            <div><dt>买点</dt><dd>运动、长时间活动时不晃、不闷、不黏，洗后干得快。</dd></div>
+            <div><dt>适合人群</dt><dd>运动健身、上课通勤、长时间在外、怕汗闷的人。</dd></div>
+            <div><dt>标题怎么写</dt><dd>写运动时长/活动场景 + 速干/防震/稳定结果。</dd></div>
+            <div><dt>内容怎么证明</dt><dd>用运动上身、面料近景、湿干对比、支撑结构说明。</dd></div>
+            <div><dt>可复用表达</dt><dd>长时间运动而生 / 速干内衣 / 防震显小 / 稳稳托住</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/695485f7000000001e02e4c6" target="_blank" rel="noopener noreferrer">为长时间运动而生的速干内衣！</a><a href="https://www.xiaohongshu.com/explore/697fff22000000001a01fd45" target="_blank" rel="noopener noreferrer">爆卖上万件舒适内衣！夏天有它就够了！</a><a href="https://www.xiaohongshu.com/explore/685e3f3d00000000230051ed" target="_blank" rel="noopener noreferrer">内衣想防震显小千万不要买太贵的</a><a href="https://www.xiaohongshu.com/explore/69034a390000000004023255" target="_blank" rel="noopener noreferrer">StormShare｜柔软力量的舒适底气</a><a href="https://www.xiaohongshu.com/explore/68bbd7d4000000001d0298ac" target="_blank" rel="noopener noreferrer">大数据请把我推给小胸！聚拢内衣真的好用！！</a></div>
+        </article>
+        
+
+        <article class="panel point-panel">
+          <h3>睡眠/居家/全天舒适</h3>
+          <dl>
+            <div><dt>买点</dt><dd>用户想要下班、睡觉、居家也能穿，不勒不压不束缚。</dd></div>
+            <div><dt>适合人群</dt><dd>30+、居家、睡眠内衣、讨厌钢圈和勒痕的人。</dd></div>
+            <div><dt>标题怎么写</dt><dd>用“穿着睡觉”“穿了和没穿一样”“焊在身上”表达体感。</dd></div>
+            <div><dt>内容怎么证明</dt><dd>用柔软拉伸、真人坐躺、手捏面料、长时间穿着反馈证明。</dd></div>
+            <div><dt>可复用表达</dt><dd>穿着睡觉 / 像没穿一样 / 裸感无束缚 / 焊在身上</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/67d574d1000000001c00f069" target="_blank" rel="noopener noreferrer">30+💰能让我直接穿着睡觉👙！穿了和没穿一样</a><a href="https://www.xiaohongshu.com/explore/68664316000000002203fec4" target="_blank" rel="noopener noreferrer">只想焊在身上 被这件“会呼吸”的内衣拿捏</a><a href="https://www.xiaohongshu.com/explore/68e8edf9000000000703b484" target="_blank" rel="noopener noreferrer">Vocali！几乎everyday焊在身上了………</a><a href="https://www.xiaohongshu.com/explore/6846a884000000000f038bf6" target="_blank" rel="noopener noreferrer">不勒轮胎印！裸感无束缚！显小显圆提拉！</a><a href="https://www.xiaohongshu.com/explore/695ba0bf000000000a03fd73" target="_blank" rel="noopener noreferrer">又又又回购的内衣！！便宜又好穿！！十分推荐🔥</a></div>
+        </article>
+        
+
+        <article class="panel point-panel">
+          <h3>蕾丝、颜值、可外穿</h3>
+          <dl>
+            <div><dt>买点</dt><dd>用户希望内衣不只是功能品，也能搭配开衫、衬衫、低领外穿。</dd></div>
+            <div><dt>适合人群</dt><dd>喜欢漂亮款、拍照穿搭、法式/甜妹/辣妹风格的人。</dd></div>
+            <div><dt>标题怎么写</dt><dd>把美貌、蕾丝、穿搭风格和具体搭配放在一起。</dd></div>
+            <div><dt>内容怎么证明</dt><dd>用上身搭配、面料细节、领口露出效果、不同颜色展示。</dd></div>
+            <div><dt>可复用表达</dt><dd>貌美组合 / 仙气轻盈 / 百搭款 / 可以搭配露肩装</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/68fb31a9000000000503122d" target="_blank" rel="noopener noreferrer">内衣分享 | 微聚拢+蕾丝的貌美组合</a><a href="https://www.xiaohongshu.com/explore/69730e120000000021028cad" target="_blank" rel="noopener noreferrer">里性Homie｜超绝美貌款内衣🤍</a><a href="https://www.xiaohongshu.com/explore/69cb1f35000000002301f671" target="_blank" rel="noopener noreferrer">好看到没边了，可以搭配露肩装的bra</a><a href="https://www.xiaohongshu.com/explore/69a5382400000000160090b5" target="_blank" rel="noopener noreferrer">里性Homie | 绝美的百搭款内衣sharing~</a><a href="https://www.xiaohongshu.com/explore/68917a2a00000000250188d6" target="_blank" rel="noopener noreferrer">OOTD | #我的夏日内衣要无痕舒适+仙气轻盈</a></div>
+        </article>
+        
+
+        <article class="panel point-panel">
+          <h3>多色、套装、货盘丰富</h3>
+          <dl>
+            <div><dt>买点</dt><dd>用户想一次选到肤色、黑色、浅色、彩色等不同穿搭需求。</dd></div>
+            <div><dt>适合人群</dt><dd>基础款、多色款、盲盒、套装、复购补色商品。</dd></div>
+            <div><dt>标题怎么写</dt><dd>写颜色数量、回购多个颜色、同色多件、盲盒/套装选择。</dd></div>
+            <div><dt>内容怎么证明</dt><dd>用多色平铺、货架陈列、包装盒、穿搭对照展示。</dd></div>
+            <div><dt>可复用表达</dt><dd>一个颜色买五件 / 新增4个颜色 / 回购所有颜色 / 内衣盲盒</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/69b3b7b2000000002102c3d4" target="_blank" rel="noopener noreferrer">在这里就和大家告别啦😭我们闭店了</a><a href="https://www.xiaohongshu.com/explore/69636621000000000d00bf91" target="_blank" rel="noopener noreferrer">一个颜色我能买五件！！因为这个颜色巨隐形！！</a><a href="https://www.xiaohongshu.com/explore/69e101b00000000023006695" target="_blank" rel="noopener noreferrer">新增加4个颜色老婆们！！</a><a href="https://www.xiaohongshu.com/explore/69ac0519000000001b01ddad" target="_blank" rel="noopener noreferrer">我回购了所有颜色！</a><a href="https://www.xiaohongshu.com/explore/6957d231000000001e0247a3" target="_blank" rel="noopener noreferrer">谁懂啊！单件才10几块的内衣盲盒真的美哭了</a></div>
+        </article>
+        
+
+        <article class="panel point-panel">
+          <h3>听劝改版、销量、回购、评论反馈</h3>
+          <dl>
+            <div><dt>买点</dt><dd>用户担心踩雷，需要看到其他用户买过、穿过、催过、反馈过。</dd></div>
+            <div><dt>适合人群</dt><dd>新店信任不足、复购款、老客多、评论区反馈明确的商家。</dd></div>
+            <div><dt>标题怎么写</dt><dd>把回购、已售、看过人数、听劝、新增款写成信任开头。</dd></div>
+            <div><dt>内容怎么证明</dt><dd>用评论截图、订单/销量、改版过程、老客反馈截图证明。</dd></div>
+            <div><dt>可复用表达</dt><dd>已售5.7w件 / 回购不下五次 / 听劝 / 反馈才是招牌</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/697e0acc000000000a02b0f7" target="_blank" rel="noopener noreferrer">啊啊啊啊啊！9万多人看过甜妹内衣盲盒来咯！</a><a href="https://www.xiaohongshu.com/explore/69fdeee9000000003601f04d" target="_blank" rel="noopener noreferrer">一句“夏天不用戴胸贴”，已售5.7w件！</a><a href="https://www.xiaohongshu.com/explore/68d138d7000000001302850a" target="_blank" rel="noopener noreferrer">我真的听劝！！大胸显小内衣新增全罩杯款啦🉑</a><a href="https://www.xiaohongshu.com/explore/68d4d2fc000000000b03f23e" target="_blank" rel="noopener noreferrer">这件内衣被回购了一件又一件!</a><a href="https://www.xiaohongshu.com/explore/69d8868c000000001a027146" target="_blank" rel="noopener noreferrer">大胸🐻姐妹们，你们的反馈才是真正的招牌</a></div>
+        </article>
+        </div>
+    </section>
+    <section class="band" id="image-guide">
+      <div class="section-head"><h2>商品图拍摄形式教程</h2><p>封面不是只拍好看，还要让用户一眼看懂这件内衣解决什么穿衣或胸型问题。</p></div>
+      
+        <section class="image-section">
+          <div class="image-copy">
+            <h3>上身穿搭图</h3>
+            <p class="fit"><strong>适合：</strong>美背、低领、吊带、白 T、衬衫、薄透上衣、开衫外穿等需要让用户看穿衣效果的款。</p>
+            <ul><li>先选一件真实衣服，而不是只拍内衣本体。</li><li>画面里要看得到领口、肩带、背部或外衣透度。</li><li>文案写清楚“这件衣服为什么需要这款内衣”。</li></ul>
+          </div>
+          <div class="image-grid">
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/68a58ba9000000001d038ebd" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/68a58ba9000000001d038ebd.jpg" alt="例图 1" loading="lazy">
+              </a>
+              <figcaption><strong>例图 1</strong><span>一衣多穿，把美背内衣和不同衣服放在同一张封面里。</span><a href="https://www.xiaohongshu.com/explore/68a58ba9000000001d038ebd" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/688b2eb000000000030272a0" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/688b2eb000000000030272a0.jpg" alt="例图 2" loading="lazy">
+              </a>
+              <figcaption><strong>例图 2</strong><span>露背/吊带场景直接上身，让用户看到不外露。</span><a href="https://www.xiaohongshu.com/explore/688b2eb000000000030272a0" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69a5382400000000160090b5" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69a5382400000000160090b5.jpg" alt="例图 3" loading="lazy">
+              </a>
+              <figcaption><strong>例图 3</strong><span>衬衫和吊带叠穿，适合讲百搭款。</span><a href="https://www.xiaohongshu.com/explore/69a5382400000000160090b5" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69a00c95000000002603dd5f" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69a00c95000000002603dd5f.jpg" alt="例图 4" loading="lazy">
+              </a>
+              <figcaption><strong>例图 4</strong><span>真实镜拍小胸穿搭，适合讲排骨胸/小胸适配。</span><a href="https://www.xiaohongshu.com/explore/69a00c95000000002603dd5f" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/67f88468000000001c01c1a5" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/67f88468000000001c01c1a5.jpg" alt="例图 5" loading="lazy">
+              </a>
+              <figcaption><strong>例图 5</strong><span>薄透正肩 T 场景，先解决“会不会透/显痕”。</span><a href="https://www.xiaohongshu.com/explore/67f88468000000001c01c1a5" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            </div>
+        </section>
+        
+
+        <section class="image-section">
+          <div class="image-copy">
+            <h3>大胸/小胸身材测评图</h3>
+            <p class="fit"><strong>适合：</strong>大胸显小、小胸聚拢、圆盘胸、宽胸距、空杯、防下垂等胸型适配款。</p>
+            <ul><li>真人上身要保留胸型差异，不要过度修图。</li><li>可以用前后对比、侧面厚度、穿衣显瘦来证明。</li><li>标题直接写杯型或胸型，让对应用户马上停下。</li></ul>
+          </div>
+          <div class="image-grid">
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69733bad0000000028022683" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69733bad0000000028022683.jpg" alt="例图 1" loading="lazy">
+              </a>
+              <figcaption><strong>例图 1</strong><span>大胸显小前后感明显，适合做痛点型封面。</span><a href="https://www.xiaohongshu.com/explore/69733bad0000000028022683" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69649712000000000d00a2fc" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69649712000000000d00a2fc.jpg" alt="例图 2" loading="lazy">
+              </a>
+              <figcaption><strong>例图 2</strong><span>用“大胸爆改平A”做视觉结果，点击理由很直白。</span><a href="https://www.xiaohongshu.com/explore/69649712000000000d00a2fc" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/67fe3312000000000b02c96c" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/67fe3312000000000b02c96c.jpg" alt="例图 3" loading="lazy">
+              </a>
+              <figcaption><strong>例图 3</strong><span>人物表情+大字痛点，强化大胸用户的代入。</span><a href="https://www.xiaohongshu.com/explore/67fe3312000000000b02c96c" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/68356b6f000000001101eb03" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/68356b6f000000001101eb03.jpg" alt="例图 4" loading="lazy">
+              </a>
+              <figcaption><strong>例图 4</strong><span>侧面对比讲“视觉显瘦”，比只拍正面更有说服力。</span><a href="https://www.xiaohongshu.com/explore/68356b6f000000001101eb03" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/694e03180000000022022fb9" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/694e03180000000022022fb9.jpg" alt="例图 5" loading="lazy">
+              </a>
+              <figcaption><strong>例图 5</strong><span>多套穿衣效果图，适合做尺码/胸型购物指南。</span><a href="https://www.xiaohongshu.com/explore/694e03180000000022022fb9" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            </div>
+        </section>
+        
+
+        <section class="image-section">
+          <div class="image-copy">
+            <h3>商品平铺图</h3>
+            <p class="fit"><strong>适合：</strong>基础款、多色款、蕾丝款、无钢圈款、结构清楚且颜值在线的产品。</p>
+            <ul><li>背景干净，先把杯型、肩带、颜色露清楚。</li><li>可以搭配衣物、花、标签、包装，但不要抢走产品主体。</li><li>适合做“款式清楚”“颜色选择”“一眼看质感”的封面。</li></ul>
+          </div>
+          <div class="image-grid">
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/68664316000000002203fec4" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/68664316000000002203fec4.jpg" alt="例图 1" loading="lazy">
+              </a>
+              <figcaption><strong>例图 1</strong><span>黑白平铺，适合让用户先看版型和颜色。</span><a href="https://www.xiaohongshu.com/explore/68664316000000002203fec4" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/699c8700000000001d027d70" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/699c8700000000001d027d70.jpg" alt="例图 2" loading="lazy">
+              </a>
+              <figcaption><strong>例图 2</strong><span>单品平铺+干净背景，突出杯型圆润。</span><a href="https://www.xiaohongshu.com/explore/699c8700000000001d027d70" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/698a8b0b000000002801f8ef" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/698a8b0b000000002801f8ef.jpg" alt="例图 3" loading="lazy">
+              </a>
+              <figcaption><strong>例图 3</strong><span>两件同框，适合讲日常基础款。</span><a href="https://www.xiaohongshu.com/explore/698a8b0b000000002801f8ef" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/6959e5df000000001e0314d2" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/6959e5df000000001e0314d2.jpg" alt="例图 4" loading="lazy">
+              </a>
+              <figcaption><strong>例图 4</strong><span>深色平铺，适合秋冬显瘦款。</span><a href="https://www.xiaohongshu.com/explore/6959e5df000000001e0314d2" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/67ee683e000000001b039492" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/67ee683e000000001b039492.jpg" alt="例图 5" loading="lazy">
+              </a>
+              <figcaption><strong>例图 5</strong><span>三色平铺，适合做基础色选择。</span><a href="https://www.xiaohongshu.com/explore/67ee683e000000001b039492" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            </div>
+        </section>
+        
+
+        <section class="image-section">
+          <div class="image-copy">
+            <h3>手持/局部细节图</h3>
+            <p class="fit"><strong>适合：</strong>薄杯、软支撑、纸片人、肩带、搭扣、蕾丝、杯垫、弹力、低领结构等需要解释手感和结构的款。</p>
+            <ul><li>手要真的参与动作：捏、拉、拎、折、对比厚度。</li><li>局部画面配一句功能解释，比如“0.1cm”“薄如纸片”“承托不空”。</li><li>适合和标题里的参数/结构卖点互相证明。</li></ul>
+          </div>
+          <div class="image-grid">
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/694ff09d000000001e013186" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/694ff09d000000001e013186.jpg" alt="例图 1" loading="lazy">
+              </a>
+              <figcaption><strong>例图 1</strong><span>手持杯型讲宽胸距/圆盘胸，结构点很直观。</span><a href="https://www.xiaohongshu.com/explore/694ff09d000000001e013186" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/68a994f7000000001d009f7d" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/68a994f7000000001d009f7d.jpg" alt="例图 2" loading="lazy">
+              </a>
+              <figcaption><strong>例图 2</strong><span>拉出纸片感，能证明薄和承托。</span><a href="https://www.xiaohongshu.com/explore/68a994f7000000001d009f7d" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69b56dea0000000023016366" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69b56dea0000000023016366.jpg" alt="例图 3" loading="lazy">
+              </a>
+              <figcaption><strong>例图 3</strong><span>侧面厚度对比，适合讲比纸片薄但稳。</span><a href="https://www.xiaohongshu.com/explore/69b56dea0000000023016366" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/68c7e311000000001d025f6a" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/68c7e311000000001d025f6a.jpg" alt="例图 4" loading="lazy">
+              </a>
+              <figcaption><strong>例图 4</strong><span>手持黄色内衣展示柔软度和回购理由。</span><a href="https://www.xiaohongshu.com/explore/68c7e311000000001d025f6a" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69a8f8530000000022022ed5" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69a8f8530000000022022ed5.jpg" alt="例图 5" loading="lazy">
+              </a>
+              <figcaption><strong>例图 5</strong><span>手拿露背内衣，先让用户看清背部结构。</span><a href="https://www.xiaohongshu.com/explore/69a8f8530000000022022ed5" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            </div>
+        </section>
+        
+
+        <section class="image-section">
+          <div class="image-copy">
+            <h3>人台图</h3>
+            <p class="fit"><strong>适合：</strong>低领、美背、吊带、全罩杯、版型结构需要稳定展示，但不一定需要真人露脸的款。</p>
+            <ul><li>人台要拍正面、侧面或背面中的关键角度。</li><li>可以叠穿一件衣服，展示领口、背部和肩带位置。</li><li>适合讲版型结构，但要避免画面太像普通详情图。</li></ul>
+          </div>
+          <div class="image-grid">
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69d0feb3000000001d0189de" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69d0feb3000000001d0189de.jpg" alt="例图 1" loading="lazy">
+              </a>
+              <figcaption><strong>例图 1</strong><span>人台正反对比，适合讲低领和肩带位置。</span><a href="https://www.xiaohongshu.com/explore/69d0feb3000000001d0189de" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/6a030b430000000037037f90" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/6a030b430000000037037f90.jpg" alt="例图 2" loading="lazy">
+              </a>
+              <figcaption><strong>例图 2</strong><span>0.5 肩带在人台上更容易看清。</span><a href="https://www.xiaohongshu.com/explore/6a030b430000000037037f90" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69dfaeec000000001d019619" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69dfaeec000000001d019619.jpg" alt="例图 3" loading="lazy">
+              </a>
+              <figcaption><strong>例图 3</strong><span>背心叠穿人台，直接展示领口低度。</span><a href="https://www.xiaohongshu.com/explore/69dfaeec000000001d019619" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69dfb552000000001a0320f1" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69dfb552000000001a0320f1.jpg" alt="例图 4" loading="lazy">
+              </a>
+              <figcaption><strong>例图 4</strong><span>人台+反馈截图，适合讲新品调整。</span><a href="https://www.xiaohongshu.com/explore/69dfb552000000001a0320f1" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69d519e80000000023021847" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69d519e80000000023021847.jpg" alt="例图 5" loading="lazy">
+              </a>
+              <figcaption><strong>例图 5</strong><span>吊带叠穿人台，说明不用胸贴的穿搭效果。</span><a href="https://www.xiaohongshu.com/explore/69d519e80000000023021847" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            </div>
+        </section>
+        
+
+        <section class="image-section">
+          <div class="image-copy">
+            <h3>纯文字问题封面</h3>
+            <p class="fit"><strong>适合：</strong>胸型知识、选款方法、改版故事、后续通知、痛点解释比商品图更能抓人的内容。</p>
+            <ul><li>背景要简单，文字要大，问题要像用户会说的话。</li><li>适合写“为什么会空杯”“怎么选”“后续来了”。</li><li>文字封面后面的正文要真的给答案，不能只做标题党。</li></ul>
+          </div>
+          <div class="image-grid">
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69f1dbba000000003701f3d6" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69f1dbba000000003701f3d6.jpg" alt="例图 1" loading="lazy">
+              </a>
+              <figcaption><strong>例图 1</strong><span>一句明确需求，适合新品/改款预告。</span><a href="https://www.xiaohongshu.com/explore/69f1dbba000000003701f3d6" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69c889b8000000002800a0d6" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69c889b8000000002800a0d6.jpg" alt="例图 2" loading="lazy">
+              </a>
+              <figcaption><strong>例图 2</strong><span>用故事口吻解释为什么做这款大胸显小内衣。</span><a href="https://www.xiaohongshu.com/explore/69c889b8000000002800a0d6" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69871eff000000000e03dd10" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69871eff000000000e03dd10.jpg" alt="例图 3" loading="lazy">
+              </a>
+              <figcaption><strong>例图 3</strong><span>把底围和空杯原因讲成知识问题。</span><a href="https://www.xiaohongshu.com/explore/69871eff000000000e03dd10" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69d894c8000000001a02bdf9" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69d894c8000000001a02bdf9.jpg" alt="例图 4" loading="lazy">
+              </a>
+              <figcaption><strong>例图 4</strong><span>粉底文字封面，适合讲圆盘胸/宽胸距。</span><a href="https://www.xiaohongshu.com/explore/69d894c8000000001a02bdf9" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69daec98000000002301d811" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69daec98000000002301d811.jpg" alt="例图 5" loading="lazy">
+              </a>
+              <figcaption><strong>例图 5</strong><span>两款怎么选，用纯文字降低理解门槛。</span><a href="https://www.xiaohongshu.com/explore/69daec98000000002301d811" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            </div>
+        </section>
+        
+
+        <section class="image-section">
+          <div class="image-copy">
+            <h3>拼图对比/多宫格</h3>
+            <p class="fit"><strong>适合：</strong>需要同时讲多个角度、多个颜色、穿前穿后、产品+上身、平铺+真人的款。</p>
+            <ul><li>每格只承担一个信息点，不要把所有字塞满。</li><li>适合做“没穿/穿了”“正面/背面”“产品/上身”组合。</li><li>最好保留一个主图焦点，其余图做补充证据。</li></ul>
+          </div>
+          <div class="image-grid">
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/68d1f3cd0000000013011562" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/68d1f3cd0000000013011562.jpg" alt="例图 1" loading="lazy">
+              </a>
+              <figcaption><strong>例图 1</strong><span>多维度测评，适合把提拉显小一次讲完。</span><a href="https://www.xiaohongshu.com/explore/68d1f3cd0000000013011562" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/683066fc0000000023012f6f" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/683066fc0000000023012f6f.jpg" alt="例图 2" loading="lazy">
+              </a>
+              <figcaption><strong>例图 2</strong><span>没穿/穿了对比，适合无肩带稳定性。</span><a href="https://www.xiaohongshu.com/explore/683066fc0000000023012f6f" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/68d4d2fc000000000b03f23e" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/68d4d2fc000000000b03f23e.jpg" alt="例图 3" loading="lazy">
+              </a>
+              <figcaption><strong>例图 3</strong><span>产品+穿搭拼图，适合讲同一件内衣反复回购。</span><a href="https://www.xiaohongshu.com/explore/68d4d2fc000000000b03f23e" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69de0cef000000001d01994d" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69de0cef000000001d01994d.jpg" alt="例图 4" loading="lazy">
+              </a>
+              <figcaption><strong>例图 4</strong><span>上身对比突出低领安全感。</span><a href="https://www.xiaohongshu.com/explore/69de0cef000000001d01994d" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69789574000000000b008d0a" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69789574000000000b008d0a.jpg" alt="例图 5" loading="lazy">
+              </a>
+              <figcaption><strong>例图 5</strong><span>背心场景+产品图组合，适合新手购物指南。</span><a href="https://www.xiaohongshu.com/explore/69789574000000000b008d0a" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            </div>
+        </section>
+        
+
+        <section class="image-section">
+          <div class="image-copy">
+            <h3>评论/订单/销量信任图</h3>
+            <p class="fit"><strong>适合：</strong>复购强、评论反馈多、销量亮眼、老客催更、用户晒图明确的款。</p>
+            <ul><li>截图要可读，但不要让截图占满到看不见产品。</li><li>可以把订单、评论、聊天记录和产品图组合。</li><li>封面文案要把信任点翻译成“为什么值得买”。</li></ul>
+          </div>
+          <div class="image-grid">
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/697e0acc000000000a02b0f7" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/697e0acc000000000a02b0f7.jpg" alt="例图 1" loading="lazy">
+              </a>
+              <figcaption><strong>例图 1</strong><span>评论/盲盒反馈放进封面，先建立人群热度。</span><a href="https://www.xiaohongshu.com/explore/697e0acc000000000a02b0f7" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69fdeee9000000003601f04d" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69fdeee9000000003601f04d.jpg" alt="例图 2" loading="lazy">
+              </a>
+              <figcaption><strong>例图 2</strong><span>销量数字+产品图，让用户知道不是冷门款。</span><a href="https://www.xiaohongshu.com/explore/69fdeee9000000003601f04d" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/67d574d1000000001c00f069" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/67d574d1000000001c00f069.jpg" alt="例图 3" loading="lazy">
+              </a>
+              <figcaption><strong>例图 3</strong><span>订单反馈和真人出镜结合，适合回购型产品。</span><a href="https://www.xiaohongshu.com/explore/67d574d1000000001c00f069" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69d8868c000000001a027146" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69d8868c000000001a027146.jpg" alt="例图 4" loading="lazy">
+              </a>
+              <figcaption><strong>例图 4</strong><span>评论截图直接证明“反馈才是招牌”。</span><a href="https://www.xiaohongshu.com/explore/69d8868c000000001a027146" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69aadb1c000000001d012fad" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69aadb1c000000001d012fad.jpg" alt="例图 5" loading="lazy">
+              </a>
+              <figcaption><strong>例图 5</strong><span>聊天记录式封面，适合讲真实用户反馈。</span><a href="https://www.xiaohongshu.com/explore/69aadb1c000000001d012fad" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            </div>
+        </section>
+        
+
+        <section class="image-section">
+          <div class="image-copy">
+            <h3>多色/货盘陈列图</h3>
+            <p class="fit"><strong>适合：</strong>基础款、多色款、套装、盲盒、复购补色、礼盒包装、同版不同颜色的商品。</p>
+            <ul><li>颜色要排整齐，让用户一眼知道能选什么。</li><li>可以用包装盒、衣架、平铺、手持陈列来展示货盘。</li><li>标题可以配合写“回购所有颜色”“新增颜色”“内衣盲盒”。</li></ul>
+          </div>
+          <div class="image-grid">
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69b3b7b2000000002102c3d4" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69b3b7b2000000002102c3d4.jpg" alt="例图 1" loading="lazy">
+              </a>
+              <figcaption><strong>例图 1</strong><span>衣架+多色陈列，适合展示货盘丰富度。</span><a href="https://www.xiaohongshu.com/explore/69b3b7b2000000002102c3d4" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69e101b00000000023006695" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69e101b00000000023006695.jpg" alt="例图 2" loading="lazy">
+              </a>
+              <figcaption><strong>例图 2</strong><span>多色堆叠，适合讲新增颜色。</span><a href="https://www.xiaohongshu.com/explore/69e101b00000000023006695" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/693a85b8000000001f009a9a" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/693a85b8000000001f009a9a.jpg" alt="例图 3" loading="lazy">
+              </a>
+              <figcaption><strong>例图 3</strong><span>手持多色，适合让颜色成为主视觉。</span><a href="https://www.xiaohongshu.com/explore/693a85b8000000001f009a9a" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69ac0519000000001b01ddad" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69ac0519000000001b01ddad.jpg" alt="例图 4" loading="lazy">
+              </a>
+              <figcaption><strong>例图 4</strong><span>几款同框平铺，适合讲回购补色。</span><a href="https://www.xiaohongshu.com/explore/69ac0519000000001b01ddad" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/6957d231000000001e0247a3" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/6957d231000000001e0247a3.jpg" alt="例图 5" loading="lazy">
+              </a>
+              <figcaption><strong>例图 5</strong><span>包装盒组合，适合盲盒/套装型内容。</span><a href="https://www.xiaohongshu.com/explore/6957d231000000001e0247a3" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            </div>
+        </section>
+        
+
+        <section class="image-section">
+          <div class="image-copy">
+            <h3>工厂/研发/参数证明图</h3>
+            <p class="fit"><strong>适合：</strong>有结构改版、杯型参数、胸型知识、测量对比、设计逻辑可讲的商家。</p>
+            <ul><li>把参数画出来、圈出来或量出来，比如胸距、杯型、肩带、厚度。</li><li>可以用手绘图、测量图、结构标注图，不一定要工厂实拍。</li><li>讲参数时必须对应用户结果，比如不空杯、更显小、更稳。</li></ul>
+          </div>
+          <div class="image-grid">
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/68fb31a9000000000503122d" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/68fb31a9000000000503122d.jpg" alt="例图 1" loading="lazy">
+              </a>
+              <figcaption><strong>例图 1</strong><span>在产品图上标结构点，适合讲杯型和聚拢逻辑。</span><a href="https://www.xiaohongshu.com/explore/68fb31a9000000000503122d" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/68d138d7000000001302850a" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/68d138d7000000001302850a.jpg" alt="例图 2" loading="lazy">
+              </a>
+              <figcaption><strong>例图 2</strong><span>U 型杯/圆圆杯标注，适合解释显小版型。</span><a href="https://www.xiaohongshu.com/explore/68d138d7000000001302850a" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69d733d60000000023020bcb" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69d733d60000000023020bcb.jpg" alt="例图 3" loading="lazy">
+              </a>
+              <figcaption><strong>例图 3</strong><span>手绘圆盘胸和宽间距，让胸型知识更直观。</span><a href="https://www.xiaohongshu.com/explore/69d733d60000000023020bcb" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/68f8570a000000000503b617" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/68f8570a000000000503b617.jpg" alt="例图 4" loading="lazy">
+              </a>
+              <figcaption><strong>例图 4</strong><span>胸型解释+产品图，适合做选款教育。</span><a href="https://www.xiaohongshu.com/explore/68f8570a000000000503b617" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/696f89e3000000000b01086d" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/696f89e3000000000b01086d.jpg" alt="例图 5" loading="lazy">
+              </a>
+              <figcaption><strong>例图 5</strong><span>尺子测量对比，适合讲原版和仿版差异。</span><a href="https://www.xiaohongshu.com/explore/696f89e3000000000b01086d" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            </div>
+        </section>
+        
+
+        <section class="image-section">
+          <div class="image-copy">
+            <h3>真人讲解式封面</h3>
+            <p class="fit"><strong>适合：</strong>需要商家/博主解释原因、做测评、讲回购、讲避坑、讲不同人群怎么选的内容。</p>
+            <ul><li>人要和产品发生关系：手持、指向、拉伸、穿上或展示。</li><li>大字只写一个问题，不要把整段口播搬上封面。</li><li>适合做视频封面，让用户一眼知道这条会讲什么。</li></ul>
+          </div>
+          <div class="image-grid">
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/6747e4a90000000006015a4e" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/6747e4a90000000006015a4e.jpg" alt="例图 1" loading="lazy">
+              </a>
+              <figcaption><strong>例图 1</strong><span>真人手持产品，适合讲回购和使用体验。</span><a href="https://www.xiaohongshu.com/explore/6747e4a90000000006015a4e" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/68dce7310000000005000813" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/68dce7310000000005000813.jpg" alt="例图 2" loading="lazy">
+              </a>
+              <figcaption><strong>例图 2</strong><span>博主身份+产品展示，适合讲大胸显瘦经验。</span><a href="https://www.xiaohongshu.com/explore/68dce7310000000005000813" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/68aef66c000000001d01c90d" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/68aef66c000000001d01c90d.jpg" alt="例图 3" loading="lazy">
+              </a>
+              <figcaption><strong>例图 3</strong><span>真人讲解无痕内衣，适合做视频入口。</span><a href="https://www.xiaohongshu.com/explore/68aef66c000000001d01c90d" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/6863476f0000000015022b21" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/6863476f0000000015022b21.jpg" alt="例图 4" loading="lazy">
+              </a>
+              <figcaption><strong>例图 4</strong><span>讲解型封面配对错提示，适合做避坑内容。</span><a href="https://www.xiaohongshu.com/explore/6863476f0000000015022b21" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/695cdaa6000000000d009999" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/695cdaa6000000000d009999.jpg" alt="例图 5" loading="lazy">
+              </a>
+              <figcaption><strong>例图 5</strong><span>手持美背内衣，直接说明胸贴替代场景。</span><a href="https://www.xiaohongshu.com/explore/695cdaa6000000000d009999" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            </div>
+        </section>
+        
+    </section>
+  </main>
+  <footer><div class="wrap">所有标题例子和例图都可点击跳转到原笔记。</div></footer>
+</body>
+</html>

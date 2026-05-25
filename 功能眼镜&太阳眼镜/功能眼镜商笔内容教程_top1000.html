@@ -1,0 +1,1039 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>功能眼镜商笔内容教程</title>
+  <style>
+    :root {
+      --ink:#17201f; --muted:#5a6764; --line:#dce5e1; --paper:#fbfbf8;
+      --soft:#edf5f4; --warm:#fff1dc; --green:#1f6b61; --amber:#9a6531; --blue:#435f7a;
+    }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",Arial,sans-serif; color:var(--ink); background:var(--paper); line-height:1.64; overflow-x:hidden; }
+    header, main, section, .wrap, .band, .grid, .panel { min-width:0; max-width:100%; }
+    h1,h2,h3,h4,p,a,dd,li,figcaption span { overflow-wrap:anywhere; word-break:break-word; }
+    a { color:var(--green); text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    header { padding:56px 24px 30px; background:linear-gradient(135deg,#f5fbfa 0%,#fff2dd 48%,#f3f4ee 100%); border-bottom:1px solid var(--line); }
+    .wrap { max-width:1180px; margin:0 auto; }
+    .eyebrow { color:var(--amber); font-weight:760; margin:0 0 10px; }
+    h1 { margin:0; font-size:40px; line-height:1.14; letter-spacing:0; max-width:1120px; }
+    .lead { max-width:860px; margin:16px 0 0; color:#40514d; font-size:18px; }
+    nav { display:flex; gap:10px; flex-wrap:wrap; margin-top:26px; }
+    nav a { border:1px solid rgba(31,107,97,.35); border-radius:999px; padding:8px 14px; background:rgba(255,255,255,.78); color:#20584f; font-weight:720; }
+    main { padding:36px 24px 72px; }
+    section.band { margin:0 auto 44px; max-width:1180px; }
+    .section-head { display:flex; gap:22px; justify-content:space-between; align-items:end; margin-bottom:18px; border-bottom:1px solid var(--line); padding-bottom:12px; }
+    .section-head h2 { margin:0; font-size:27px; letter-spacing:0; }
+    .section-head p { margin:0; color:var(--muted); max-width:660px; }
+    .grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; }
+    .panel { background:#fff; border:1px solid var(--line); border-radius:8px; padding:20px; min-width:0; box-shadow:0 10px 24px rgba(37,53,49,.04); }
+    .panel h3 { margin:0 0 10px; font-size:20px; letter-spacing:0; }
+    .panel h4 { margin:16px 0 8px; font-size:15px; color:#263b36; }
+    .panel p { margin:0 0 10px; color:#40504d; }
+    dl { margin:0; display:grid; gap:9px; }
+    dl div { display:grid; grid-template-columns:106px 1fr; gap:10px; }
+    dt { color:var(--blue); font-weight:760; }
+    dd { margin:0; color:#40504d; min-width:0; }
+    .example-links { display:grid; gap:8px; }
+    .example-links a { display:block; padding:9px 11px; border-left:3px solid var(--green); background:#f0f7f5; border-radius:6px; color:#214f48; }
+    .points { grid-template-columns:repeat(2,minmax(0,1fr)); }
+    .point-panel h3 { color:#8a5730; }
+    .image-section { border-top:1px solid var(--line); padding:26px 0; }
+    .image-copy { max-width:930px; margin-bottom:14px; }
+    .image-copy h3 { margin:0 0 8px; font-size:22px; }
+    .image-copy .fit { margin:0 0 8px; color:#3f504d; }
+    .image-copy ul { margin:0; padding-left:20px; color:#40504d; }
+    .image-grid { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:12px; }
+    .image-example { margin:0; background:#fff; border:1px solid var(--line); border-radius:8px; overflow:hidden; min-width:0; }
+    .image-frame { display:block; aspect-ratio:3/4; background:#eef4f1; overflow:hidden; }
+    .image-frame img { width:100%; height:100%; object-fit:cover; display:block; }
+    figcaption { padding:10px; display:grid; gap:5px; font-size:13px; line-height:1.45; color:#53615e; }
+    figcaption strong { color:#17201f; }
+    figcaption a { font-weight:720; }
+    footer { border-top:1px solid var(--line); padding:22px 24px 36px; color:var(--muted); }
+    @media (max-width:900px) {
+      h1 { font-size:32px; line-height:1.16; }
+      header { padding:44px 24px 26px; }
+      .lead { font-size:17px; }
+      .section-head { display:block; }
+      .section-head p { margin-top:8px; }
+      .grid,.points { grid-template-columns:1fr; }
+      .panel { padding:18px; }
+      .image-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+      dl div { grid-template-columns:1fr; gap:2px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <p class="eyebrow">功能眼镜商笔内容教程</p>
+      <h1>把脸型、镜片功能和出门场景讲成用户能马上判断的购买理由</h1>
+      <p class="lead">功能眼镜不是只卖“好看”。标题要让用户知道这副镜子适不适合自己的脸型、近视情况和出门场景；封面要把上脸比例、镜片实测、套镜结构、户外/开车/旅行场景拍清楚。</p>
+      <nav>
+        <a href="#title-tricks">通用标题技巧</a>
+        <a href="#title-cutins">不同切入点标题教程</a>
+        <a href="#selling-buying">不同卖点买点</a>
+        <a href="#image-guide">商品图拍摄形式教程</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="band" id="title-tricks">
+      <div class="section-head"><h2>通用标题技巧</h2><p>功能眼镜标题要先帮用户筛选：脸型能不能戴、镜片有没有用、近视方不方便、出门场景是否刚好需要。</p></div>
+      <div class="grid">
+        <article class="panel">
+          <h3>把脸型/头围写成筛选条件</h3>
+          <p>直接写方圆脸、脸宽脸胖、59大头、宽脸、遮颧骨、不卡头，让用户先判断是不是自己。</p>
+          <dl>
+            <div><dt>适合卖点</dt><dd>加宽镜框、大框墨镜、猫眼框、素颜镜、不卡太阳穴的版型。</dd></div>
+            <div><dt>为什么管用</dt><dd>眼镜强依赖脸型，越具体的脸型条件越能降低用户试错成本。</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/69345b5b000000001b022ecb" target="_blank" rel="noopener noreferrer">方圆脸能毕业的眼镜篇‼️遮颧骨➕不卡头版型</a><a href="https://www.xiaohongshu.com/explore/6932fbcc000000000d03f611" target="_blank" rel="noopener noreferrer">妈耶！方圆脸➕59大头选到了不卡头眼镜遮颧骨</a><a href="https://www.xiaohongshu.com/explore/68881c73000000001d00fba7" target="_blank" rel="noopener noreferrer">59大头也不勒‼️真正显脸小折叠墨镜</a><a href="https://www.xiaohongshu.com/explore/69b96ad4000000001d0186a5" target="_blank" rel="noopener noreferrer">加宽到15厘米的墨镜真的适合大脸！</a><a href="https://www.xiaohongshu.com/explore/689db4ac000000001d01ebcf" target="_blank" rel="noopener noreferrer">大头大脸才懂这个“比脸宽”不卡头的素颜眼镜</a></div>
+        </article>
+        
+
+        <article class="panel">
+          <h3>参数后面必须跟使用结果</h3>
+          <p>UV400 后面接不伤眼、防晒；偏光后面接开车不刺眼；清晰度后面接视野更舒服。</p>
+          <dl>
+            <div><dt>适合卖点</dt><dd>防晒墨镜、偏光镜、变色镜、运动护目镜、开车通勤墨镜。</dd></div>
+            <div><dt>为什么管用</dt><dd>参数本身不够有购买感，结果才是用户能立刻理解的利益点。</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/69de3d510000000023013564" target="_blank" rel="noopener noreferrer">改版了三次🥹才做出来的镜片清晰度啊啊啊！</a><a href="https://www.xiaohongshu.com/explore/68c60685000000001d008959" target="_blank" rel="noopener noreferrer">关于我不到30💰买到一副不伤眼的UV400墨镜！</a><a href="https://www.xiaohongshu.com/explore/69b2d3fb000000002203ab36" target="_blank" rel="noopener noreferrer">偏光和非偏光，很多人都选错</a><a href="https://www.xiaohongshu.com/explore/67cbad100000000028029323" target="_blank" rel="noopener noreferrer">24.9💰我挖到了一副UV400不伤眼的防晒墨镜！</a><a href="https://www.xiaohongshu.com/explore/69d65062000000002102e732" target="_blank" rel="noopener noreferrer">捡漏！UV400！淘到国外360+肯豆风偏光墨镜</a></div>
+        </article>
+        
+
+        <article class="panel">
+          <h3>先写场景，再写眼镜</h3>
+          <p>用登山、三亚、海边、五一出游、开车通勤、骑行这些场景开头。</p>
+          <dl>
+            <div><dt>适合卖点</dt><dd>旅行出片款、户外护目款、车内偏光款、春夏防晒款。</dd></div>
+            <div><dt>为什么管用</dt><dd>功能眼镜很多购买发生在出门前，场景能直接触发“我这次也需要”。</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/6958b689000000001e02026b" target="_blank" rel="noopener noreferrer">登顶黄山秘诀：锁死这幅护目镜🥽➕阿迪冷帽</a><a href="https://www.xiaohongshu.com/explore/698b27da000000001a02c9ff" target="_blank" rel="noopener noreferrer">要去三亚旅游🏖️的姐妹，我就一条穿搭建议…</a><a href="https://www.xiaohongshu.com/explore/69d4a1ec00000000220016bd" target="_blank" rel="noopener noreferrer">开车通勤🚗被这副墨镜贵气到了✨</a><a href="https://www.xiaohongshu.com/explore/69eef2e9000000001f0018c8" target="_blank" rel="noopener noreferrer">五一出游！我将把这墨镜焊在脸上😎。。。</a><a href="https://www.xiaohongshu.com/explore/6998572c000000000d00a483" target="_blank" rel="noopener noreferrer">玉龙雪山登顶，，这墨镜🕶️才是出片神器！</a></div>
+        </article>
+        
+
+        <article class="panel">
+          <h3>风格词要绑定镜型元素</h3>
+          <p>老钱风写金丝/茶片/玳瑁，猫眼写脸型修饰，Y2K 写刀锋/运动感，复古写圆框/茶棕。</p>
+          <dl>
+            <div><dt>适合卖点</dt><dd>造型款墨镜、同款、复古款、猫眼款、穿搭感强的镜框。</dd></div>
+            <div><dt>为什么管用</dt><dd>风格词容易泛化，镜型元素能让用户一眼知道这副眼镜的具体气质。</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/695335f800000000210317eb" target="_blank" rel="noopener noreferrer">🕶️被追问无数次的老钱风墨镜，泰裤辣</a><a href="https://www.xiaohongshu.com/explore/697b7b37000000000d009736" target="_blank" rel="noopener noreferrer">老钱风墨镜焊死！这副金框茶片美到窒息😭</a><a href="https://www.xiaohongshu.com/explore/69c66598000000002200c45c" target="_blank" rel="noopener noreferrer">Y2K墨镜才是穿搭作弊器</a><a href="https://www.xiaohongshu.com/explore/6803aa4e000000000b01fe5e" target="_blank" rel="noopener noreferrer">猫眼墨镜🕶️真的好显脸小啊😭</a><a href="https://www.xiaohongshu.com/explore/69c612940000000023026d6d" target="_blank" rel="noopener noreferrer">🕶️勃艮第红墨镜，老钱风拿捏了！</a></div>
+        </article>
+        
+
+        <article class="panel">
+          <h3>低价要和质感/参数一起出现</h3>
+          <p>写 18.9、24.9、99、清仓、平替时，同一句补上 UV400、偏光、原包装或大牌元素。</p>
+          <dl>
+            <div><dt>适合卖点</dt><dd>平价款、捡漏款、尾货清仓、大牌平替、基础墨镜。</dd></div>
+            <div><dt>为什么管用</dt><dd>用户会担心低价眼镜伤眼或廉价，所以低价必须被功能和质感托住。</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/69c40469000000002200d9ee" target="_blank" rel="noopener noreferrer">善良使我定价18.9。。。🥹</a><a href="https://www.xiaohongshu.com/explore/683d8c9100000000230007ae" target="_blank" rel="noopener noreferrer">谁懂😭18.9块💰挖到rococ平替质感美晕了。。。</a><a href="https://www.xiaohongshu.com/explore/67cbad100000000028029323" target="_blank" rel="noopener noreferrer">24.9💰我挖到了一副UV400不伤眼的防晒墨镜！</a><a href="https://www.xiaohongshu.com/explore/69d9f375000000002302215b" target="_blank" rel="noopener noreferrer">rococ平替！！善良使我定价18.9💰。。。</a><a href="https://www.xiaohongshu.com/explore/69e42425000000002200daef" target="_blank" rel="noopener noreferrer">18.9块💰拿下UV400墨镜夯爆了好吗！！！！！</a></div>
+        </article>
+        
+
+        <article class="panel">
+          <h3>用提问/避坑解释复杂选择</h3>
+          <p>偏光和非偏光怎么选、近视眼想戴墨镜怎么办、劣质墨镜能不能买，都适合用问题开头。</p>
+          <dl>
+            <div><dt>适合卖点</dt><dd>需要教育用户的镜片功能、套镜结构、偏光防晒、避坑测评。</dd></div>
+            <div><dt>为什么管用</dt><dd>复杂功能很难一句卖点讲完，问题能让用户愿意点进去看解释。</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/688bb634000000002501e03c" target="_blank" rel="noopener noreferrer">不是只有贵的墨镜才清晰才好吧？😅😅</a><a href="https://www.xiaohongshu.com/explore/6783e3fb0000000020025e11" target="_blank" rel="noopener noreferrer">买墨镜一定要做好攻略‼️劣质墨镜真不能乱买</a><a href="https://www.xiaohongshu.com/explore/69b2d3fb000000002203ab36" target="_blank" rel="noopener noreferrer">偏光和非偏光，很多人都选错</a><a href="https://www.xiaohongshu.com/explore/6821c3a40000000023010106" target="_blank" rel="noopener noreferrer">原来不是只有贵的墨镜才清晰啊啊啊😭！</a><a href="https://www.xiaohongshu.com/explore/69d74c6600000000230055a5" target="_blank" rel="noopener noreferrer">近视眼想戴墨镜怎么办？不想丑丑的夹片呀！</a></div>
+        </article>
+        </div>
+    </section>
+    <section class="band" id="title-cutins">
+      <div class="section-head"><h2>不同切入点标题教程</h2><p>同一副眼镜可以从脸型、镜片、近视、户外、通勤、风格、价格不同角度切入，但第一句话必须明确。</p></div>
+      <div class="grid">
+        <article class="panel">
+          <h3>脸型适配切入</h3>
+          <dl>
+            <div><dt>适合商家</dt><dd>主打方圆脸、脸宽脸胖、大头、遮颧骨、显脸小、不卡太阳穴的镜框。</dd></div>
+            <div><dt>核心公式</dt><dd>脸型/头围问题 + 镜框解决方案 + 上脸结果</dd></div>
+            <div><dt>标题里要写清楚</dt><dd>写清楚适合什么脸型、镜框哪里宽、遮哪里、戴久会不会卡头。</dd></div>
+            <div><dt>不要这样写</dt><dd>不要只写百搭显脸小，要把方圆脸、宽脸、大头、颧骨、太阳穴这些判断条件写出来。</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/69345b5b000000001b022ecb" target="_blank" rel="noopener noreferrer">方圆脸能毕业的眼镜篇‼️遮颧骨➕不卡头版型</a><a href="https://www.xiaohongshu.com/explore/69ca90db000000002800a9fb" target="_blank" rel="noopener noreferrer">只能方圆脸‼️脸宽脸胖独享眼镜</a><a href="https://www.xiaohongshu.com/explore/6932fbcc000000000d03f611" target="_blank" rel="noopener noreferrer">妈耶！方圆脸➕59大头选到了不卡头眼镜遮颧骨</a><a href="https://www.xiaohongshu.com/explore/692a4d74000000001e029bc3" target="_blank" rel="noopener noreferrer">脸宽脸胖显脸小眼镜‼️记得比脸宽不卡头</a><a href="https://www.xiaohongshu.com/explore/689db4ac000000001d01ebcf" target="_blank" rel="noopener noreferrer">大头大脸才懂这个“比脸宽”不卡头的素颜眼镜</a></div>
+        </article>
+        
+
+        <article class="panel">
+          <h3>镜片参数/护眼切入</h3>
+          <dl>
+            <div><dt>适合商家</dt><dd>主打 UV400、偏光、防紫外线、镜片清晰度、变色、防眩光和不伤眼的墨镜。</dd></div>
+            <div><dt>核心公式</dt><dd>参数/功能 + 用户场景 + 视觉实测结果</dd></div>
+            <div><dt>标题里要写清楚</dt><dd>参数后面要接结果，例如不刺眼、更清晰、开车看得清、太阳下不晕。</dd></div>
+            <div><dt>不要这样写</dt><dd>不要只堆 UV400/偏光，用户需要知道这些参数对眼睛和画面有什么帮助。</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/69de3d510000000023013564" target="_blank" rel="noopener noreferrer">改版了三次🥹才做出来的镜片清晰度啊啊啊！</a><a href="https://www.xiaohongshu.com/explore/688bb634000000002501e03c" target="_blank" rel="noopener noreferrer">不是只有贵的墨镜才清晰才好吧？😅😅</a><a href="https://www.xiaohongshu.com/explore/68c60685000000001d008959" target="_blank" rel="noopener noreferrer">关于我不到30💰买到一副不伤眼的UV400墨镜！</a><a href="https://www.xiaohongshu.com/explore/69b2d3fb000000002203ab36" target="_blank" rel="noopener noreferrer">偏光和非偏光，很多人都选错</a><a href="https://www.xiaohongshu.com/explore/67cbad100000000028029323" target="_blank" rel="noopener noreferrer">24.9💰我挖到了一副UV400不伤眼的防晒墨镜！</a></div>
+        </article>
+        
+
+        <article class="panel">
+          <h3>近视党/套镜切入</h3>
+          <dl>
+            <div><dt>适合商家</dt><dd>适合近视套镜、磁吸墨镜、可配度数、夹片替代、开车/旅行可戴的功能款。</dd></div>
+            <div><dt>核心公式</dt><dd>近视痛点 + 套镜/磁吸设计 + 好看不麻烦</dd></div>
+            <div><dt>标题里要写清楚</dt><dd>近视用户最在意是不是丑、重、压鼻、夹片突兀、能不能秒变墨镜。</dd></div>
+            <div><dt>不要这样写</dt><dd>不要只写近视可戴，要写它为什么比普通夹片、隐形眼镜或单独配墨镜更方便。</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/69ba47420000000022003c1f" target="_blank" rel="noopener noreferrer">不允许还有近视人不知道这副套镜…太香了！</a><a href="https://www.xiaohongshu.com/explore/69cb3ab6000000001a03432e" target="_blank" rel="noopener noreferrer">近视党！怎么没人告诉我套镜这么好戴又好看</a><a href="https://www.xiaohongshu.com/explore/69ccc0c6000000001a02dc17" target="_blank" rel="noopener noreferrer">不允许还有近视人不知道这副套镜…好看好戴</a><a href="https://www.xiaohongshu.com/explore/69c62dd6000000001f003597" target="_blank" rel="noopener noreferrer">近视党 怎么才让我发现有套镜这种好东西！</a><a href="https://www.xiaohongshu.com/explore/69c6465d0000000022027918" target="_blank" rel="noopener noreferrer">近视党福音！套镜墨镜怎么选？轻便不压鼻</a></div>
+        </article>
+        
+
+        <article class="panel">
+          <h3>户外运动/护目切入</h3>
+          <dl>
+            <div><dt>适合商家</dt><dd>适合骑行、爬山、滑雪、徒步、自驾、海边和强紫外线场景的护目镜/运动墨镜。</dd></div>
+            <div><dt>核心公式</dt><dd>具体户外场景 + 护目功能 + 出片/安全感</dd></div>
+            <div><dt>标题里要写清楚</dt><dd>场景越具体越好，写清楚是防风、防晒、防眩光、雪地反光还是骑行护目。</dd></div>
+            <div><dt>不要这样写</dt><dd>不要只写户外必备，户外场景差异很大，爬山、骑行、滑雪、海边要分开讲。</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/68aec92a000000001d005b49" target="_blank" rel="noopener noreferrer">中性风骑行眼镜绝了⚫️可变色‼️</a><a href="https://www.xiaohongshu.com/explore/6958b689000000001e02026b" target="_blank" rel="noopener noreferrer">登顶黄山秘诀：锁死这幅护目镜🥽➕阿迪冷帽</a><a href="https://www.xiaohongshu.com/explore/69d71b45000000002102daa8" target="_blank" rel="noopener noreferrer">户外党都给我冲这副Y2K刀锋🕶护目镜！</a><a href="https://www.xiaohongshu.com/explore/69972b13000000001a032969" target="_blank" rel="noopener noreferrer">谁懂啊😭在小红书挖到了人生护目镜！帅炸了！</a><a href="https://www.xiaohongshu.com/explore/682710cb0000000022006993" target="_blank" rel="noopener noreferrer">🏃‍♀️运动搭子狂喜！三副护目镜美犯规</a></div>
+        </article>
+        
+
+        <article class="panel">
+          <h3>出游/开车场景切入</h3>
+          <dl>
+            <div><dt>适合商家</dt><dd>适合旅行、海边、三亚、五一出游、开车通勤、日常防晒的墨镜。</dd></div>
+            <div><dt>核心公式</dt><dd>出门场景 + 戴上后的状态 + 解决的尴尬</dd></div>
+            <div><dt>标题里要写清楚</dt><dd>写去哪里、做什么、为什么一定要戴，例如出片、防晒、开车不刺眼、素颜也能出门。</dd></div>
+            <div><dt>不要这样写</dt><dd>不要只写春夏必备，要把三亚、海边、车内、早八通勤这些画面说出来。</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/698b27da000000001a02c9ff" target="_blank" rel="noopener noreferrer">要去三亚旅游🏖️的姐妹，我就一条穿搭建议…</a><a href="https://www.xiaohongshu.com/explore/69d4a1ec00000000220016bd" target="_blank" rel="noopener noreferrer">开车通勤🚗被这副墨镜贵气到了✨</a><a href="https://www.xiaohongshu.com/explore/69e4f8560000000021006df2" target="_blank" rel="noopener noreferrer">建议出游就把这副墨镜焊脸上😎。。。</a><a href="https://www.xiaohongshu.com/explore/69eef2e9000000001f0018c8" target="_blank" rel="noopener noreferrer">五一出游！我将把这墨镜焊在脸上😎。。。</a><a href="https://www.xiaohongshu.com/explore/6998572c000000000d00a483" target="_blank" rel="noopener noreferrer">玉龙雪山登顶，，这墨镜🕶️才是出片神器！</a></div>
+        </article>
+        
+
+        <article class="panel">
+          <h3>风格穿搭切入</h3>
+          <dl>
+            <div><dt>适合商家</dt><dd>适合老钱风、猫眼、Y2K、复古、书呆子风、Jennie 同款、茶色/玳瑁等风格款。</dd></div>
+            <div><dt>核心公式</dt><dd>风格词 + 款式元素 + 上脸/穿搭氛围</dd></div>
+            <div><dt>标题里要写清楚</dt><dd>风格词要落到镜型、颜色、材质和穿搭场景，比如猫眼、金丝、玳瑁、茶片。</dd></div>
+            <div><dt>不要这样写</dt><dd>不要所有款都写高级感，风格词要和封面的妆发、穿搭、场景一致。</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/695335f800000000210317eb" target="_blank" rel="noopener noreferrer">🕶️被追问无数次的老钱风墨镜，泰裤辣</a><a href="https://www.xiaohongshu.com/explore/697b7b37000000000d009736" target="_blank" rel="noopener noreferrer">老钱风墨镜焊死！这副金框茶片美到窒息😭</a><a href="https://www.xiaohongshu.com/explore/69c66598000000002200c45c" target="_blank" rel="noopener noreferrer">Y2K墨镜才是穿搭作弊器</a><a href="https://www.xiaohongshu.com/explore/69ad698b000000002202d846" target="_blank" rel="noopener noreferrer">老钱风入门，从一副金丝复古墨镜开始</a><a href="https://www.xiaohongshu.com/explore/6803aa4e000000000b01fe5e" target="_blank" rel="noopener noreferrer">猫眼墨镜🕶️真的好显脸小啊😭</a></div>
+        </article>
+        
+
+        <article class="panel">
+          <h3>价格/平替/捡漏切入</h3>
+          <dl>
+            <div><dt>适合商家</dt><dd>适合平价墨镜、大牌平替、尾货清仓、低价但参数和质感能证明的款。</dd></div>
+            <div><dt>核心公式</dt><dd>价格/对标对象 + 质感或参数 + 捡到便宜的情绪</dd></div>
+            <div><dt>标题里要写清楚</dt><dd>低价后面要接 UV400、偏光、质感、原包装、同款元素，否则容易显得廉价。</dd></div>
+            <div><dt>不要这样写</dt><dd>不要只写便宜，功能眼镜尤其要补充护眼参数和实拍质感。</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/69c40469000000002200d9ee" target="_blank" rel="noopener noreferrer">善良使我定价18.9。。。🥹</a><a href="https://www.xiaohongshu.com/explore/6878b2f6000000001202cc58" target="_blank" rel="noopener noreferrer">收到都说好的高端墨镜清仓！之前700多一副</a><a href="https://www.xiaohongshu.com/explore/683d8c9100000000230007ae" target="_blank" rel="noopener noreferrer">谁懂😭18.9块💰挖到rococ平替质感美晕了。。。</a><a href="https://www.xiaohongshu.com/explore/69b79f970000000023020560" target="_blank" rel="noopener noreferrer">实测20副平价墨镜！大牌平替，又帅又防晒</a><a href="https://www.xiaohongshu.com/explore/69d9f375000000002302215b" target="_blank" rel="noopener noreferrer">rococ平替！！善良使我定价18.9💰。。。</a></div>
+        </article>
+        
+
+        <article class="panel">
+          <h3>老花镜/成熟人群切入</h3>
+          <dl>
+            <div><dt>适合商家</dt><dd>适合老花镜、防蓝光老花镜、送妈妈/爸爸、户外也能戴得体面的功能款。</dd></div>
+            <div><dt>核心公式</dt><dd>人群身份 + 看清/显年轻/不土 + 使用场景</dd></div>
+            <div><dt>标题里要写清楚</dt><dd>老花镜不要只写度数，要写显年轻、户外能戴、看手机看字清楚、送长辈体面。</dd></div>
+            <div><dt>不要这样写</dt><dd>不要把老花镜写成纯功能工具，成熟人群也会在意时髦、气色和质感。</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/69c6143a000000001f00792c" target="_blank" rel="noopener noreferrer">老花镜怎么戴👀👀👀</a><a href="https://www.xiaohongshu.com/explore/68ee415600000000070097d2" target="_blank" rel="noopener noreferrer">户外戴老花镜也能很时髦👓！</a><a href="https://www.xiaohongshu.com/explore/69b216410000000009022ab8" target="_blank" rel="noopener noreferrer">戴上显年轻10岁的老花镜，谁懂啊！</a><a href="https://www.xiaohongshu.com/explore/6963720a000000001a034d92" target="_blank" rel="noopener noreferrer">日本🇯🇵老花镜～原包装！质量好～好用好价‼️</a><a href="https://www.xiaohongshu.com/explore/6964fb80000000000e00f7e8" target="_blank" rel="noopener noreferrer">有品位的女人都在戴的老花镜</a></div>
+        </article>
+        </div>
+    </section>
+    <section class="band" id="selling-buying">
+      <div class="section-head"><h2>不同卖点买点</h2><p>卖点是镜框、镜片和结构；买点是用户在脸型焦虑、太阳刺眼、近视不方便、出游想出片时为什么需要它。</p></div>
+      <div class="grid points">
+        <article class="panel point-panel">
+          <h3>加宽镜框/遮颧骨/不卡头</h3>
+          <dl>
+            <div><dt>买点</dt><dd>宽脸、方圆脸、大头用户怕眼镜显脸更宽、夹太阳穴、压脸型，需要先确认上脸比例。</dd></div>
+            <div><dt>适合人群</dt><dd>方圆脸、脸宽脸胖、颧骨明显、头围偏大、素颜也想显脸小的人。</dd></div>
+            <div><dt>标题怎么写</dt><dd>把脸型条件写在标题前半句，再写加宽、比脸宽、遮颧骨、不卡头这些结果。</dd></div>
+            <div><dt>内容怎么证明</dt><dd>正脸上脸、侧脸、手持多副对比、标注镜框宽度和太阳穴位置。</dd></div>
+            <div><dt>可复用表达</dt><dd>方圆脸必试 / 59大头也不勒 / 比脸宽才遮颧骨 / 加宽不卡头</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/69345b5b000000001b022ecb" target="_blank" rel="noopener noreferrer">方圆脸能毕业的眼镜篇‼️遮颧骨➕不卡头版型</a><a href="https://www.xiaohongshu.com/explore/6932fbcc000000000d03f611" target="_blank" rel="noopener noreferrer">妈耶！方圆脸➕59大头选到了不卡头眼镜遮颧骨</a><a href="https://www.xiaohongshu.com/explore/692a4d74000000001e029bc3" target="_blank" rel="noopener noreferrer">脸宽脸胖显脸小眼镜‼️记得比脸宽不卡头</a><a href="https://www.xiaohongshu.com/explore/689db4ac000000001d01ebcf" target="_blank" rel="noopener noreferrer">大头大脸才懂这个“比脸宽”不卡头的素颜眼镜</a><a href="https://www.xiaohongshu.com/explore/696f8d9c000000002103e2e4" target="_blank" rel="noopener noreferrer">方圆脸素颜超轻眼镜‼️都是不卡头的加宽版</a></div>
+        </article>
+        
+
+        <article class="panel point-panel">
+          <h3>UV400/偏光/高清晰镜片</h3>
+          <dl>
+            <div><dt>买点</dt><dd>用户担心太阳刺眼、劣质镜片伤眼、开车看不清、海边雪地反光强。</dd></div>
+            <div><dt>适合人群</dt><dd>春夏防晒、开车通勤、海边旅行、户外活动、对护眼参数敏感的人。</dd></div>
+            <div><dt>标题怎么写</dt><dd>参数和结果一起写，例如 UV400 不伤眼、偏光不刺眼、清晰度改版。</dd></div>
+            <div><dt>内容怎么证明</dt><dd>拍镜片视角、改版前后、UV 标注、偏光对比、太阳下实际视野。</dd></div>
+            <div><dt>可复用表达</dt><dd>UV400 / 偏光和非偏光 / 镜片清晰度 / 防紫外线 / 不刺眼</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/69de3d510000000023013564" target="_blank" rel="noopener noreferrer">改版了三次🥹才做出来的镜片清晰度啊啊啊！</a><a href="https://www.xiaohongshu.com/explore/68c60685000000001d008959" target="_blank" rel="noopener noreferrer">关于我不到30💰买到一副不伤眼的UV400墨镜！</a><a href="https://www.xiaohongshu.com/explore/69b2d3fb000000002203ab36" target="_blank" rel="noopener noreferrer">偏光和非偏光，很多人都选错</a><a href="https://www.xiaohongshu.com/explore/67cbad100000000028029323" target="_blank" rel="noopener noreferrer">24.9💰我挖到了一副UV400不伤眼的防晒墨镜！</a><a href="https://www.xiaohongshu.com/explore/69d65062000000002102e732" target="_blank" rel="noopener noreferrer">捡漏！UV400！淘到国外360+肯豆风偏光墨镜</a></div>
+        </article>
+        
+
+        <article class="panel point-panel">
+          <h3>近视套镜/磁吸夹片/一镜多戴</h3>
+          <dl>
+            <div><dt>买点</dt><dd>近视用户想戴墨镜但不想戴隐形，也不想用丑夹片或单独再配一副。</dd></div>
+            <div><dt>适合人群</dt><dd>近视党、开车党、旅游党、怕隐形眼镜干涩、需要室内外切换的人。</dd></div>
+            <div><dt>标题怎么写</dt><dd>先写近视痛点，再写套镜、磁吸、好看好戴、轻便不压鼻。</dd></div>
+            <div><dt>内容怎么证明</dt><dd>拍普通眼镜与墨镜片切换、磁吸动作、上脸效果、车内/户外使用场景。</dd></div>
+            <div><dt>可复用表达</dt><dd>近视党福音 / 套镜太香 / 不用丑夹片 / 一镜四戴 / 轻便不压鼻</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/69ba47420000000022003c1f" target="_blank" rel="noopener noreferrer">不允许还有近视人不知道这副套镜…太香了！</a><a href="https://www.xiaohongshu.com/explore/69cb3ab6000000001a03432e" target="_blank" rel="noopener noreferrer">近视党！怎么没人告诉我套镜这么好戴又好看</a><a href="https://www.xiaohongshu.com/explore/69c62dd6000000001f003597" target="_blank" rel="noopener noreferrer">近视党 怎么才让我发现有套镜这种好东西！</a><a href="https://www.xiaohongshu.com/explore/69c6465d0000000022027918" target="_blank" rel="noopener noreferrer">近视党福音！套镜墨镜怎么选？轻便不压鼻</a><a href="https://www.xiaohongshu.com/explore/69bcda15000000001a028b04" target="_blank" rel="noopener noreferrer">谁懂近视人在夏天防晒有多难❗幸好有它...</a></div>
+        </article>
+        
+
+        <article class="panel point-panel">
+          <h3>户外护目/骑行/雪地强光</h3>
+          <dl>
+            <div><dt>买点</dt><dd>户外用户需要防风、防晒、防眩光，同时还要拍照有型，不像普通墨镜那么弱。</dd></div>
+            <div><dt>适合人群</dt><dd>骑行、爬山、徒步、滑雪、雪山旅行、强紫外线地区出游的人。</dd></div>
+            <div><dt>标题怎么写</dt><dd>写具体运动和功能结果，例如骑行护目、登山锁死、雪地 UV400、运动搭子。</dd></div>
+            <div><dt>内容怎么证明</dt><dd>在真实户外拍，带上帽子、头盔、冲锋衣或雪景，让护目场景成立。</dd></div>
+            <div><dt>可复用表达</dt><dd>骑行必备 / 户外党冲 / 人生护目镜 / 登顶秘诀 / 运动搭子</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/68aec92a000000001d005b49" target="_blank" rel="noopener noreferrer">中性风骑行眼镜绝了⚫️可变色‼️</a><a href="https://www.xiaohongshu.com/explore/6958b689000000001e02026b" target="_blank" rel="noopener noreferrer">登顶黄山秘诀：锁死这幅护目镜🥽➕阿迪冷帽</a><a href="https://www.xiaohongshu.com/explore/69d71b45000000002102daa8" target="_blank" rel="noopener noreferrer">户外党都给我冲这副Y2K刀锋🕶护目镜！</a><a href="https://www.xiaohongshu.com/explore/69972b13000000001a032969" target="_blank" rel="noopener noreferrer">谁懂啊😭在小红书挖到了人生护目镜！帅炸了！</a><a href="https://www.xiaohongshu.com/explore/682710cb0000000022006993" target="_blank" rel="noopener noreferrer">🏃‍♀️运动搭子狂喜！三副护目镜美犯规</a></div>
+        </article>
+        
+
+        <article class="panel point-panel">
+          <h3>旅行/开车/日常防晒场景</h3>
+          <dl>
+            <div><dt>买点</dt><dd>用户想出门更好拍、素颜更体面，开车或海边时也需要遮阳和保护眼睛。</dd></div>
+            <div><dt>适合人群</dt><dd>五一出游、三亚海边、自驾、通勤、春夏日常戴墨镜的人。</dd></div>
+            <div><dt>标题怎么写</dt><dd>用目的地或动作开头，例如去三亚、开车通勤、五一出游、准备旅游。</dd></div>
+            <div><dt>内容怎么证明</dt><dd>车内、海边、景区、咖啡店、机场路上都可以拍，封面要看得出真实场景。</dd></div>
+            <div><dt>可复用表达</dt><dd>出游焊脸上 / 三亚旅游建议 / 开车通勤不刺眼 / 春夏防晒搭子</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/698b27da000000001a02c9ff" target="_blank" rel="noopener noreferrer">要去三亚旅游🏖️的姐妹，我就一条穿搭建议…</a><a href="https://www.xiaohongshu.com/explore/69d4a1ec00000000220016bd" target="_blank" rel="noopener noreferrer">开车通勤🚗被这副墨镜贵气到了✨</a><a href="https://www.xiaohongshu.com/explore/69e4f8560000000021006df2" target="_blank" rel="noopener noreferrer">建议出游就把这副墨镜焊脸上😎。。。</a><a href="https://www.xiaohongshu.com/explore/69eef2e9000000001f0018c8" target="_blank" rel="noopener noreferrer">五一出游！我将把这墨镜焊在脸上😎。。。</a><a href="https://www.xiaohongshu.com/explore/69ab7316000000001a0281cd" target="_blank" rel="noopener noreferrer">准备去旅游的近视姐妹，我就一条建议！！</a></div>
+        </article>
+        
+
+        <article class="panel point-panel">
+          <h3>老钱风/猫眼/Y2K/复古镜型</h3>
+          <dl>
+            <div><dt>买点</dt><dd>用户买墨镜也买穿搭风格，希望戴上能改变气质、显脸小、让普通衣服更出片。</dd></div>
+            <div><dt>适合人群</dt><dd>追求穿搭感、喜欢同款、想用墨镜提升造型完成度的人。</dd></div>
+            <div><dt>标题怎么写</dt><dd>风格词后面接镜型元素和上脸结果，比如猫眼显脸小、金丝茶片显贵。</dd></div>
+            <div><dt>内容怎么证明</dt><dd>真人上脸要配妆发和穿搭，平铺图补充镜型、颜色、镜腿和盒子质感。</dd></div>
+            <div><dt>可复用表达</dt><dd>老钱风 / 猫眼封神 / Y2K刀锋 / 复古茶棕 / 穿搭作弊神器</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/695335f800000000210317eb" target="_blank" rel="noopener noreferrer">🕶️被追问无数次的老钱风墨镜，泰裤辣</a><a href="https://www.xiaohongshu.com/explore/697b7b37000000000d009736" target="_blank" rel="noopener noreferrer">老钱风墨镜焊死！这副金框茶片美到窒息😭</a><a href="https://www.xiaohongshu.com/explore/69c66598000000002200c45c" target="_blank" rel="noopener noreferrer">Y2K墨镜才是穿搭作弊器</a><a href="https://www.xiaohongshu.com/explore/6803aa4e000000000b01fe5e" target="_blank" rel="noopener noreferrer">猫眼墨镜🕶️真的好显脸小啊😭</a><a href="https://www.xiaohongshu.com/explore/689ef8aa000000001c00ba67" target="_blank" rel="noopener noreferrer">🕶️长脸姐妹都去冲！不挑人复古百搭大框墨镜</a></div>
+        </article>
+        
+
+        <article class="panel point-panel">
+          <h3>轻量材质/鼻托舒适/久戴不压</h3>
+          <dl>
+            <div><dt>买点</dt><dd>眼镜再好看，戴久压鼻、滑落、夹头都会被放弃，舒适度是复购关键。</dd></div>
+            <div><dt>适合人群</dt><dd>早八通勤、近视党、需要长时间佩戴、鼻梁低或头围偏大的人。</dd></div>
+            <div><dt>标题怎么写</dt><dd>把重量、轻便、鼻托、不卡头、不压鼻和长时间佩戴写出来。</dd></div>
+            <div><dt>内容怎么证明</dt><dd>拍佩戴一天、近景鼻托、镜腿开合、重量/材质对比和上脸侧面。</dd></div>
+            <div><dt>可复用表达</dt><dd>10g / 超轻 / 不压鼻 / 不夹太阳穴 / 久戴也舒服 / 钛架</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/6953de27000000002202cf77" target="_blank" rel="noopener noreferrer">方圆脸菱形脸天菜✨10g书呆子风猫眼眼镜框</a><a href="https://www.xiaohongshu.com/explore/67ba7db6000000000e0078e7" target="_blank" rel="noopener noreferrer">方圆脸早八素颜磁吸眼镜👓超轻～还一镜四戴！</a><a href="https://www.xiaohongshu.com/explore/69c6465d0000000022027918" target="_blank" rel="noopener noreferrer">近视党福音！套镜墨镜怎么选？轻便不压鼻</a><a href="https://www.xiaohongshu.com/explore/68f4f38d000000000303a883" target="_blank" rel="noopener noreferrer">高智清冷的金丝框 合金vs钛架版</a><a href="https://www.xiaohongshu.com/explore/66e3f5240000000027002ae6" target="_blank" rel="noopener noreferrer">原来这么帅，、怪不得近视星人👓也想戴！</a></div>
+        </article>
+        
+
+        <article class="panel point-panel">
+          <h3>老花镜/防蓝光/成熟人群适配</h3>
+          <dl>
+            <div><dt>买点</dt><dd>成熟用户既要看得清，也不想戴得老气；送长辈时还要体面、有质感。</dd></div>
+            <div><dt>适合人群</dt><dd>妈妈、爸爸、长辈、需要看手机看字、户外也想戴得时髦的人。</dd></div>
+            <div><dt>标题怎么写</dt><dd>写显年轻、户外可戴、看清楚、防蓝光、送长辈体面这些结果。</dd></div>
+            <div><dt>内容怎么证明</dt><dd>真人上脸、包装、镜框颜色、读书看手机场景和户外佩戴都要出现。</dd></div>
+            <div><dt>可复用表达</dt><dd>老花镜怎么戴 / 显年轻10岁 / 户外也时髦 / 好用好价 / 防蓝光老花</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/69c6143a000000001f00792c" target="_blank" rel="noopener noreferrer">老花镜怎么戴👀👀👀</a><a href="https://www.xiaohongshu.com/explore/68ee415600000000070097d2" target="_blank" rel="noopener noreferrer">户外戴老花镜也能很时髦👓！</a><a href="https://www.xiaohongshu.com/explore/69b216410000000009022ab8" target="_blank" rel="noopener noreferrer">戴上显年轻10岁的老花镜，谁懂啊！</a><a href="https://www.xiaohongshu.com/explore/6963720a000000001a034d92" target="_blank" rel="noopener noreferrer">日本🇯🇵老花镜～原包装！质量好～好用好价‼️</a><a href="https://www.xiaohongshu.com/explore/6964fb80000000000e00f7e8" target="_blank" rel="noopener noreferrer">有品位的女人都在戴的老花镜</a></div>
+        </article>
+        
+
+        <article class="panel point-panel">
+          <h3>平价/平替/捡漏/清仓</h3>
+          <dl>
+            <div><dt>买点</dt><dd>用户想低预算买到有质感且不伤眼的眼镜，但需要看到参数、包装和实拍证据。</dd></div>
+            <div><dt>适合人群</dt><dd>学生党、入门款、临时出游、想试风格但预算有限的人。</dd></div>
+            <div><dt>标题怎么写</dt><dd>价格要和质感或参数绑定，例如 18.9 平替、UV400、原包装、实测20副。</dd></div>
+            <div><dt>内容怎么证明</dt><dd>拍盒子、标签、镜片视角、上脸质感、和大牌元素对比，不要只写低价。</dd></div>
+            <div><dt>可复用表达</dt><dd>18.9 / 24.9 / 大牌平替 / 捡漏 / 清仓 / 花小钱办大事</dd></div>
+          </dl>
+          <h4>标题例子</h4>
+          <div class="example-links"><a href="https://www.xiaohongshu.com/explore/69c40469000000002200d9ee" target="_blank" rel="noopener noreferrer">善良使我定价18.9。。。🥹</a><a href="https://www.xiaohongshu.com/explore/6878b2f6000000001202cc58" target="_blank" rel="noopener noreferrer">收到都说好的高端墨镜清仓！之前700多一副</a><a href="https://www.xiaohongshu.com/explore/683d8c9100000000230007ae" target="_blank" rel="noopener noreferrer">谁懂😭18.9块💰挖到rococ平替质感美晕了。。。</a><a href="https://www.xiaohongshu.com/explore/69b79f970000000023020560" target="_blank" rel="noopener noreferrer">实测20副平价墨镜！大牌平替，又帅又防晒</a><a href="https://www.xiaohongshu.com/explore/69d9f375000000002302215b" target="_blank" rel="noopener noreferrer">rococ平替！！善良使我定价18.9💰。。。</a></div>
+        </article>
+        </div>
+    </section>
+    <section class="band" id="image-guide">
+      <div class="section-head"><h2>商品图拍摄形式教程</h2><p>功能眼镜的封面不能只拍单人戴墨镜。脸型试戴、镜片实测、套镜结构、户外场景、车内通勤、平铺静物和纯文字观点都能成为可复制拍法。</p></div>
+      
+        <section class="image-section">
+          <div class="image-copy">
+            <h3>脸型试戴/多框对比图</h3>
+            <p class="fit"><strong>适合：</strong>主打方圆脸、宽脸、大头、遮颧骨、显脸小、不卡头的镜框。</p>
+            <ul><li>真人正脸要完整露出脸型，镜框和颧骨、太阳穴的位置都要看清。</li><li>可以手里拿多副镜框，或者把多副戴在头上，直接让用户比较大小和宽度。</li><li>封面文字写具体脸型，不要只写百搭。</li></ul>
+          </div>
+          <div class="image-grid">
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69345b5b000000001b022ecb" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69345b5b000000001b022ecb.jpg" alt="例图 1" loading="eager">
+              </a>
+              <figcaption><strong>例图 1</strong><span>正脸拿多副眼镜，脸型问题和解决方案都很直观。</span><a href="https://www.xiaohongshu.com/explore/69345b5b000000001b022ecb" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69ca90db000000002800a9fb" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69ca90db000000002800a9fb.jpg" alt="例图 2" loading="eager">
+              </a>
+              <figcaption><strong>例图 2</strong><span>大脸素颜试戴，适合强调脸宽脸胖也能戴。</span><a href="https://www.xiaohongshu.com/explore/69ca90db000000002800a9fb" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/692a4d74000000001e029bc3" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/692a4d74000000001e029bc3.jpg" alt="例图 3" loading="eager">
+              </a>
+              <figcaption><strong>例图 3</strong><span>多副大框对比，能看出镜框宽度和遮颧骨效果。</span><a href="https://www.xiaohongshu.com/explore/692a4d74000000001e029bc3" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/689db4ac000000001d01ebcf" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/689db4ac000000001d01ebcf.jpg" alt="例图 4" loading="eager">
+              </a>
+              <figcaption><strong>例图 4</strong><span>标注加宽和防紫外线，宽脸用户更容易判断。</span><a href="https://www.xiaohongshu.com/explore/689db4ac000000001d01ebcf" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/696f8d9c000000002103e2e4" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/696f8d9c000000002103e2e4.jpg" alt="例图 5" loading="eager">
+              </a>
+              <figcaption><strong>例图 5</strong><span>素颜拿镜框讲方圆脸，适合做试戴教学。</span><a href="https://www.xiaohongshu.com/explore/696f8d9c000000002103e2e4" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            </div>
+        </section>
+        
+
+        <section class="image-section">
+          <div class="image-copy">
+            <h3>近视套镜/磁吸叠戴图</h3>
+            <p class="fit"><strong>适合：</strong>近视套镜、磁吸墨镜、可配度数、夹片替代和室内外切换款。</p>
+            <ul><li>把普通眼镜和墨镜片同时放进画面，让用户看懂结构。</li><li>最好拍上脸前后或磁吸动作，解决“会不会丑、会不会重”的疑问。</li><li>近视党标题要配合讲开车、旅游、出门防晒这些真实场景。</li></ul>
+          </div>
+          <div class="image-grid">
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69cb3ab6000000001a03432e" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69cb3ab6000000001a03432e.jpg" alt="例图 1" loading="eager">
+              </a>
+              <figcaption><strong>例图 1</strong><span>上脸加产品小图，近视套镜结构一眼能懂。</span><a href="https://www.xiaohongshu.com/explore/69cb3ab6000000001a03432e" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69c62dd6000000001f003597" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69c62dd6000000001f003597.jpg" alt="例图 2" loading="eager">
+              </a>
+              <figcaption><strong>例图 2</strong><span>人物讲解加手持镜片，适合解释近视党为什么需要。</span><a href="https://www.xiaohongshu.com/explore/69c62dd6000000001f003597" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69d74c6600000000230055a5" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69d74c6600000000230055a5.jpg" alt="例图 3" loading="eager">
+              </a>
+              <figcaption><strong>例图 3</strong><span>真人上脸和产品同框，能替代丑夹片的疑问。</span><a href="https://www.xiaohongshu.com/explore/69d74c6600000000230055a5" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/67ba7db6000000000e0078e7" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/67ba7db6000000000e0078e7.jpg" alt="例图 4" loading="eager">
+              </a>
+              <figcaption><strong>例图 4</strong><span>车内近景加磁吸镜片，场景很明确。</span><a href="https://www.xiaohongshu.com/explore/67ba7db6000000000e0078e7" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69c6465d0000000022027918" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69c6465d0000000022027918.jpg" alt="例图 5" loading="eager">
+              </a>
+              <figcaption><strong>例图 5</strong><span>口播式讲套镜选择，适合教育型商品。</span><a href="https://www.xiaohongshu.com/explore/69c6465d0000000022027918" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            </div>
+        </section>
+        
+
+        <section class="image-section">
+          <div class="image-copy">
+            <h3>镜片清晰/UV防晒实测图</h3>
+            <p class="fit"><strong>适合：</strong>UV400、偏光、防晒、防紫外线、清晰镜片、改版镜片和开车不刺眼款。</p>
+            <ul><li>直接透过镜片拍外面的路、树、天空或雪景，比单独写参数更可信。</li><li>可以做改版前后、偏光非偏光、阳光下视野对比。</li><li>画面里只保留关键参数，避免把整张封面塞满小字。</li></ul>
+          </div>
+          <div class="image-grid">
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69de3d510000000023013564" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69de3d510000000023013564.jpg" alt="例图 1" loading="eager">
+              </a>
+              <figcaption><strong>例图 1</strong><span>改版前后透视对比，清晰度卖点有证据。</span><a href="https://www.xiaohongshu.com/explore/69de3d510000000023013564" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/68c60685000000001d008959" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/68c60685000000001d008959.jpg" alt="例图 2" loading="eager">
+              </a>
+              <figcaption><strong>例图 2</strong><span>车窗外镜片视角，适合讲 UV400 和通勤防晒。</span><a href="https://www.xiaohongshu.com/explore/68c60685000000001d008959" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/6783e3fb0000000020025e11" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/6783e3fb0000000020025e11.jpg" alt="例图 3" loading="eager">
+              </a>
+              <figcaption><strong>例图 3</strong><span>上下对比图，能讲清晰度和防眩差异。</span><a href="https://www.xiaohongshu.com/explore/6783e3fb0000000020025e11" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/67cbad100000000028029323" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/67cbad100000000028029323.jpg" alt="例图 4" loading="eager">
+              </a>
+              <figcaption><strong>例图 4</strong><span>强光环境下透镜拍摄，户外防晒更可信。</span><a href="https://www.xiaohongshu.com/explore/67cbad100000000028029323" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/6832f7510000000022035fb4" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/6832f7510000000022035fb4.jpg" alt="例图 5" loading="eager">
+              </a>
+              <figcaption><strong>例图 5</strong><span>街景透过镜片，适合证明太阳下也看得清。</span><a href="https://www.xiaohongshu.com/explore/6832f7510000000022035fb4" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            </div>
+        </section>
+        
+
+        <section class="image-section">
+          <div class="image-copy">
+            <h3>户外运动/护目镜场景图</h3>
+            <p class="fit"><strong>适合：</strong>骑行、爬山、徒步、滑雪、雪山旅行、海拔强紫外线场景的护目镜和运动墨镜。</p>
+            <ul><li>场景要真实：山路、雪地、骑行路、徒步装备都可以进入封面。</li><li>护目镜要和帽子、头盔、冲锋衣、滑雪服搭配拍，突出专业感。</li><li>标题可以写防风、防晒、出片、近视也能戴，别只拍一张酷照。</li></ul>
+          </div>
+          <div class="image-grid">
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/68aec92a000000001d005b49" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/68aec92a000000001d005b49.jpg" alt="例图 1" loading="eager">
+              </a>
+              <figcaption><strong>例图 1</strong><span>骑行风护目镜上脸，运动属性很明确。</span><a href="https://www.xiaohongshu.com/explore/68aec92a000000001d005b49" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/6958b689000000001e02026b" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/6958b689000000001e02026b.jpg" alt="例图 2" loading="eager">
+              </a>
+              <figcaption><strong>例图 2</strong><span>雪山/登山场景，护目镜和户外装备同框。</span><a href="https://www.xiaohongshu.com/explore/6958b689000000001e02026b" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/67c9a904000000000602a6e2" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/67c9a904000000000602a6e2.jpg" alt="例图 3" loading="eager">
+              </a>
+              <figcaption><strong>例图 3</strong><span>徒步装备和护目镜同框，适合讲近视/户外护目。</span><a href="https://www.xiaohongshu.com/explore/67c9a904000000000602a6e2" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69b8d440000000001a03448a" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69b8d440000000001a03448a.jpg" alt="例图 4" loading="eager">
+              </a>
+              <figcaption><strong>例图 4</strong><span>雪山大场景，防风防晒需求一眼成立。</span><a href="https://www.xiaohongshu.com/explore/69b8d440000000001a03448a" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/682710cb0000000022006993" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/682710cb0000000022006993.jpg" alt="例图 5" loading="eager">
+              </a>
+              <figcaption><strong>例图 5</strong><span>三副护目镜同屏，运动用户可快速比较。</span><a href="https://www.xiaohongshu.com/explore/682710cb0000000022006993" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            </div>
+        </section>
+        
+
+        <section class="image-section">
+          <div class="image-copy">
+            <h3>开车通勤/车内实拍图</h3>
+            <p class="fit"><strong>适合：</strong>偏光墨镜、近视套镜、通勤墨镜、车内防眩光和日常防晒款。</p>
+            <ul><li>车内安全带、车窗、阳光和路面要能看出来，场景比棚拍更有说服力。</li><li>可以拍驾驶视角、乘车自拍、镜片外的道路对比。</li><li>标题里写开车通勤、不刺眼、清晰、近视也方便。</li></ul>
+          </div>
+          <div class="image-grid">
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/697b7b37000000000d009736" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/697b7b37000000000d009736.jpg" alt="例图 1" loading="eager">
+              </a>
+              <figcaption><strong>例图 1</strong><span>车内上脸，适合讲通勤时的贵气和防晒。</span><a href="https://www.xiaohongshu.com/explore/697b7b37000000000d009736" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69d4a1ec00000000220016bd" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69d4a1ec00000000220016bd.jpg" alt="例图 2" loading="eager">
+              </a>
+              <figcaption><strong>例图 2</strong><span>安全带和车窗同框，开车场景立住了。</span><a href="https://www.xiaohongshu.com/explore/69d4a1ec00000000220016bd" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/68a98bd6000000001d01e951" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/68a98bd6000000001d01e951.jpg" alt="例图 3" loading="eager">
+              </a>
+              <figcaption><strong>例图 3</strong><span>后排车内自拍，日常佩戴感更自然。</span><a href="https://www.xiaohongshu.com/explore/68a98bd6000000001d01e951" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/699f08be00000000280089cd" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/699f08be00000000280089cd.jpg" alt="例图 4" loading="eager">
+              </a>
+              <figcaption><strong>例图 4</strong><span>车内回头照，墨镜和阳光场景连接清楚。</span><a href="https://www.xiaohongshu.com/explore/699f08be00000000280089cd" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69e42425000000002200daef" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69e42425000000002200daef.jpg" alt="例图 5" loading="eager">
+              </a>
+              <figcaption><strong>例图 5</strong><span>透过镜片拍路面，适合讲开车视野。</span><a href="https://www.xiaohongshu.com/explore/69e42425000000002200daef" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            </div>
+        </section>
+        
+
+        <section class="image-section">
+          <div class="image-copy">
+            <h3>旅行出片/穿搭场景图</h3>
+            <p class="fit"><strong>适合：</strong>海边、三亚、五一出游、湖边、景区、城市漫步等穿搭型墨镜。</p>
+            <ul><li>人物、风景和眼镜都要清楚出现，别把眼镜拍成很小的装饰。</li><li>可以用半身照、全身照、旅拍拼图来证明“戴上更出片”。</li><li>标题写具体目的地或出游节点，比只写春夏更有代入感。</li></ul>
+          </div>
+          <div class="image-grid">
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69c86ebe0000000023005f81" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69c86ebe0000000023005f81.jpg" alt="例图 1" loading="eager">
+              </a>
+              <figcaption><strong>例图 1</strong><span>湖边全身出片，墨镜是穿搭重点。</span><a href="https://www.xiaohongshu.com/explore/69c86ebe0000000023005f81" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69f0abb70000000022028278" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69f0abb70000000022028278.jpg" alt="例图 2" loading="eager">
+              </a>
+              <figcaption><strong>例图 2</strong><span>同一场景两张图，适合展示旅拍氛围。</span><a href="https://www.xiaohongshu.com/explore/69f0abb70000000022028278" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/698b27da000000001a02c9ff" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/698b27da000000001a02c9ff.jpg" alt="例图 3" loading="eager">
+              </a>
+              <figcaption><strong>例图 3</strong><span>海边半身照，旅行防晒和造型都成立。</span><a href="https://www.xiaohongshu.com/explore/698b27da000000001a02c9ff" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69eef2e9000000001f0018c8" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69eef2e9000000001f0018c8.jpg" alt="例图 4" loading="eager">
+              </a>
+              <figcaption><strong>例图 4</strong><span>五一出游感很强，适合做春夏节点封面。</span><a href="https://www.xiaohongshu.com/explore/69eef2e9000000001f0018c8" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/6998572c000000000d00a483" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/6998572c000000000d00a483.jpg" alt="例图 5" loading="eager">
+              </a>
+              <figcaption><strong>例图 5</strong><span>雪山旅行自拍，强光场景和出片感兼具。</span><a href="https://www.xiaohongshu.com/explore/6998572c000000000d00a483" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            </div>
+        </section>
+        
+
+        <section class="image-section">
+          <div class="image-copy">
+            <h3>穿搭上脸图</h3>
+            <p class="fit"><strong>适合：</strong>老钱风、猫眼、玳瑁、茶色、金丝、复古、Y2K 等风格镜型。</p>
+            <ul><li>真人妆发和衣服要配合镜型气质，不能只靠标题说高级。</li><li>猫眼、金丝、玳瑁、茶片这些元素要在画面里看得清。</li><li>封面可以少字，让脸、镜型和穿搭承担主要信息。</li></ul>
+          </div>
+          <div class="image-grid">
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/68cd201e0000000007028e3b" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/68cd201e0000000007028e3b.jpg" alt="例图 1" loading="eager">
+              </a>
+              <figcaption><strong>例图 1</strong><span>白衬衫配黑超，适合讲老钱风和气场。</span><a href="https://www.xiaohongshu.com/explore/68cd201e0000000007028e3b" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/6803aa4e000000000b01fe5e" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/6803aa4e000000000b01fe5e.jpg" alt="例图 2" loading="eager">
+              </a>
+              <figcaption><strong>例图 2</strong><span>人物上脸加文案，方圆脸猫眼风格很明确。</span><a href="https://www.xiaohongshu.com/explore/6803aa4e000000000b01fe5e" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/67f72dad00000000090169ba" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/67f72dad00000000090169ba.jpg" alt="例图 3" loading="eager">
+              </a>
+              <figcaption><strong>例图 3</strong><span>干净大头照，镜型和脸型修饰清楚。</span><a href="https://www.xiaohongshu.com/explore/67f72dad00000000090169ba" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/6816d2c4000000002202808f" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/6816d2c4000000002202808f.jpg" alt="例图 4" loading="eager">
+              </a>
+              <figcaption><strong>例图 4</strong><span>草帽和圆框墨镜，度假老钱风直观。</span><a href="https://www.xiaohongshu.com/explore/6816d2c4000000002202808f" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/6788b7ea0000000019013ec4" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/6788b7ea0000000019013ec4.jpg" alt="例图 5" loading="eager">
+              </a>
+              <figcaption><strong>例图 5</strong><span>手持猫眼镜，能看清镜腿和镜型。</span><a href="https://www.xiaohongshu.com/explore/6788b7ea0000000019013ec4" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            </div>
+        </section>
+        
+
+        <section class="image-section">
+          <div class="image-copy">
+            <h3>商品平铺/包装静物图</h3>
+            <p class="fit"><strong>适合：</strong>需要展示镜型、盒子、镜袋、品牌质感、多副选择和颜色材质的商品。</p>
+            <ul><li>背景要干净，眼镜、镜盒、卡片、杂志或咖啡杯可以作为质感道具。</li><li>镜腿、镜片颜色和整体轮廓要完整露出。</li><li>适合配合标题写新品、老钱风、平替、原包装或质感。</li></ul>
+          </div>
+          <div class="image-grid">
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69c40469000000002200d9ee" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69c40469000000002200d9ee.jpg" alt="例图 1" loading="eager">
+              </a>
+              <figcaption><strong>例图 1</strong><span>收纳盒里多副排列，适合展示选择感。</span><a href="https://www.xiaohongshu.com/explore/69c40469000000002200d9ee" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69987a58000000000a03ce79" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69987a58000000000a03ce79.jpg" alt="例图 2" loading="eager">
+              </a>
+              <figcaption><strong>例图 2</strong><span>白桌多副平铺，镜型和颜色都清楚。</span><a href="https://www.xiaohongshu.com/explore/69987a58000000000a03ce79" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69ad8c600000000022033115" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69ad8c600000000022033115.jpg" alt="例图 3" loading="eager">
+              </a>
+              <figcaption><strong>例图 3</strong><span>咖啡和杂志作背景，静物质感更强。</span><a href="https://www.xiaohongshu.com/explore/69ad8c600000000022033115" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/6984541c000000002202f238" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/6984541c000000002202f238.jpg" alt="例图 4" loading="eager">
+              </a>
+              <figcaption><strong>例图 4</strong><span>镜盒打开拍，适合突出包装和礼物感。</span><a href="https://www.xiaohongshu.com/explore/6984541c000000002202f238" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/6922c5f9000000001e00de79" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/6922c5f9000000001e00de79.jpg" alt="例图 5" loading="eager">
+              </a>
+              <figcaption><strong>例图 5</strong><span>单副眼镜配皮具，适合讲克制高级。</span><a href="https://www.xiaohongshu.com/explore/6922c5f9000000001e00de79" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            </div>
+        </section>
+        
+
+        <section class="image-section">
+          <div class="image-copy">
+            <h3>手持/局部细节图</h3>
+            <p class="fit"><strong>适合：</strong>主打镜腿、鼻托、边框、金属细节、镜片颜色、可折叠或质感的款。</p>
+            <ul><li>手持要离镜头近，镜腿、铰链、边框厚度和镜片颜色要看清。</li><li>可以用地面、墙面、纸卡做背景，但主体不要被背景抢走。</li><li>适合补充平铺图看不到的侧面、细节和材质。</li></ul>
+          </div>
+          <div class="image-grid">
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69ad7fbd000000002602d4ea" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69ad7fbd000000002602d4ea.jpg" alt="例图 1" loading="eager">
+              </a>
+              <figcaption><strong>例图 1</strong><span>手拿镜腿和镜片，透明框质感更清楚。</span><a href="https://www.xiaohongshu.com/explore/69ad7fbd000000002602d4ea" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69ad698b000000002202d846" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69ad698b000000002202d846.jpg" alt="例图 2" loading="eager">
+              </a>
+              <figcaption><strong>例图 2</strong><span>手持玳瑁镜，适合展示镜腿纹理。</span><a href="https://www.xiaohongshu.com/explore/69ad698b000000002202d846" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/683d8c9100000000230007ae" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/683d8c9100000000230007ae.jpg" alt="例图 3" loading="eager">
+              </a>
+              <figcaption><strong>例图 3</strong><span>俯拍手持，镜型和侧边细节同时出现。</span><a href="https://www.xiaohongshu.com/explore/683d8c9100000000230007ae" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/693e4c400000000019027426" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/693e4c400000000019027426.jpg" alt="例图 4" loading="eager">
+              </a>
+              <figcaption><strong>例图 4</strong><span>细长金属框近景，适合看鼻托和镜腿。</span><a href="https://www.xiaohongshu.com/explore/693e4c400000000019027426" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69e64a25000000001b003da9" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69e64a25000000001b003da9.jpg" alt="例图 5" loading="eager">
+              </a>
+              <figcaption><strong>例图 5</strong><span>手持斜拍，镜片颜色和侧面轮廓清晰。</span><a href="https://www.xiaohongshu.com/explore/69e64a25000000001b003da9" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            </div>
+        </section>
+        
+
+        <section class="image-section">
+          <div class="image-copy">
+            <h3>多色/货盘陈列图</h3>
+            <p class="fit"><strong>适合：</strong>多色可选、多镜型集合、平价货盘、同系列上新和门店/工厂库存款。</p>
+            <ul><li>按颜色深浅、镜型大小或功能类型排整齐，让用户知道怎么选。</li><li>陈列图可以配合价格、平替、系列名和防晒参数，但文字不要盖住眼镜。</li><li>多副眼镜要每副都有可辨识轮廓，别乱堆。</li></ul>
+          </div>
+          <div class="image-grid">
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69b79f970000000023020560" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69b79f970000000023020560.jpg" alt="例图 1" loading="eager">
+              </a>
+              <figcaption><strong>例图 1</strong><span>讲解者和货盘同框，适合推荐多副平替。</span><a href="https://www.xiaohongshu.com/explore/69b79f970000000023020560" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69b2cb800000000022031e65" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69b2cb800000000022031e65.jpg" alt="例图 2" loading="eager">
+              </a>
+              <figcaption><strong>例图 2</strong><span>手持多副墨镜，脸型用户能比较宽度。</span><a href="https://www.xiaohongshu.com/explore/69b2cb800000000022031e65" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69d9f375000000002302215b" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69d9f375000000002302215b.jpg" alt="例图 3" loading="eager">
+              </a>
+              <figcaption><strong>例图 3</strong><span>盒中多色排列，平价货盘一眼清楚。</span><a href="https://www.xiaohongshu.com/explore/69d9f375000000002302215b" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69abf2990000000023038725" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69abf2990000000023038725.jpg" alt="例图 4" loading="eager">
+              </a>
+              <figcaption><strong>例图 4</strong><span>圆桌多色陈列，适合讲春夏新品。</span><a href="https://www.xiaohongshu.com/explore/69abf2990000000023038725" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/695a7699000000001d03b38c" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/695a7699000000001d03b38c.jpg" alt="例图 5" loading="eager">
+              </a>
+              <figcaption><strong>例图 5</strong><span>多副平铺带植物，道具清爽、选择感强。</span><a href="https://www.xiaohongshu.com/explore/695a7699000000001d03b38c" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            </div>
+        </section>
+        
+
+        <section class="image-section">
+          <div class="image-copy">
+            <h3>拼图/多宫格测评图</h3>
+            <p class="fit"><strong>适合：</strong>需要同时展示上脸、平铺、镜片、侧面、场景和对比的内容。</p>
+            <ul><li>每个小图负责一个信息：上脸、产品、场景、细节不要重复。</li><li>如果是测评图，文字只保留结论，让用户先看懂差异。</li><li>适合讲多副分享、脸型对比、同款颜色、开箱和穿搭。</li></ul>
+          </div>
+          <div class="image-grid">
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69b6d765000000002301065c" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69b6d765000000002301065c.jpg" alt="例图 1" loading="eager">
+              </a>
+              <figcaption><strong>例图 1</strong><span>产品和平铺上脸组合，适合做新品种草。</span><a href="https://www.xiaohongshu.com/explore/69b6d765000000002301065c" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69bac7120000000023023e1b" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69bac7120000000023023e1b.jpg" alt="例图 2" loading="eager">
+              </a>
+              <figcaption><strong>例图 2</strong><span>同一场景双图对比，旅拍效果更清楚。</span><a href="https://www.xiaohongshu.com/explore/69bac7120000000023023e1b" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69dd051c0000000023026f0d" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69dd051c0000000023026f0d.jpg" alt="例图 3" loading="eager">
+              </a>
+              <figcaption><strong>例图 3</strong><span>产品图加真人上脸，近视镜框选择更直观。</span><a href="https://www.xiaohongshu.com/explore/69dd051c0000000023026f0d" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/67ff9710000000001c033ea7" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/67ff9710000000001c033ea7.jpg" alt="例图 4" loading="eager">
+              </a>
+              <figcaption><strong>例图 4</strong><span>多角度拼图，适合讲镜型和穿搭搭配。</span><a href="https://www.xiaohongshu.com/explore/67ff9710000000001c033ea7" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69d6503400000000230120f1" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69d6503400000000230120f1.jpg" alt="例图 5" loading="eager">
+              </a>
+              <figcaption><strong>例图 5</strong><span>手持、上脸、产品图同时出现，信息完整。</span><a href="https://www.xiaohongshu.com/explore/69d6503400000000230120f1" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            </div>
+        </section>
+        
+
+        <section class="image-section">
+          <div class="image-copy">
+            <h3>真人讲解/选品推荐封面</h3>
+            <p class="fit"><strong>适合：</strong>需要解释近视套镜、平价墨镜、脸型选择、偏光防晒、老花镜或多款推荐的商家。</p>
+            <ul><li>人和眼镜必须同框，最好手里拿着要讲的款。</li><li>封面大字只写一个问题或结论，比如近视人怎么选、平价墨镜分享。</li><li>适合视频笔记，靠讲解降低用户理解成本。</li></ul>
+          </div>
+          <div class="image-grid">
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69ba47420000000022003c1f" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69ba47420000000022003c1f.jpg" alt="例图 1" loading="eager">
+              </a>
+              <figcaption><strong>例图 1</strong><span>真人口播加近视套镜，痛点和产品同时出现。</span><a href="https://www.xiaohongshu.com/explore/69ba47420000000022003c1f" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69ccc0c6000000001a02dc17" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69ccc0c6000000001a02dc17.jpg" alt="例图 2" loading="eager">
+              </a>
+              <figcaption><strong>例图 2</strong><span>男生手持套镜，适合讲实用又好看。</span><a href="https://www.xiaohongshu.com/explore/69ccc0c6000000001a02dc17" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/690dca5e0000000004011185" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/690dca5e0000000004011185.jpg" alt="例图 3" loading="eager">
+              </a>
+              <figcaption><strong>例图 3</strong><span>人物站在货盘前，适合做眼镜分享。</span><a href="https://www.xiaohongshu.com/explore/690dca5e0000000004011185" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69b28cc4000000002303980b" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69b28cc4000000002303980b.jpg" alt="例图 4" loading="eager">
+              </a>
+              <figcaption><strong>例图 4</strong><span>真人讲平价墨镜，适合教育防晒选择。</span><a href="https://www.xiaohongshu.com/explore/69b28cc4000000002303980b" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69bcda15000000001a028b04" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69bcda15000000001a028b04.jpg" alt="例图 5" loading="eager">
+              </a>
+              <figcaption><strong>例图 5</strong><span>报恩式标题配手持产品，适合近视夏季防晒。</span><a href="https://www.xiaohongshu.com/explore/69bcda15000000001a028b04" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            </div>
+        </section>
+        
+
+        <section class="image-section">
+          <div class="image-copy">
+            <h3>纯文字问题/观点封面</h3>
+            <p class="fit"><strong>适合：</strong>当标题问题比产品图更抓人时，比如男朋友反馈、出片神器、不化妆也能戴、顾客评价。</p>
+            <ul><li>文字要大，核心句只讲一个观点，不要塞满参数。</li><li>底色要干净，最好用引号、重点字变色或一行一句来增强阅读速度。</li><li>这类封面适合承接评论反馈、真实故事和强观点，不适合所有商品都用。</li></ul>
+          </div>
+          <div class="image-grid">
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69f1b202000000003502660e" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69f1b202000000003502660e.jpg" alt="例图 1" loading="eager">
+              </a>
+              <figcaption><strong>例图 1</strong><span>单句反馈很清楚，适合讲男友/用户反应。</span><a href="https://www.xiaohongshu.com/explore/69f1b202000000003502660e" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69f34ecf0000000035022f42" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69f34ecf0000000035022f42.jpg" alt="例图 2" loading="eager">
+              </a>
+              <figcaption><strong>例图 2</strong><span>粉底黑字，观点可读性强。</span><a href="https://www.xiaohongshu.com/explore/69f34ecf0000000035022f42" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69b8f2e8000000001a020e77" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69b8f2e8000000001a020e77.jpg" alt="例图 3" loading="eager">
+              </a>
+              <figcaption><strong>例图 3</strong><span>一眼读懂出门不摘墨镜的理由。</span><a href="https://www.xiaohongshu.com/explore/69b8f2e8000000001a020e77" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69f31635000000001a02ee3b" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69f31635000000001a02ee3b.jpg" alt="例图 4" loading="eager">
+              </a>
+              <figcaption><strong>例图 4</strong><span>短句观点型封面，适合做强钩子。</span><a href="https://www.xiaohongshu.com/explore/69f31635000000001a02ee3b" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            
+
+            <figure class="image-example">
+              <a href="https://www.xiaohongshu.com/explore/69b17a73000000002602e047" target="_blank" rel="noopener noreferrer" class="image-frame">
+                <img src="outputs/covers/69b17a73000000002602e047.jpg" alt="例图 5" loading="eager">
+              </a>
+              <figcaption><strong>例图 5</strong><span>顾客评价式文字，信任感更强。</span><a href="https://www.xiaohongshu.com/explore/69b17a73000000002602e047" target="_blank" rel="noopener noreferrer">查看原笔记</a></figcaption>
+            </figure>
+            </div>
+        </section>
+        
+    </section>
+  </main>
+  <footer><div class="wrap">所有标题例子和例图都可点击跳转到原笔记。</div></footer>
+</body>
+</html>
