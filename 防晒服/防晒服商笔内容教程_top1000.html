@@ -1,0 +1,1122 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>防晒服商笔内容教程</title>
+  <style>
+    :root {
+      --ink:#18211f;
+      --muted:#62706d;
+      --line:#dce5e0;
+      --paper:#fbfaf5;
+      --soft:#eef6f1;
+      --white:#fffefb;
+      --green:#1f6a55;
+      --sun:#bd6d35;
+      --blue:#3f6f92;
+      --rose:#95566a;
+    }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body {
+      margin:0;
+      font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",Arial,sans-serif;
+      color:var(--ink);
+      background:var(--paper);
+      line-height:1.72;
+      letter-spacing:0;
+    }
+    a { color:inherit; }
+    .hero {
+      min-height:78vh;
+      display:flex;
+      align-items:end;
+      padding:54px 26px 28px;
+      color:white;
+      background:
+        linear-gradient(90deg, rgba(12,31,28,.84), rgba(31,106,85,.58) 48%, rgba(189,109,53,.28)),
+        url("outputs/covers/69a0f69600000000260310ed.jpg") center 36% / cover no-repeat;
+    }
+    .hero-inner, main { width:100%; max-width:1180px; margin:0 auto; }
+    .eyebrow { font-size:14px; opacity:.88; margin:0 0 10px; font-weight:700; }
+    h1 { font-size:clamp(36px, 6vw, 72px); line-height:1.04; margin:0 0 16px; letter-spacing:0; max-width:900px; }
+    .hero p { max-width:760px; margin:0; font-size:18px; opacity:.94; }
+    .nav {
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px;
+      padding:22px 0 0;
+    }
+    .nav a {
+      display:inline-flex;
+      align-items:center;
+      min-height:36px;
+      padding:7px 13px;
+      border:1px solid rgba(255,255,255,.58);
+      border-radius:999px;
+      text-decoration:none;
+      font-size:14px;
+      background:rgba(255,255,255,.15);
+      backdrop-filter:blur(8px);
+    }
+    main { padding:34px 24px 72px; }
+    .section-title {
+      display:flex;
+      align-items:end;
+      justify-content:space-between;
+      gap:20px;
+      margin:42px 0 18px;
+      border-bottom:1px solid var(--line);
+      padding-bottom:12px;
+    }
+    .section-title h2 { margin:0; font-size:30px; line-height:1.2; }
+    .section-title p { margin:0; max-width:560px; color:var(--muted); font-size:15px; }
+    .grid-2 {
+      display:grid;
+      grid-template-columns:repeat(2, minmax(0,1fr));
+      gap:16px;
+      min-width:0;
+    }
+    .lesson-card, .cutin-card, .sb-card {
+      background:var(--white);
+      border:1px solid var(--line);
+      border-radius:8px;
+      padding:18px;
+      min-width:0;
+      box-shadow:0 8px 22px rgba(34,50,44,.05);
+    }
+    h3 { margin:0 0 10px; font-size:20px; line-height:1.28; }
+    p { overflow-wrap:anywhere; }
+    .lesson-card p, .cutin-card p, .sb-card p { margin:8px 0; color:#303a36; }
+    .examples {
+      display:flex;
+      flex-direction:column;
+      gap:8px;
+      margin-top:12px;
+    }
+    .title-example {
+      display:block;
+      padding:10px 12px;
+      border-radius:6px;
+      background:var(--soft);
+      border:1px solid #d2e3d9;
+      text-decoration:none;
+      color:#173d31;
+      font-size:14px;
+      line-height:1.5;
+      overflow-wrap:anywhere;
+    }
+    .title-example:hover { border-color:#98b8aa; background:#e6f2eb; }
+    .sb-card .buy-point {
+      color:var(--green);
+      font-weight:700;
+      margin-bottom:12px;
+    }
+    dl {
+      display:grid;
+      grid-template-columns:86px minmax(0,1fr);
+      gap:6px 10px;
+      margin:10px 0;
+      font-size:14px;
+    }
+    dt { color:var(--sun); font-weight:700; }
+    dd { margin:0; color:#39443f; min-width:0; overflow-wrap:anywhere; }
+    .image-section {
+      display:grid;
+      grid-template-columns:minmax(240px,320px) minmax(0,1fr);
+      gap:18px;
+      padding:20px 0;
+      border-bottom:1px solid var(--line);
+    }
+    .image-copy {
+      position:sticky;
+      top:12px;
+      align-self:start;
+      background:var(--paper);
+      padding-right:8px;
+    }
+    .image-copy ul { padding-left:20px; margin:10px 0 0; color:#37423d; }
+    .image-grid {
+      display:grid;
+      grid-template-columns:repeat(5, minmax(0,1fr));
+      gap:12px;
+      min-width:0;
+    }
+    .image-card {
+      background:var(--white);
+      border:1px solid var(--line);
+      border-radius:8px;
+      overflow:hidden;
+      min-width:0;
+      box-shadow:0 8px 20px rgba(34,50,44,.05);
+    }
+    .image-card img {
+      display:block;
+      width:100%;
+      aspect-ratio:3/4;
+      object-fit:cover;
+      background:#eef1ed;
+    }
+    .image-caption { padding:10px 10px 4px; font-size:13px; line-height:1.45; color:#35403a; }
+    .image-caption strong { display:block; color:var(--green); margin-bottom:2px; }
+    .image-caption span { overflow-wrap:anywhere; }
+    .source-link {
+      display:inline-flex;
+      margin:4px 10px 12px;
+      color:var(--blue);
+      font-size:12px;
+      text-decoration:none;
+      border-bottom:1px solid currentColor;
+    }
+    .note {
+      margin:30px 0 0;
+      padding:16px 18px;
+      background:#fff7eb;
+      border:1px solid #efd3aa;
+      border-radius:8px;
+      color:#5a412a;
+    }
+    @media (max-width: 960px) {
+      .grid-2 { grid-template-columns:1fr; }
+      .section-title { align-items:start; flex-direction:column; }
+      .image-section { grid-template-columns:1fr; }
+      .image-copy { position:static; padding-right:0; }
+      .image-grid { grid-template-columns:repeat(3, minmax(0,1fr)); }
+      .hero { min-height:72vh; }
+    }
+    @media (max-width: 560px) {
+      .hero { min-height:68vh; padding:40px 18px 22px; }
+      main { padding:24px 14px 52px; }
+      h1 { font-size:36px; }
+      .hero p { font-size:16px; }
+      .section-title h2 { font-size:25px; }
+      .image-grid { grid-template-columns:repeat(2, minmax(0,1fr)); gap:10px; }
+      .lesson-card, .cutin-card, .sb-card { padding:15px; }
+      dl { grid-template-columns:1fr; }
+      dt { margin-top:4px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">小红书防晒服商笔内容教程</p>
+      <h1>把防晒服从“薄外套”讲成“防晒、显瘦、好穿都成立”</h1>
+      <p>防晒服内容要同时讲清楚上身比例、夏天体感、真实场景、面料参数和到手信任。下面每个方法都配有真实笔记例子，可以直接点开学习。</p>
+      <nav class="nav"><a href="#通用标题技巧">通用标题技巧</a><a href="#不同切入点标题教程">不同切入点标题教程</a><a href="#不同卖点买点">不同卖点买点</a><a href="#商品图拍摄形式教程">商品图拍摄形式教程</a></nav>
+    </div>
+  </header>
+  <main>
+    <section id="通用标题技巧">
+      <div class="section-title">
+        <h2>通用标题技巧</h2>
+        <p>防晒服标题要把人群、场景、材质和使用结果写清楚，不要只停在防晒两个字。</p>
+      </div>
+      <div class="grid-2">
+            <article class="lesson-card">
+              <h3>数字后面要接穿着结果</h3>
+              <p><b>具体怎么写：</b>可以写打样 8 次、69 元、39 元、UPF50+、卖出多少件，但数字后面要接显瘦、凉感、防晒、现货或捡漏。</p>
+              <p><b>适合什么卖点：</b>防晒参数、好价尾货、收腰改版、现货补货、销量反馈。</p>
+              <p><b>为什么管用：</b>防晒服相似款很多，数字能让用户先判断值不值、改得细不细、是不是自己需要的款。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69e07ba7000000002102c2c5" target="_blank" rel="noopener">打样8️⃣次❗️能穿出直角肩的防晒衣｜收腰设计</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69fc79230000000035033b5d" target="_blank" rel="noopener">捡漏za*uo原🥚防晒裙‼️才四十几块钱💰</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69fad1ae000000002003adf3" target="_blank" rel="noopener">夏日通勤梨形天菜防晒衣！69r💰美到犯规✨</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69ec181900000000230179a7" target="_blank" rel="noopener">随便穿都超值！ykk拉链 29💰捡漏冰丝防晒衣</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69bac912000000001d01c873" target="_blank" rel="noopener">18.8捡漏🉐！一眼心动，必须入手！防晒衣哈哈</a></div>
+            </article>
+
+            <article class="lesson-card">
+              <h3>把面料词翻译成夏天体感</h3>
+              <p><b>具体怎么写：</b>不要只写铜氨丝、麻感、原纱、针织，要接上薄、凉感、透气、不闷、轻、晒不黑、空调房也能穿。</p>
+              <p><b>适合什么卖点：</b>轻薄防晒衣、薄开衫、罩衫、桑蚕丝风衣、透气针织外搭。</p>
+              <p><b>为什么管用：</b>用户不是为了懂面料才点进来，而是想知道夏天穿会不会热、会不会贴身、会不会显廉价。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69e33066000000002102c465" target="_blank" rel="noopener">球球你们都去试一下这款薄外套！！！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69fc18510000000038035994" target="_blank" rel="noopener">这种薄薄的防晒衣谁不爱！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69df99bd0000000022001609" target="_blank" rel="noopener">铜氨丝博如蝉翼🪞凉感防晒穿出松弛的贵气</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69b424e3000000001e00fc1f" target="_blank" rel="noopener">啊啊啊！太舒服了😌真的是我的人生薄开衫呀</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6a045c1400000000080243a5" target="_blank" rel="noopener">防晒衫、超轻还时髦！特别灵动透气！</a></div>
+            </article>
+
+            <article class="lesson-card">
+              <h3>版型要直接写到身材结果</h3>
+              <p><b>具体怎么写：</b>用直角肩、蚂蚁腰、显瘦、遮肉、收腰、纸片人、宽松不垮这些词，把版型变化写成用户能看到的效果。</p>
+              <p><b>适合什么卖点：</b>抽绳收腰、短款、长款、廓形罩衫、衬衫防晒衣、大码遮肉款。</p>
+              <p><b>为什么管用：</b>这批高表现内容里，防晒服不是只卖遮阳，更是在卖夏天外搭的身材修饰。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69e07ba7000000002102c2c5" target="_blank" rel="noopener">打样8️⃣次❗️能穿出直角肩的防晒衣｜收腰设计</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68233e61000000002202c940" target="_blank" rel="noopener">慵懒显瘦的辣妹罩衫😍一拉一系秒变蚂蚁腰</a><a class="title-example" href="https://www.xiaohongshu.com/explore/689220780000000023036ccf" target="_blank" rel="noopener">145斤❗️遮肉显瘦的条纹连帽开衫来啦✨</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69ea185f000000001f0019c4" target="_blank" rel="noopener">防晒衣也能这么显瘦？！立领+抽绳防晒衣外套</a><a class="title-example" href="https://www.xiaohongshu.com/explore/681af13e0000000021009b9c" target="_blank" rel="noopener">肩宽背厚！微胖女生显瘦纸片人衬衫✨</a></div>
+            </article>
+
+            <article class="lesson-card">
+              <h3>场景要写成一套穿搭</h3>
+              <p><b>具体怎么写：</b>写通勤、上班、健身、爬山、旅行、海边、夏天出街，并补一句这一套为什么成立。</p>
+              <p><b>适合什么卖点：</b>通勤防晒衬衫、山系防晒衣、健身外套、旅行开衫、海边罩衫。</p>
+              <p><b>为什么管用：</b>防晒服用户经常在想“我买回来怎么搭”，场景和搭配说清楚，商品就从单件变成一套解决方案。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/6835770c0000000021019c62" target="_blank" rel="noopener">Vocal！！这套爬山穿搭尊嘟很适合夏天！！！！！！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69fad1ae000000002003adf3" target="_blank" rel="noopener">夏日通勤梨形天菜防晒衣！69r💰美到犯规✨</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69e04f2f00000000220006b4" target="_blank" rel="noopener">上班穿搭｜防晒衣の显瘦思路✔️</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6a0c6c89000000000800276a" target="_blank" rel="noopener">时髦清透 夏日防晒衣通勤穿搭🍬</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69ecbac70000000038036e61" target="_blank" rel="noopener">白女运动风 肯豆感防晒衣通勤健身无缝切换！</a></div>
+            </article>
+
+            <article class="lesson-card">
+              <h3>防晒参数要补可信动作</h3>
+              <p><b>具体怎么写：</b>写 UPF50+、防紫外线、原纱、紫外灯测试时，最好接吊牌、测试、实拍、户外场景或对比。</p>
+              <p><b>适合什么卖点：</b>防晒指数、原纱防晒、检测吊牌、紫外灯测试、防晒面料。</p>
+              <p><b>为什么管用：</b>用户会怀疑薄外套到底防不防晒，参数只有和实物证据放在一起才有说服力。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69df99bd0000000022001609" target="_blank" rel="noopener">铜氨丝博如蝉翼🪞凉感防晒穿出松弛的贵气</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69ee1e43000000003700e90b" target="_blank" rel="noopener">夏天的防晒衣，薄薄的，但防晒！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69e08c80000000001a030fe4" target="_blank" rel="noopener">防晒衣的时髦穿搭！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69d0e9660000000020038bce" target="_blank" rel="noopener">防晒衣也这么帅！Upf50+户外山系风防晒衣！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69ef1d7c000000003502ed8c" target="_blank" rel="noopener">夏日户外防晒衣、超薄防晒、spf50+</a></div>
+            </article>
+
+            <article class="lesson-card">
+              <h3>好价捡漏要说明为什么便宜</h3>
+              <p><b>具体怎么写：</b>写 39、19、29、尾货、清货、微瑕、平替时，要补充原单、吊牌、现货、面料或版型证据。</p>
+              <p><b>适合什么卖点：</b>尾货捡漏、工厂清货、大牌平替、源头现货、低价引流款。</p>
+              <p><b>为什么管用：</b>低价防晒服容易让用户担心没防晒力或做工差，所以便宜后面必须接信任证据。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69fc79230000000035033b5d" target="_blank" rel="noopener">捡漏za*uo原🥚防晒裙‼️才四十几块钱💰</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69c7abdf000000002103b11f" target="_blank" rel="noopener">鞠婧祎同款防晒尾货捡漏！！39💰拿下</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69ec181900000000230179a7" target="_blank" rel="noopener">随便穿都超值！ykk拉链 29💰捡漏冰丝防晒衣</a><a class="title-example" href="https://www.xiaohongshu.com/explore/680f5639000000000900cfc5" target="_blank" rel="noopener">（不pxx）13💰挖到的小野平替质感绝了😭😭</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69bac912000000001d01c873" target="_blank" rel="noopener">18.8捡漏🉐！一眼心动，必须入手！防晒衣哈哈</a></div>
+            </article>
+
+            <article class="lesson-card">
+              <h3>把身材身份写在标题前半句</h3>
+              <p><b>具体怎么写：</b>微胖、梨形、肩宽背厚、145 斤、大码、小个子这类身份词适合放前面，再接显瘦或遮肉结果。</p>
+              <p><b>适合什么卖点：</b>大码防晒衣、宽松罩衫、衬衫外套、遮肉开衫、长款防晒裙。</p>
+              <p><b>为什么管用：</b>用户买外搭最怕不适合自己身材，身份越具体，点击前的判断成本越低。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/689220780000000023036ccf" target="_blank" rel="noopener">145斤❗️遮肉显瘦的条纹连帽开衫来啦✨</a><a class="title-example" href="https://www.xiaohongshu.com/explore/682403b0000000002301ed5b" target="_blank" rel="noopener">微胖也能穿的辣妹罩衫😍慵懒显瘦很百搭</a><a class="title-example" href="https://www.xiaohongshu.com/explore/681af13e0000000021009b9c" target="_blank" rel="noopener">肩宽背厚！微胖女生显瘦纸片人衬衫✨</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69df7654000000001e00f618" target="_blank" rel="noopener">微胖大码防晒衣推荐☀️</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69f1aac20000000035020675" target="_blank" rel="noopener">173斤｜大大版罩衫｜大码也能穿出松弛感～</a></div>
+            </article>
+
+            <article class="lesson-card">
+              <h3>结构词要写到实际使用</h3>
+              <p><b>具体怎么写：</b>大帽、帽檐、护脸、高马尾、抽绳、立领这些结构词，要说明能遮哪里、显哪里、方便哪里。</p>
+              <p><b>适合什么卖点：</b>大帽薄外套、帽檐防晒服、护脸款、收腰款、立领拉链款。</p>
+              <p><b>为什么管用：</b>结构是防晒服区别于普通外套的关键，但用户要看到结构带来的遮挡、显瘦或方便。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69e1e6000000000022001b92" target="_blank" rel="noopener">人见人夸的大帽子薄外套～</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69e197b5000000002102e8dc" target="_blank" rel="noopener">偏爱这种大帽轮廓的薄开衫～</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6862216c000000001202f179" target="_blank" rel="noopener">根据大家的要求~香芋紫防晒裙出加长版了！！！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69db66cd0000000022025aa8" target="_blank" rel="noopener">茉xun家❕45💰超柔软的帽檐防晒服☀️</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69eed25e000000003601e918" target="_blank" rel="noopener">男女同款黑胶帽檐防晒衣/视频讲解版本来啦！</a></div>
+            </article>
+            </div>
+    </section>
+    <section id="不同切入点标题教程">
+      <div class="section-title">
+        <h2>不同切入点标题教程</h2>
+        <p>切入点要对应真实需求：轻薄不闷、显瘦收腰、通勤好搭、户外防晒、微胖遮肉、好价捡漏。</p>
+      </div>
+      <div class="grid-2">
+            <article class="cutin-card">
+              <h3>轻薄防晒衣 / 夏天薄外套切入</h3>
+              <p><b>适合商家：</b>适合基础防晒衣、薄开衫、罩衫、衬衫外套和夏天随手搭的轻薄款。</p>
+              <p><b>核心公式：</b>夏天体感 + 商品类型 + 防晒或好搭结果</p>
+              <p><b>标题里要写清楚：</b>写薄、轻、透气、不闷、空调房、外搭和防晒，不要只写上新。</p>
+              <p><b>不要这样写：</b>不要只说夏季必备，用户需要知道它和普通外套的差别。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69f441ff000000003802161b" target="_blank" rel="noopener">发现了一件超适合夏天的防晒衣！！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69e33066000000002102c465" target="_blank" rel="noopener">球球你们都去试一下这款薄外套！！！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69fc18510000000038035994" target="_blank" rel="noopener">这种薄薄的防晒衣谁不爱！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69b424e3000000001e00fc1f" target="_blank" rel="noopener">啊啊啊！太舒服了😌真的是我的人生薄开衫呀</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69ee1e43000000003700e90b" target="_blank" rel="noopener">夏天的防晒衣，薄薄的，但防晒！</a></div>
+            </article>
+
+            <article class="cutin-card">
+              <h3>凉感 / 透气 / 面料切入</h3>
+              <p><b>适合商家：</b>适合有铜氨丝、麻感、原纱、桑蚕丝、针织网眼、冰丝等面料卖点的款。</p>
+              <p><b>核心公式：</b>面料名 + 穿上体感 + 场景结果</p>
+              <p><b>标题里要写清楚：</b>面料后面要接凉不凉、透不透、闷不闷、软不软、显不显质感。</p>
+              <p><b>不要这样写：</b>不要只堆面料名，用户很难自己判断它和夏天穿着的关系。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69df99bd0000000022001609" target="_blank" rel="noopener">铜氨丝博如蝉翼🪞凉感防晒穿出松弛的贵气</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6a045c1400000000080243a5" target="_blank" rel="noopener">防晒衫、超轻还时髦！特别灵动透气！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69f2060a0000000038034ffd" target="_blank" rel="noopener">适合夏天的白色麻感开衫🤍</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6847b4d80000000023011a48" target="_blank" rel="noopener">OMG～去年卖了1万+的夏季针织开衫来啦❤️</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68746cf9000000000b02df6b" target="_blank" rel="noopener">一眼沦陷！😘巨喜欢的吊带裙外搭开衫！</a></div>
+            </article>
+
+            <article class="cutin-card">
+              <h3>显瘦 / 收腰 / 版型切入</h3>
+              <p><b>适合商家：</b>适合抽绳收腰、立领、短款、廓形、长款和改版打样后的显瘦款。</p>
+              <p><b>核心公式：</b>身材痛点 + 版型结构 + 显瘦结果</p>
+              <p><b>标题里要写清楚：</b>写直角肩、蚂蚁腰、遮肉、纸片人、肩宽背厚友好等可感知结果。</p>
+              <p><b>不要这样写：</b>不要只说版型好，最好说出哪里收、哪里遮、哪里显。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69e07ba7000000002102c2c5" target="_blank" rel="noopener">打样8️⃣次❗️能穿出直角肩的防晒衣｜收腰设计</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68233e61000000002202c940" target="_blank" rel="noopener">慵懒显瘦的辣妹罩衫😍一拉一系秒变蚂蚁腰</a><a class="title-example" href="https://www.xiaohongshu.com/explore/689220780000000023036ccf" target="_blank" rel="noopener">145斤❗️遮肉显瘦的条纹连帽开衫来啦✨</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69ea185f000000001f0019c4" target="_blank" rel="noopener">防晒衣也能这么显瘦？！立领+抽绳防晒衣外套</a><a class="title-example" href="https://www.xiaohongshu.com/explore/681af13e0000000021009b9c" target="_blank" rel="noopener">肩宽背厚！微胖女生显瘦纸片人衬衫✨</a></div>
+            </article>
+
+            <article class="cutin-card">
+              <h3>通勤 / 上班 / 城市出街切入</h3>
+              <p><b>适合商家：</b>适合防晒衬衫、风衣感防晒服、简约开衫和可以从上班穿到健身的款。</p>
+              <p><b>核心公式：</b>通勤人群 + 搭配气质 + 防晒或显瘦结果</p>
+              <p><b>标题里要写清楚：</b>写上班、通勤、城市、健身、无缝切换、高级感、显瘦。</p>
+              <p><b>不要这样写：</b>不要只说百搭，通勤用户更在意是否得体、轻便、好搭裤裙。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69fad1ae000000002003adf3" target="_blank" rel="noopener">夏日通勤梨形天菜防晒衣！69r💰美到犯规✨</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69e04f2f00000000220006b4" target="_blank" rel="noopener">上班穿搭｜防晒衣の显瘦思路✔️</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6a0c6c89000000000800276a" target="_blank" rel="noopener">时髦清透 夏日防晒衣通勤穿搭🍬</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69ecbac70000000038036e61" target="_blank" rel="noopener">白女运动风 肯豆感防晒衣通勤健身无缝切换！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69edd59b0000000022027600" target="_blank" rel="noopener">舒适与高级感并存的通勤穿搭！</a></div>
+            </article>
+
+            <article class="cutin-card">
+              <h3>户外山系 / 爬山旅行切入</h3>
+              <p><b>适合商家：</b>适合户外感防晒衣、山系风、爬山徒步、旅行海边、露营场景款。</p>
+              <p><b>核心公式：</b>户外场景 + 防晒/出片/舒适 + 商品风格</p>
+              <p><b>标题里要写清楚：</b>写爬山、户外、山系、旅行、海边、出片、UPF、防晒。</p>
+              <p><b>不要这样写：</b>不要只贴户外标签，画面和标题要让用户看见真实出门场景。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/6835770c0000000021019c62" target="_blank" rel="noopener">Vocal！！这套爬山穿搭尊嘟很适合夏天！！！！！！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6829d9fb000000002102df0c" target="_blank" rel="noopener">啊啊啊好想安利给全世界的爬山出片穿搭！！！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69d0e9660000000020038bce" target="_blank" rel="noopener">防晒衣也这么帅！Upf50+户外山系风防晒衣！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69f8cb040000000036003084" target="_blank" rel="noopener">前几天爬山⛰️穿的就是这件防晒！！！ju舒服～</a><a class="title-example" href="https://www.xiaohongshu.com/explore/682b50e2000000002102f865" target="_blank" rel="noopener">📸⛰️ 真的巨出片的户外徒步爬山穿搭啊啊啊！</a></div>
+            </article>
+
+            <article class="cutin-card">
+              <h3>大帽 / 帽檐 / 护脸结构切入</h3>
+              <p><b>适合商家：</b>适合大帽轮廓、帽檐款、护脸款、长款防晒裙和有遮挡结构的防晒服。</p>
+              <p><b>核心公式：</b>遮挡结构 + 遮哪里 + 穿着结果</p>
+              <p><b>标题里要写清楚：</b>写大帽、帽檐、护脸、遮脖子、脸不晒、长款、加长版。</p>
+              <p><b>不要这样写：</b>不要只说设计感，结构必须和防晒、显脸小或方便使用对应。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69e1e6000000000022001b92" target="_blank" rel="noopener">人见人夸的大帽子薄外套～</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69e197b5000000002102e8dc" target="_blank" rel="noopener">偏爱这种大帽轮廓的薄开衫～</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6862216c000000001202f179" target="_blank" rel="noopener">根据大家的要求~香芋紫防晒裙出加长版了！！！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69db66cd0000000022025aa8" target="_blank" rel="noopener">茉xun家❕45💰超柔软的帽檐防晒服☀️</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69eed25e000000003601e918" target="_blank" rel="noopener">男女同款黑胶帽檐防晒衣/视频讲解版本来啦！</a></div>
+            </article>
+
+            <article class="cutin-card">
+              <h3>平价捡漏 / 尾货平替切入</h3>
+              <p><b>适合商家：</b>适合尾货、清仓、微瑕、源头工厂、低价平替和现货秒发的款。</p>
+              <p><b>核心公式：</b>价格或货源 + 品质证据 + 到手结果</p>
+              <p><b>标题里要写清楚：</b>写多少钱、为什么便宜、是不是现货、吊牌和面料证据在哪里。</p>
+              <p><b>不要这样写：</b>不要只写便宜，防晒服用户还会担心防晒力、版型和做工。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69fc79230000000035033b5d" target="_blank" rel="noopener">捡漏za*uo原🥚防晒裙‼️才四十几块钱💰</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69c7abdf000000002103b11f" target="_blank" rel="noopener">鞠婧祎同款防晒尾货捡漏！！39💰拿下</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69ec181900000000230179a7" target="_blank" rel="noopener">随便穿都超值！ykk拉链 29💰捡漏冰丝防晒衣</a><a class="title-example" href="https://www.xiaohongshu.com/explore/680f5639000000000900cfc5" target="_blank" rel="noopener">（不pxx）13💰挖到的小野平替质感绝了😭😭</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69bac912000000001d01c873" target="_blank" rel="noopener">18.8捡漏🉐！一眼心动，必须入手！防晒衣哈哈</a></div>
+            </article>
+
+            <article class="cutin-card">
+              <h3>微胖 / 大码 / 遮肉切入</h3>
+              <p><b>适合商家：</b>适合宽松罩衫、大码防晒衣、衬衫外套、显瘦开衫和遮肉长款。</p>
+              <p><b>核心公式：</b>身材身份 + 试穿结果 + 版型解决点</p>
+              <p><b>标题里要写清楚：</b>写微胖、肩宽背厚、梨形、145 斤、大码、遮肉、显瘦。</p>
+              <p><b>不要这样写：</b>不要空喊不挑人，最好让封面出现真实身材、尺码或试穿对比。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/689220780000000023036ccf" target="_blank" rel="noopener">145斤❗️遮肉显瘦的条纹连帽开衫来啦✨</a><a class="title-example" href="https://www.xiaohongshu.com/explore/682403b0000000002301ed5b" target="_blank" rel="noopener">微胖也能穿的辣妹罩衫😍慵懒显瘦很百搭</a><a class="title-example" href="https://www.xiaohongshu.com/explore/681af13e0000000021009b9c" target="_blank" rel="noopener">肩宽背厚！微胖女生显瘦纸片人衬衫✨</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69df7654000000001e00f618" target="_blank" rel="noopener">微胖大码防晒衣推荐☀️</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69f1aac20000000035020675" target="_blank" rel="noopener">173斤｜大大版罩衫｜大码也能穿出松弛感～</a></div>
+            </article>
+            </div>
+    </section>
+    <section id="不同卖点买点">
+      <div class="section-title">
+        <h2>不同卖点买点</h2>
+        <p>卖点是材质、结构、参数和货盘；买点是用户在某个场景里为什么需要它。</p>
+      </div>
+      <div class="grid-2">
+            <article class="sb-card">
+              <h3>轻薄凉感、透气不闷</h3>
+              <p class="buy-point">用户想防晒，但最怕夏天外套一穿就热、闷、贴身、没有松弛感。</p>
+              <dl>
+                <dt>适合人群</dt><dd>通勤、学生、空调房、旅行、怕热又怕晒的人。</dd>
+                <dt>标题怎么写</dt><dd>把薄、凉感、透气、不闷和具体场景写在同一句里。</dd>
+                <dt>内容怎么证明</dt><dd>拍面料透光、手持薄度、上身走动、室外阳光和空调房搭配。</dd>
+                <dt>可复用表达</dt><dd>薄薄的 / 凉感 / 透气 / 不闷 / 夏天薄外套 / 空气感</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69e33066000000002102c465" target="_blank" rel="noopener">球球你们都去试一下这款薄外套！！！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69fc18510000000038035994" target="_blank" rel="noopener">这种薄薄的防晒衣谁不爱！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69df99bd0000000022001609" target="_blank" rel="noopener">铜氨丝博如蝉翼🪞凉感防晒穿出松弛的贵气</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69b424e3000000001e00fc1f" target="_blank" rel="noopener">啊啊啊！太舒服了😌真的是我的人生薄开衫呀</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6a045c1400000000080243a5" target="_blank" rel="noopener">防晒衫、超轻还时髦！特别灵动透气！</a></div>
+            </article>
+
+            <article class="sb-card">
+              <h3>UPF、防紫外线和原纱防晒</h3>
+              <p class="buy-point">用户担心薄外套只是好看不防晒，需要看到参数和实测证据。</p>
+              <dl>
+                <dt>适合人群</dt><dd>暴晒通勤、户外、旅行、怕晒黑、想少补涂防晒的人。</dd>
+                <dt>标题怎么写</dt><dd>写 UPF50+、防紫外线、原纱、防晒指数，并接实测或吊牌证据。</dd>
+                <dt>内容怎么证明</dt><dd>拍吊牌、紫外灯测试、检测信息、户外阳光和产品同框。</dd>
+                <dt>可复用表达</dt><dd>UPF50+ / 防紫外线 / 原纱防晒 / 紫外灯测试 / 吊牌参数</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69ee1e43000000003700e90b" target="_blank" rel="noopener">夏天的防晒衣，薄薄的，但防晒！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69e08c80000000001a030fe4" target="_blank" rel="noopener">防晒衣的时髦穿搭！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69d0e9660000000020038bce" target="_blank" rel="noopener">防晒衣也这么帅！Upf50+户外山系风防晒衣！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68247eb4000000000f039166" target="_blank" rel="noopener">关于防晒指数⚠️！！这篇给你们详细测试🤞</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6a06b0360000000007012c4d" target="_blank" rel="noopener">紫外灯测试防晒衣</a></div>
+            </article>
+
+            <article class="sb-card">
+              <h3>收腰、抽绳、立领和显瘦版型</h3>
+              <p class="buy-point">用户想买防晒衣，但不想穿成臃肿外套，需要显瘦、显比例。</p>
+              <dl>
+                <dt>适合人群</dt><dd>小个子、梨形、肩宽背厚、通勤穿搭、想要直角肩和腰线的人。</dd>
+                <dt>标题怎么写</dt><dd>写打样改版、收腰、直角肩、蚂蚁腰、显瘦，再说明具体结构。</dd>
+                <dt>内容怎么证明</dt><dd>拍正背面版型、侧面腰线、抽绳细节、真人上身前后和多尺码试穿。</dd>
+                <dt>可复用表达</dt><dd>收腰 / 抽绳 / 直角肩 / 显瘦 / 纸片人 / 改版打样</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69e07ba7000000002102c2c5" target="_blank" rel="noopener">打样8️⃣次❗️能穿出直角肩的防晒衣｜收腰设计</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69ea185f000000001f0019c4" target="_blank" rel="noopener">防晒衣也能这么显瘦？！立领+抽绳防晒衣外套</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69d4a08d000000001b000ca8" target="_blank" rel="noopener">改版8次❗️终于做出了修身防晒衣🦋帅炸了～</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69e22079000000001d01e0c0" target="_blank" rel="noopener">200件现货｜立领收腰防晒衣已上线‼️超舒服～</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69c27977000000002101148d" target="_blank" rel="noopener">PXX劝退👋才15💰挖到人生防晒衣🥹！</a></div>
+            </article>
+
+            <article class="sb-card">
+              <h3>一件防晒服搭出整套风格</h3>
+              <p class="buy-point">用户需要知道买回来怎么搭，能不能通勤、约会、出街、拍照。</p>
+              <dl>
+                <dt>适合人群</dt><dd>想要百搭外套、夏天穿搭灵感、通勤和旅行都要用的人。</dd>
+                <dt>标题怎么写</dt><dd>用一套、穿搭、松弛感、通勤、出片这些词，把商品放进具体搭配。</dd>
+                <dt>内容怎么证明</dt><dd>拍全身上身、不同内搭、裙裤搭配、室内外切换和同款多色搭配。</dd>
+                <dt>可复用表达</dt><dd>一套穿搭 / 松弛感 / 通勤出街 / 百搭 / 防晒也能出片</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/6835770c0000000021019c62" target="_blank" rel="noopener">Vocal！！这套爬山穿搭尊嘟很适合夏天！！！！！！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6968613c000000000a032d84" target="_blank" rel="noopener">春夏简约实穿罩衫穿搭🫧～好温柔显瘦啊！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69bdf8e2000000002202bc9c" target="_blank" rel="noopener">淡人穿搭｜清清爽爽的一套太舒服了！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69bac5be000000001f0026ef" target="_blank" rel="noopener">喜欢这种不用费力的舒服感</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6a0c6c89000000000800276a" target="_blank" rel="noopener">时髦清透 夏日防晒衣通勤穿搭🍬</a></div>
+            </article>
+
+            <article class="sb-card">
+              <h3>户外山系、爬山旅行和运动场景</h3>
+              <p class="buy-point">用户希望防晒服在真实户外能遮、能走、还能拍照好看。</p>
+              <dl>
+                <dt>适合人群</dt><dd>爬山、徒步、旅行、海边、健身、露营和户外拍照用户。</dd>
+                <dt>标题怎么写</dt><dd>写爬山、户外、山系、旅行、出片、运动风和 UPF 防晒。</dd>
+                <dt>内容怎么证明</dt><dd>拍山路、海边、健身房、户外阳光、背面遮挡和大动作穿着。</dd>
+                <dt>可复用表达</dt><dd>山系风 / 爬山出片 / 户外防晒 / 旅行外套 / 通勤健身切换</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/6835770c0000000021019c62" target="_blank" rel="noopener">Vocal！！这套爬山穿搭尊嘟很适合夏天！！！！！！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6829d9fb000000002102df0c" target="_blank" rel="noopener">啊啊啊好想安利给全世界的爬山出片穿搭！！！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69d0e9660000000020038bce" target="_blank" rel="noopener">防晒衣也这么帅！Upf50+户外山系风防晒衣！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69ecbac70000000038036e61" target="_blank" rel="noopener">白女运动风 肯豆感防晒衣通勤健身无缝切换！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69f8cb040000000036003084" target="_blank" rel="noopener">前几天爬山⛰️穿的就是这件防晒！！！ju舒服～</a></div>
+            </article>
+
+            <article class="sb-card">
+              <h3>大帽、帽檐、护脸和长款遮挡</h3>
+              <p class="buy-point">用户不只怕晒手臂，也怕脸、脖子、后颈、头发和腿部被晒。</p>
+              <dl>
+                <dt>适合人群</dt><dd>怕晒脸、户外长时间暴晒、开车通勤、想少带额外遮脸装备的人。</dd>
+                <dt>标题怎么写</dt><dd>写大帽轮廓、帽檐、护脸、加长版、长款、遮脖子和显脸小。</dd>
+                <dt>内容怎么证明</dt><dd>拍帽檐正侧面、戴帽效果、后背帽子轮廓、遮挡面积和真人动作。</dd>
+                <dt>可复用表达</dt><dd>大帽子 / 帽檐 / 护脸 / 加长版 / 长款防晒 / 遮脖子</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69e1e6000000000022001b92" target="_blank" rel="noopener">人见人夸的大帽子薄外套～</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69e197b5000000002102e8dc" target="_blank" rel="noopener">偏爱这种大帽轮廓的薄开衫～</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6862216c000000001202f179" target="_blank" rel="noopener">根据大家的要求~香芋紫防晒裙出加长版了！！！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69db66cd0000000022025aa8" target="_blank" rel="noopener">茉xun家❕45💰超柔软的帽檐防晒服☀️</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69d9dd7b0000000021038a68" target="_blank" rel="noopener">退了十几次😭终于买到真的原纱山系防晒衣了</a></div>
+            </article>
+
+            <article class="sb-card">
+              <h3>微胖、大码和遮肉友好</h3>
+              <p class="buy-point">用户怕防晒衣显壮、显背厚、勒手臂或穿不出松弛感。</p>
+              <dl>
+                <dt>适合人群</dt><dd>微胖、梨形、肩宽背厚、大码、想用外搭遮肉的人。</dd>
+                <dt>标题怎么写</dt><dd>把身材身份放前面，再写遮肉、显瘦、宽松、松弛感。</dd>
+                <dt>内容怎么证明</dt><dd>拍真人身材上身、不同尺码、背面肩线、袖口宽松度和搭配效果。</dd>
+                <dt>可复用表达</dt><dd>微胖友好 / 大码 / 肩宽背厚 / 遮肉显瘦 / 宽松不垮</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/689220780000000023036ccf" target="_blank" rel="noopener">145斤❗️遮肉显瘦的条纹连帽开衫来啦✨</a><a class="title-example" href="https://www.xiaohongshu.com/explore/682403b0000000002301ed5b" target="_blank" rel="noopener">微胖也能穿的辣妹罩衫😍慵懒显瘦很百搭</a><a class="title-example" href="https://www.xiaohongshu.com/explore/681af13e0000000021009b9c" target="_blank" rel="noopener">肩宽背厚！微胖女生显瘦纸片人衬衫✨</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69df7654000000001e00f618" target="_blank" rel="noopener">微胖大码防晒衣推荐☀️</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69f1aac20000000035020675" target="_blank" rel="noopener">173斤｜大大版罩衫｜大码也能穿出松弛感～</a></div>
+            </article>
+
+            <article class="sb-card">
+              <h3>好价、尾货、清仓和源头现货</h3>
+              <p class="buy-point">用户想低价买到质感款，但需要确认不是劣质防晒衣。</p>
+              <dl>
+                <dt>适合人群</dt><dd>学生党、预算有限、喜欢捡漏、想买平替或囤基础款的人。</dd>
+                <dt>标题怎么写</dt><dd>价格后面接尾货、微瑕、吊牌、现货、原单、面料或版型证据。</dd>
+                <dt>内容怎么证明</dt><dd>拍包装、吊牌、到手实物、仓库大货、细节对比和真人试穿。</dd>
+                <dt>可复用表达</dt><dd>捡漏 / 尾货 / 清货 / 39元 / 平替 / 现货 / 不花冤枉钱</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69fc79230000000035033b5d" target="_blank" rel="noopener">捡漏za*uo原🥚防晒裙‼️才四十几块钱💰</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69c7abdf000000002103b11f" target="_blank" rel="noopener">鞠婧祎同款防晒尾货捡漏！！39💰拿下</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69ec181900000000230179a7" target="_blank" rel="noopener">随便穿都超值！ykk拉链 29💰捡漏冰丝防晒衣</a><a class="title-example" href="https://www.xiaohongshu.com/explore/680f5639000000000900cfc5" target="_blank" rel="noopener">（不pxx）13💰挖到的小野平替质感绝了😭😭</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69bac912000000001d01c873" target="_blank" rel="noopener">18.8捡漏🉐！一眼心动，必须入手！防晒衣哈哈</a></div>
+            </article>
+
+            <article class="sb-card">
+              <h3>多色货盘、现货和补货反馈</h3>
+              <p class="buy-point">用户会纠结颜色、尺码和是否能及时发货，也会被真实需求感打动。</p>
+              <dl>
+                <dt>适合人群</dt><dd>多色基础款、补货款、店铺现货、爆款复购和颜色选择困难用户。</dd>
+                <dt>标题怎么写</dt><dd>写新色、补货、现货、顾客反馈、哪色显白，但要对应实物货盘。</dd>
+                <dt>内容怎么证明</dt><dd>拍多色排挂、成箱货、吊牌、发货台、评论反馈和上身色差。</dd>
+                <dt>可复用表达</dt><dd>多色 / 新色 / 现货 / 补货 / 顾客反馈 / 选色不踩雷</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69eb53ea000000003803622c" target="_blank" rel="noopener">品质绝佳！小蛮腰防晒衣 69‼️</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69c4e809000000001b0239cd" target="_blank" rel="noopener">防晒衣今年加新颜色啦！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69a7d2720000000016009999" target="_blank" rel="noopener">我嘞个老天奶❗❗13💰的防晒衣好绝~</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69e76c20000000001e00e272" target="_blank" rel="noopener">薄如纸片！Upf50+防晒衣！下摆抽绳设计</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69d2389d000000002102f990" target="_blank" rel="noopener">彩虹糖薄外套来啦～</a></div>
+            </article>
+            </div>
+    </section>
+    <section id="商品图拍摄形式教程">
+      <div class="section-title">
+        <h2>商品图拍摄形式教程</h2>
+        <p>防晒服封面要让用户看见上身比例、版型结构、面料细节、使用场景和信任证据。不同卖点适合不同拍法。</p>
+      </div>
+
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>真人全身穿搭 / 日常出街图</h3>
+                <p><b>适合：</b>防晒服需要证明上身比例、风格和真实搭配时，优先用全身穿搭图。</p>
+                <ul><li>尽量拍到头身比例和鞋包搭配，让用户判断这件防晒服能不能直接照着穿。</li><li>室内镜拍、街拍、健身房、商场都可以，但主体必须是上身后的整体效果。</li><li>同一组例图要混合运动风、松弛感、通勤和裙装搭配，避免全是白色上衣半身图。</li></ul>
+              </div>
+              <div class="image-grid">
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/6835770c0000000021019c62" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/6835770c0000000021019c62.jpg" alt="防晒服拍摄例图 1">
+              </a>
+              <div class="image-caption"><strong>例图 1</strong><span>例图 1：爬山全身穿搭，防晒服和户外风格同时成立。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/6835770c0000000021019c62" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69bac5be000000001f0026ef" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69bac5be000000001f0026ef.jpg" alt="防晒服拍摄例图 2">
+              </a>
+              <div class="image-caption"><strong>例图 2</strong><span>例图 2：城市街拍全身图，适合讲舒服不费力的出街感。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69bac5be000000001f0026ef" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69d9e185000000001b00301b" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69d9e185000000001b00301b.jpg" alt="防晒服拍摄例图 3">
+              </a>
+              <div class="image-caption"><strong>例图 3</strong><span>例图 3：门店全身镜拍，适合讲显瘦和日常可穿。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69d9e185000000001b00301b" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69d88233000000001d01ba2b" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69d88233000000001d01ba2b.jpg" alt="防晒服拍摄例图 4">
+              </a>
+              <div class="image-caption"><strong>例图 4</strong><span>例图 4：健身房全身穿搭，适合讲通勤健身切换。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69d88233000000001d01ba2b" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/683709e3000000002100f955" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/683709e3000000002100f955.jpg" alt="防晒服拍摄例图 5">
+              </a>
+              <div class="image-caption"><strong>例图 5</strong><span>例图 5：室内全身上身，适合讲开衫的松弛搭配。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/683709e3000000002100f955" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            </div>
+            </section>
+
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>通勤 / 上班 / 城市街拍图</h3>
+                <p><b>适合：</b>衬衫型、防晒风衣、简约开衫和可以穿去上班的款。</p>
+                <ul><li>画面里要有办公室、地铁、街边、商场或通勤包，场景越明确越好。</li><li>搭配尽量利落，能看出裤装、裙装、包和鞋，不要只拍衣服局部。</li><li>标题可以讲上班穿搭、通勤显瘦、高级感、舒适和百搭。</li></ul>
+              </div>
+              <div class="image-grid">
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69e04f2f00000000220006b4" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69e04f2f00000000220006b4.jpg" alt="防晒服拍摄例图 1">
+              </a>
+              <div class="image-caption"><strong>例图 1</strong><span>例图 1：地铁站全身图，适合讲上班路上的显瘦思路。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69e04f2f00000000220006b4" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69edd59b0000000022027600" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69edd59b0000000022027600.jpg" alt="防晒服拍摄例图 2">
+              </a>
+              <div class="image-caption"><strong>例图 2</strong><span>例图 2：城市通勤封面，文字直接点出高级感和舒适。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69edd59b0000000022027600" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69f58100000000003601cac7" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69f58100000000003601cac7.jpg" alt="防晒服拍摄例图 3">
+              </a>
+              <div class="image-caption"><strong>例图 3</strong><span>例图 3：街边店铺外景，适合讲旅行和通勤都能穿。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69f58100000000003601cac7" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69e5a160000000001f0044d0" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69e5a160000000001f0044d0.jpg" alt="防晒服拍摄例图 4">
+              </a>
+              <div class="image-caption"><strong>例图 4</strong><span>例图 4：双人街拍，适合讲通勤党选衬衫型防晒服。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69e5a160000000001f0044d0" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69eb375d0000000023016237" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69eb375d0000000023016237.jpg" alt="防晒服拍摄例图 5">
+              </a>
+              <div class="image-caption"><strong>例图 5</strong><span>例图 5：室内通勤风搭配，适合讲桑蚕丝风衣的质感。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69eb375d0000000023016237" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            </div>
+            </section>
+
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>户外 / 爬山 / 旅行场景图</h3>
+                <p><b>适合：</b>山系、爬山、海边、旅行、露营和健身运动型防晒衣。</p>
+                <ul><li>背景要能看出真实户外：山、海、树、露营地、路面、车或强日光。</li><li>人物动作可以更舒展，重点让用户感到它不只是室内摆拍。</li><li>适合搭配 UPF、防晒、出片、爬山舒服、旅行必备这类标题。</li></ul>
+              </div>
+              <div class="image-grid">
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/6829d9fb000000002102df0c" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/6829d9fb000000002102df0c.jpg" alt="防晒服拍摄例图 1">
+              </a>
+              <div class="image-caption"><strong>例图 1</strong><span>例图 1：山景栏杆前全身图，适合讲爬山出片。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/6829d9fb000000002102df0c" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69ecbac70000000038036e61" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69ecbac70000000038036e61.jpg" alt="防晒服拍摄例图 2">
+              </a>
+              <div class="image-caption"><strong>例图 2</strong><span>例图 2：骑车旁户外场景，适合讲运动风和通勤。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69ecbac70000000038036e61" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69c24569000000002101174f" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69c24569000000002101174f.jpg" alt="防晒服拍摄例图 3">
+              </a>
+              <div class="image-caption"><strong>例图 3</strong><span>例图 3：海边礁石穿搭，适合讲旅行防晒衬衫。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69c24569000000002101174f" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69a869dc00000000280215c7" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69a869dc00000000280215c7.jpg" alt="防晒服拍摄例图 4">
+              </a>
+              <div class="image-caption"><strong>例图 4</strong><span>例图 4：海岛场景，适合讲罩衫和度假感。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69a869dc00000000280215c7" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69c5433000000000220298ec" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69c5433000000000220298ec.jpg" alt="防晒服拍摄例图 5">
+              </a>
+              <div class="image-caption"><strong>例图 5</strong><span>例图 5：草地长款防晒，适合讲户外长时间遮挡。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69c5433000000000220298ec" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            </div>
+            </section>
+
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>轻薄 / 透气 / 材质近景图</h3>
+                <p><b>适合：</b>薄开衫、麻感、针织、桑蚕丝、原纱和轻透罩衫。</p>
+                <ul><li>手持或近景要能看到面料纹理、透光感、针织孔隙和垂坠度。</li><li>可以让皮肤或内搭轻微透出，帮助用户判断薄度，但不要拍得廉价。</li><li>文案重点写凉感、轻、透气、不闷和夏天可穿。</li></ul>
+              </div>
+              <div class="image-grid">
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/6968613c000000000a032d84" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/6968613c000000000a032d84.jpg" alt="防晒服拍摄例图 1">
+              </a>
+              <div class="image-caption"><strong>例图 1</strong><span>例图 1：上身透肤效果明显，适合讲微透不闷。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/6968613c000000000a032d84" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69f2060a0000000038034ffd" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69f2060a0000000038034ffd.jpg" alt="防晒服拍摄例图 2">
+              </a>
+              <div class="image-caption"><strong>例图 2</strong><span>例图 2：麻感折叠近景，适合讲材质和夏天质感。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69f2060a0000000038034ffd" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/6847b4d80000000023011a48" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/6847b4d80000000023011a48.jpg" alt="防晒服拍摄例图 3">
+              </a>
+              <div class="image-caption"><strong>例图 3</strong><span>例图 3：网眼针织细节，适合讲透气结构。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/6847b4d80000000023011a48" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/68746cf9000000000b02df6b" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/68746cf9000000000b02df6b.jpg" alt="防晒服拍摄例图 4">
+              </a>
+              <div class="image-caption"><strong>例图 4</strong><span>例图 4：领口和纹理特写，适合讲针织外搭质感。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/68746cf9000000000b02df6b" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/68351e88000000000303b554" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/68351e88000000000303b554.jpg" alt="防晒服拍摄例图 5">
+              </a>
+              <div class="image-caption"><strong>例图 5</strong><span>例图 5：手持轻薄开衫，适合讲垂坠和薄度。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/68351e88000000000303b554" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            </div>
+            </section>
+
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>商品挂拍 / 平铺 / 版型图</h3>
+                <p><b>适合：</b>版型、帽子、立领、抽绳、后背轮廓和整件商品结构本身很重要的款。</p>
+                <ul><li>挂拍要让衣长、肩线、帽子、拉链、下摆都看清楚。</li><li>平铺或模特架适合讲改版、版型、正背面和商品完整结构。</li><li>不要连续放太多同角度白衣挂拍，颜色和版型要拉开。</li></ul>
+              </div>
+              <div class="image-grid">
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69f441ff000000003802161b" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69f441ff000000003802161b.jpg" alt="防晒服拍摄例图 1">
+              </a>
+              <div class="image-caption"><strong>例图 1</strong><span>例图 1：手持整件背面，适合展示轻薄防晒衣轮廓。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69f441ff000000003802161b" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69ea185f000000001f0019c4" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69ea185f000000001f0019c4.jpg" alt="防晒服拍摄例图 2">
+              </a>
+              <div class="image-caption"><strong>例图 2</strong><span>例图 2：深色挂拍，适合讲立领和抽绳版型。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69ea185f000000001f0019c4" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69df2d16000000001a03590c" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69df2d16000000001a03590c.jpg" alt="防晒服拍摄例图 3">
+              </a>
+              <div class="image-caption"><strong>例图 3</strong><span>例图 3：四宫格正背面，适合讲改版细节。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69df2d16000000001a03590c" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69fc65610000000037037128" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69fc65610000000037037128.jpg" alt="防晒服拍摄例图 4">
+              </a>
+              <div class="image-caption"><strong>例图 4</strong><span>例图 4：模特架正背面，适合展示运动型版型。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69fc65610000000037037128" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69ee1e43000000003700e90b" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69ee1e43000000003700e90b.jpg" alt="防晒服拍摄例图 5">
+              </a>
+              <div class="image-caption"><strong>例图 5</strong><span>例图 5：整件挂拍，适合讲薄但防晒。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69ee1e43000000003700e90b" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            </div>
+            </section>
+
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>收腰 / 抽绳 / 显瘦参数图</h3>
+                <p><b>适合：</b>主打直角肩、小蛮腰、抽绳收腰、立领修身和显瘦改版的款。</p>
+                <ul><li>把腰线、抽绳、侧缝和肩线拍清楚，最好有箭头或简短标注。</li><li>真人上身和商品结构可以同框，用户能同时看到效果和原因。</li><li>标题不要只说显瘦，要说是收腰、立领、短款还是抽绳带来的显瘦。</li></ul>
+              </div>
+              <div class="image-grid">
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69d4a08d000000001b000ca8" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69d4a08d000000001b000ca8.jpg" alt="防晒服拍摄例图 1">
+              </a>
+              <div class="image-caption"><strong>例图 1</strong><span>例图 1：正面版型标注，适合讲直角肩和收腰。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69d4a08d000000001b000ca8" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69e22079000000001d01e0c0" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69e22079000000001d01e0c0.jpg" alt="防晒服拍摄例图 2">
+              </a>
+              <div class="image-caption"><strong>例图 2</strong><span>例图 2：箭头标出版型细节，适合讲显瘦结构。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69e22079000000001d01e0c0" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69c27977000000002101148d" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69c27977000000002101148d.jpg" alt="防晒服拍摄例图 3">
+              </a>
+              <div class="image-caption"><strong>例图 3</strong><span>例图 3：模特架加文字说明，适合讲收腰下摆。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69c27977000000002101148d" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/699d83fb000000001b01fea8" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/699d83fb000000001b01fea8.jpg" alt="防晒服拍摄例图 4">
+              </a>
+              <div class="image-caption"><strong>例图 4</strong><span>例图 4：平铺加结构示意，适合讲小蛮腰设计。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/699d83fb000000001b01fea8" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/6a0cf7e90000000008024fc0" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/6a0cf7e90000000008024fc0.jpg" alt="防晒服拍摄例图 5">
+              </a>
+              <div class="image-caption"><strong>例图 5</strong><span>例图 5：实物褶皱和抽绳清楚，适合讲下摆调节。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/6a0cf7e90000000008024fc0" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            </div>
+            </section>
+
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>大帽 / 帽檐 / 护脸结构图</h3>
+                <p><b>适合：</b>大帽轮廓、帽檐款、护脸款、长款防晒裙和能遮脖颈的防晒服。</p>
+                <ul><li>帽子要打开，正侧面都要能看出遮挡面积。</li><li>护脸款可以拍戴上后的脸部和脖子，不要只拍衣服挂着。</li><li>长款要拍到整体长度，让用户判断遮腿、遮胳膊和行动方便度。</li></ul>
+              </div>
+              <div class="image-grid">
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69e1e6000000000022001b92" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69e1e6000000000022001b92.jpg" alt="防晒服拍摄例图 1">
+              </a>
+              <div class="image-caption"><strong>例图 1</strong><span>例图 1：背面大帽轮廓，适合讲帽子遮挡。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69e1e6000000000022001b92" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69e197b5000000002102e8dc" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69e197b5000000002102e8dc.jpg" alt="防晒服拍摄例图 2">
+              </a>
+              <div class="image-caption"><strong>例图 2</strong><span>例图 2：大帽薄开衫挂拍，适合讲轮廓设计。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69e197b5000000002102e8dc" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/6862216c000000001202f179" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/6862216c000000001202f179.jpg" alt="防晒服拍摄例图 3">
+              </a>
+              <div class="image-caption"><strong>例图 3</strong><span>例图 3：长款防晒裙，适合讲加长遮挡。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/6862216c000000001202f179" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69d9dd7b0000000021038a68" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69d9dd7b0000000021038a68.jpg" alt="防晒服拍摄例图 4">
+              </a>
+              <div class="image-caption"><strong>例图 4</strong><span>例图 4：真人戴帽护脸，适合讲山系原纱防晒。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69d9dd7b0000000021038a68" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69f89075000000001a02df86" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69f89075000000001a02df86.jpg" alt="防晒服拍摄例图 5">
+              </a>
+              <div class="image-caption"><strong>例图 5</strong><span>例图 5：侧脸戴帽近景，适合讲帽檐和脖颈遮挡。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69f89075000000001a02df86" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            </div>
+            </section>
+
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>多色货盘 / 选色陈列图</h3>
+                <p><b>适合：</b>多色基础款、补货款、货盘丰富、用户容易纠结颜色的防晒衣。</p>
+                <ul><li>多色图要排列整齐，同款不同色最好放在同一光线下。</li><li>如果有吊牌或价格，可以露出一点作为信任辅助，但不要挡住颜色。</li><li>标题可以讲显白色、夏天搭配、补货、新色和选色不踩雷。</li></ul>
+              </div>
+              <div class="image-grid">
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69eb53ea000000003803622c" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69eb53ea000000003803622c.jpg" alt="防晒服拍摄例图 1">
+              </a>
+              <div class="image-caption"><strong>例图 1</strong><span>例图 1：多色挂排，适合讲货盘丰富和 69 元选择。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69eb53ea000000003803622c" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69d0e9660000000020038bce" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69d0e9660000000020038bce.jpg" alt="防晒服拍摄例图 2">
+              </a>
+              <div class="image-caption"><strong>例图 2</strong><span>例图 2：户外山系多色，适合讲 UPF 和风格选择。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69d0e9660000000020038bce" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69c4e809000000001b0239cd" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69c4e809000000001b0239cd.jpg" alt="防晒服拍摄例图 3">
+              </a>
+              <div class="image-caption"><strong>例图 3</strong><span>例图 3：三色平铺，适合讲新色补货。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69c4e809000000001b0239cd" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69e76c20000000001e00e272" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69e76c20000000001e00e272.jpg" alt="防晒服拍摄例图 4">
+              </a>
+              <div class="image-caption"><strong>例图 4</strong><span>例图 4：多色挂拍，适合讲基础款选色。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69e76c20000000001e00e272" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69d2389d000000002102f990" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69d2389d000000002102f990.jpg" alt="防晒服拍摄例图 5">
+              </a>
+              <div class="image-caption"><strong>例图 5</strong><span>例图 5：彩虹色排挂，适合讲夏天外套货盘。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69d2389d000000002102f990" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            </div>
+            </section>
+
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>包装 / 吊牌 / 仓库信任图</h3>
+                <p><b>适合：</b>有现货、尾货、吊牌、成箱货、仓库大货和到手包装的商家。</p>
+                <ul><li>拍清楚真实到手状态：塑封、吊牌、盒装、仓库排挂、发货箱都可以。</li><li>画面里要有主商品焦点，不要只拍一堆杂乱包裹。</li><li>适合和现货、尾货、清货、正品、到货、补货这些标题搭配。</li></ul>
+              </div>
+              <div class="image-grid">
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69e07ba7000000002102c2c5" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69e07ba7000000002102c2c5.jpg" alt="防晒服拍摄例图 1">
+              </a>
+              <div class="image-caption"><strong>例图 1</strong><span>例图 1：工厂排挂大货，适合讲打样和现货基础。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69e07ba7000000002102c2c5" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69f1ca3f000000003601a4ca" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69f1ca3f000000003601a4ca.jpg" alt="防晒服拍摄例图 2">
+              </a>
+              <div class="image-caption"><strong>例图 2</strong><span>例图 2：仓库叠货和挂拍同框，适合讲新品到货。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69f1ca3f000000003601a4ca" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/6835c54500000000120040c7" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/6835c54500000000120040c7.jpg" alt="防晒服拍摄例图 3">
+              </a>
+              <div class="image-caption"><strong>例图 3</strong><span>例图 3：纸袋包装到手图，适合讲购买真实感。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/6835c54500000000120040c7" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69c7abdf000000002103b11f" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69c7abdf000000002103b11f.jpg" alt="防晒服拍摄例图 4">
+              </a>
+              <div class="image-caption"><strong>例图 4</strong><span>例图 4：箱内包装和商品卡，适合讲尾货捡漏。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69c7abdf000000002103b11f" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/6a02bce60000000036033804" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/6a02bce60000000036033804.jpg" alt="防晒服拍摄例图 5">
+              </a>
+              <div class="image-caption"><strong>例图 5</strong><span>例图 5：成箱吊牌货，适合讲清货和现货。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/6a02bce60000000036033804" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            </div>
+            </section>
+
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>UPF / 紫外线 / 防晒测试图</h3>
+                <p><b>适合：</b>有 UPF、防紫外线、原纱、防晒灯、吊牌参数或差价对比证据的商品。</p>
+                <ul><li>参数要和商品同框，用户要知道测试的是哪件衣服。</li><li>紫外灯、吊牌、UPF 标识和对比图都可以，但文字不要盖住细节。</li><li>标题里可以写防晒指数、紫外灯测试、差价区别，但内容要解释对用户的意义。</li></ul>
+              </div>
+              <div class="image-grid">
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69b63509000000001a02bb7b" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69b63509000000001a02bb7b.jpg" alt="防晒服拍摄例图 1">
+              </a>
+              <div class="image-caption"><strong>例图 1</strong><span>例图 1：两件同框对比，适合讲价格和防晒差异。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69b63509000000001a02bb7b" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/68247eb4000000000f039166" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/68247eb4000000000f039166.jpg" alt="防晒服拍摄例图 2">
+              </a>
+              <div class="image-caption"><strong>例图 2</strong><span>例图 2：紫外线实测，适合证明防晒指数。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/68247eb4000000000f039166" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/6a06b0360000000007012c4d" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/6a06b0360000000007012c4d.jpg" alt="防晒服拍摄例图 3">
+              </a>
+              <div class="image-caption"><strong>例图 3</strong><span>例图 3：紫外灯测试封面，适合做参数证明。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/6a06b0360000000007012c4d" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69f89657000000001a02fff7" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69f89657000000001a02fff7.jpg" alt="防晒服拍摄例图 4">
+              </a>
+              <div class="image-caption"><strong>例图 4</strong><span>例图 4：工厂场景加 UPF 包装，适合讲标准和货源。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69f89657000000001a02fff7" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69bce4220000000022003791" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69bce4220000000022003791.jpg" alt="防晒服拍摄例图 5">
+              </a>
+              <div class="image-caption"><strong>例图 5</strong><span>例图 5：差价对比图，适合解释贵和便宜的区别。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69bce4220000000022003791" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            </div>
+            </section>
+
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>对比测评 / 多宫格说明图</h3>
+                <p><b>适合：</b>我家和市面款、不同尺码、不同穿法、不同颜色、泳衣罩衫和大码试穿对比。</p>
+                <ul><li>多宫格只保留 2-4 个差异点，避免小图太多看不清。</li><li>对比要落到版型、颜色、透气、尺码、上身效果和场景。</li><li>标题可以讲避坑、怎么选、差别在哪里、哪类人适合。</li></ul>
+              </div>
+              <div class="image-grid">
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/662d06ed00000000010062ee" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/662d06ed00000000010062ee.jpg" alt="防晒服拍摄例图 1">
+              </a>
+              <div class="image-caption"><strong>例图 1</strong><span>例图 1：骑车和上身多图，适合讲外出晒太阳的自由。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/662d06ed00000000010062ee" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69df7654000000001e00f618" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69df7654000000001e00f618.jpg" alt="防晒服拍摄例图 2">
+              </a>
+              <div class="image-caption"><strong>例图 2</strong><span>例图 2：双人试穿对比，适合讲大码和尺码选择。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69df7654000000001e00f618" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69d38893000000002102d341" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69d38893000000002102d341.jpg" alt="防晒服拍摄例图 3">
+              </a>
+              <div class="image-caption"><strong>例图 3</strong><span>例图 3：商家讲解式对比，适合讲衬衫测评。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69d38893000000002102d341" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/682ffbe1000000000c038d87" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/682ffbe1000000000c038d87.jpg" alt="防晒服拍摄例图 4">
+              </a>
+              <div class="image-caption"><strong>例图 4</strong><span>例图 4：多色多款同屏，适合讲泳衣罩衫选择。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/682ffbe1000000000c038d87" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69ec2268000000003803432c" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69ec2268000000003803432c.jpg" alt="防晒服拍摄例图 5">
+              </a>
+              <div class="image-caption"><strong>例图 5</strong><span>例图 5：材质和上身拼图，适合讲防晒衣差异。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69ec2268000000003803432c" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            </div>
+            </section>
+
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>好价 / 捡漏 / 开箱图</h3>
+                <p><b>适合：</b>尾货、清货、微瑕、平替、源头现货和低价引流款。</p>
+                <ul><li>要让用户看到真实价格之外的证据：包装、吊牌、实物颜色、到手状态。</li><li>开箱图可以加一张商品卡或订单感信息，但不要遮挡衣服。</li><li>标题写捡漏时，正文要解释为什么能便宜、瑕疵在哪里、适合谁买。</li></ul>
+              </div>
+              <div class="image-grid">
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69fc79230000000035033b5d" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69fc79230000000035033b5d.jpg" alt="防晒服拍摄例图 1">
+              </a>
+              <div class="image-caption"><strong>例图 1</strong><span>例图 1：箱内商品和商品卡，适合讲尾货捡漏。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69fc79230000000035033b5d" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69bbc60c000000002200e272" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69bbc60c000000002200e272.jpg" alt="防晒服拍摄例图 2">
+              </a>
+              <div class="image-caption"><strong>例图 2</strong><span>例图 2：手持商品讲几十块捡漏，适合做低价钩子。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69bbc60c000000002200e272" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69b29f99000000001b01cf82" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69b29f99000000001b01cf82.jpg" alt="防晒服拍摄例图 3">
+              </a>
+              <div class="image-caption"><strong>例图 3</strong><span>例图 3：到货批次和商品图同框，适合讲尾货价。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69b29f99000000001b01cf82" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/67f39460000000001c01c88f" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/67f39460000000001c01c88f.jpg" alt="防晒服拍摄例图 4">
+              </a>
+              <div class="image-caption"><strong>例图 4</strong><span>例图 4：开箱测评封面，适合讲看起来贵但实际便宜。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/67f39460000000001c01c88f" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/6a0016a200000000360188ae" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/6a0016a200000000360188ae.jpg" alt="防晒服拍摄例图 5">
+              </a>
+              <div class="image-caption"><strong>例图 5</strong><span>例图 5：箱内多件包装，适合讲现货和到手状态。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/6a0016a200000000360188ae" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            </div>
+            </section>
+
+      <div class="note">做防晒服内容时，可以先用具体场景建立点击，再用材质、结构、参数、对比和发货实拍补信任。标题和封面说的是同一个利益点，用户才会继续看下去。</div>
+    </section>
+  </main>
+</body>
+</html>

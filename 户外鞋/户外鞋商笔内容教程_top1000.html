@@ -1,0 +1,969 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>户外鞋商笔内容教程</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #20231f;
+      --muted: #5d625b;
+      --line: #dbe0d5;
+      --paper: #fbfbf7;
+      --soft: #eef3ea;
+      --accent: #27684f;
+      --accent-2: #a6632f;
+      --white: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+      line-height: 1.65;
+    }
+    a { color: inherit; text-decoration: none; }
+    a:hover { color: var(--accent); }
+    .hero {
+      min-height: 58vh;
+      padding: 56px 24px 36px;
+      background:
+        linear-gradient(120deg, rgba(255,255,255,.95), rgba(251,251,247,.66)),
+        url("outputs/covers/69c0bf2c000000001a03254c.jpg") center 48% / cover;
+      display: flex;
+      align-items: flex-end;
+      border-bottom: 1px solid var(--line);
+    }
+    .hero-inner { width: min(1180px, 100%); margin: 0 auto; }
+    .eyebrow { color: var(--accent); font-weight: 700; font-size: 14px; }
+    h1 {
+      margin: 10px 0 14px;
+      font-size: clamp(34px, 6vw, 72px);
+      line-height: 1.08;
+      letter-spacing: 0;
+      max-width: 880px;
+    }
+    .lead { max-width: 760px; color: #454942; font-size: 18px; }
+    .nav {
+      position: sticky;
+      top: 0;
+      z-index: 4;
+      background: rgba(251,251,247,.94);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--line);
+      padding: 10px 18px;
+      overflow-x: auto;
+      white-space: nowrap;
+    }
+    .nav-inner { width: min(1180px, 100%); margin: 0 auto; display: flex; gap: 10px; }
+    .nav a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 34px;
+      padding: 6px 12px;
+      border: 1px solid var(--line);
+      background: var(--white);
+      border-radius: 999px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    main { width: min(1180px, calc(100% - 32px)); margin: 0 auto; padding: 34px 0 64px; }
+    section { padding: 30px 0 20px; }
+    .section-head {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(220px, 360px);
+      gap: 24px;
+      align-items: end;
+      margin-bottom: 18px;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 16px;
+    }
+    h2 { margin: 0; font-size: 30px; line-height: 1.25; letter-spacing: 0; }
+    .section-head p { margin: 0; color: var(--muted); font-size: 15px; }
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    .card, .point, .direction {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 18px;
+      min-width: 0;
+    }
+    .card h3, .point h3 { margin: 0 0 10px; font-size: 20px; line-height: 1.3; letter-spacing: 0; }
+    .label { font-size: 12px; font-weight: 700; color: var(--accent-2); margin-top: 12px; }
+    .muted { color: var(--muted); }
+    ul { padding-left: 18px; margin: 8px 0 0; }
+    li { margin: 5px 0; overflow-wrap: anywhere; }
+    .examples a {
+      display: block;
+      padding: 8px 0;
+      border-bottom: 1px dashed #e1e7da;
+      color: #2d5875;
+    }
+    .points { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+    .point h3 { font-size: 18px; }
+    .direction { margin-bottom: 18px; }
+    .direction-top {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(240px, 360px);
+      gap: 18px;
+      align-items: start;
+    }
+    .direction h3 { margin: 0 0 8px; font-size: 23px; line-height: 1.25; }
+    .gallery { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; margin-top: 16px; }
+    .shot {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      overflow: hidden;
+      background: var(--soft);
+      min-width: 0;
+      margin: 0;
+    }
+    .shot img {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      display: block;
+      background: #eee;
+    }
+    .shot p { margin: 0; padding: 10px; font-size: 13px; line-height: 1.45; color: #464a43; }
+    .shot .link { display: block; padding: 0 10px 10px; font-size: 13px; color: var(--accent); }
+    .formula {
+      display: inline-block;
+      margin: 6px 0 8px;
+      padding: 6px 10px;
+      background: var(--soft);
+      border-radius: 6px;
+      color: #33372f;
+      font-weight: 700;
+    }
+    @media (max-width: 1040px) {
+      .gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .points { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 860px) {
+      .hero { min-height: 54vh; padding: 42px 18px 28px; }
+      .lead { font-size: 16px; }
+      main { width: min(100% - 24px, 1180px); }
+      .section-head, .direction-top { grid-template-columns: 1fr; }
+      .grid, .points { grid-template-columns: 1fr; }
+      .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .nav-inner { width: max-content; min-width: 100%; }
+      h2 { font-size: 25px; }
+      .card h3, .direction h3 { font-size: 20px; }
+    }
+    @media (max-width: 460px) {
+      .gallery { grid-template-columns: 1fr; }
+      .card, .direction, .point { padding: 14px; }
+    }
+    </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="eyebrow">小红书商笔内容教程</div>
+      <h1>户外鞋商笔内容教程</h1>
+      <p class="lead">围绕标题、卖点买点和商品图拍摄形式，拆解户外鞋商家可直接复用的表达方法。页面中的标题例子和例图都可以点回原笔记学习。</p>
+    </div>
+  </header>
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="#title-tricks">通用标题技巧</a>
+      <a href="#cutins">不同切入点标题教程</a>
+      <a href="#selling-buying">不同卖点买点</a>
+      <a href="#image-guide">商品图拍摄形式教程</a>
+    </div>
+  </nav>
+  <main>
+    <section id="title-tricks">
+      <div class="section-head">
+        <h2>通用标题技巧</h2>
+        <p>户外鞋标题要把场景、功能和脚感连起来写：用户先判断能不能走、会不会滑、日常能不能穿。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <h3>先写户外场景，再写鞋子能解决什么</h3>
+          <div class="label">具体怎么写</div>
+          <p>可以用徒步、登山、越野、溯溪、雨天、雪地、CityWalk 开头，再接防滑、防水、轻量、不累脚。</p>
+          <div class="label">适合什么卖点</div>
+          <p>徒步鞋、登山鞋、越野跑鞋、溯溪鞋、户外凉鞋和城市户外两用款。</p>
+          <div class="label">为什么管用</div>
+          <p>户外鞋的购买理由通常来自场景。标题先给场景，用户才知道这双鞋是不是为自己的路线准备的。</p>
+          <div class="label">标题例子</div>
+          <ul class="examples"><li><a href="https://www.xiaohongshu.com/explore/6917f35d000000000701606d" target="_blank" rel="noopener">当要踏上徒步之旅，一双好鞋至关重要</a></li><li><a href="https://www.xiaohongshu.com/explore/68d5119d000000000b0134ed" target="_blank" rel="noopener">国庆交出你们暴走3w步都不累的徒步鞋！！！</a></li><li><a href="https://www.xiaohongshu.com/explore/697d68a0000000002103d25b" target="_blank" rel="noopener">轻量防雨户外鞋｜暴走一天脚不累</a></li><li><a href="https://www.xiaohongshu.com/explore/699dc9c6000000001a037744" target="_blank" rel="noopener">CityWalk两万步 全靠这双技能神鞋🦾</a></li><li><a href="https://www.xiaohongshu.com/explore/69e093cc000000001a02c225" target="_blank" rel="noopener">不管爬山、徒步、还是 citywalk一双就够</a></li></ul>
+        </article>
+
+        <article class="card">
+          <h3>功能词后面要接体感结果</h3>
+          <div class="label">具体怎么写</div>
+          <p>写防水、防滑、防刺、抓地、耐磨、轻量时，后面补雨天稳、爬山不怕滑、走更远、脚不累。</p>
+          <div class="label">适合什么卖点</div>
+          <p>鞋底科技、防水膜、Vibram 鞋底、宽楦、轻量鞋面、稳定支撑。</p>
+          <div class="label">为什么管用</div>
+          <p>功能词容易变成参数堆砌，接上体感结果后，用户能马上判断它值不值得点开。</p>
+          <div class="label">标题例子</div>
+          <ul class="examples"><li><a href="https://www.xiaohongshu.com/explore/689eec77000000001c010b63" target="_blank" rel="noopener">防滑+防刺+超轻 | 这双徒步鞋让你走得更远</a></li><li><a href="https://www.xiaohongshu.com/explore/69c114ff000000002202a1b2" target="_blank" rel="noopener">终于有双懂女生的徒步鞋了！轻量+防水+稳定</a></li><li><a href="https://www.xiaohongshu.com/explore/69b10b14000000001d02659e" target="_blank" rel="noopener">雨天登山也稳了！防滑防水登山鞋太抗打</a></li><li><a href="https://www.xiaohongshu.com/explore/6926c966000000001d03ae0b" target="_blank" rel="noopener">可防水可防滑｜专业级女生徒步鞋MOAB 3 WP</a></li><li><a href="https://www.xiaohongshu.com/explore/69dcd52b000000002103b56c" target="_blank" rel="noopener">这才是女生该有的徒步鞋！轻盈、稳定、防滑</a></li></ul>
+        </article>
+
+        <article class="card">
+          <h3>增高数字要和好走一起出现</h3>
+          <div class="label">具体怎么写</div>
+          <p>写 4.5cm、7cm、9cm、10cm 时，同句说明暴走不累、登山能穿、运动底、通勤稳。</p>
+          <div class="label">适合什么卖点</div>
+          <p>厚底登山鞋、老爹鞋、增高雪地靴、户外潮鞋、小个子友好款。</p>
+          <div class="label">为什么管用</div>
+          <p>户外鞋的增高款会让用户担心笨重或不稳，把脚感写出来能减少顾虑。</p>
+          <div class="label">标题例子</div>
+          <ul class="examples"><li><a href="https://www.xiaohongshu.com/explore/69aba16f000000000e00dc10" target="_blank" rel="noopener">+7cm的登山鞋还能登山穿吗？</a></li><li><a href="https://www.xiaohongshu.com/explore/69bcab7a000000002100772b" target="_blank" rel="noopener">4.5cm暴走不累的登山鞋！特种兵们有救啦~</a></li><li><a href="https://www.xiaohongshu.com/explore/69ce333d000000001a022e4e" target="_blank" rel="noopener">视觉拉腿1米8！7.5cm增高登山鞋封神</a></li><li><a href="https://www.xiaohongshu.com/explore/6987d4fd000000001a0261ae" target="_blank" rel="noopener">155 90斤 | 韩系9cm黑武士老爹鞋暴走不累脚</a></li><li><a href="https://www.xiaohongshu.com/explore/69e05f16000000002102f0d2" target="_blank" rel="noopener">一键拔高🦶增高7.5cm登山鞋解锁日常穿搭</a></li></ul>
+        </article>
+
+        <article class="card">
+          <h3>山系感要落到城市日常</h3>
+          <div class="label">具体怎么写</div>
+          <p>除了山系、户外感，也要写通勤、CityWalk、日常、牛仔裤、裙子、上班能不能穿。</p>
+          <div class="label">适合什么卖点</div>
+          <p>萨洛蒙风格鞋、登山靴、户外潮鞋、宽楦运动鞋、城市户外两用款。</p>
+          <div class="label">为什么管用</div>
+          <p>很多用户不是每天爬山，而是想把户外鞋穿进日常。标题把山野和城市连上，转化面更宽。</p>
+          <div class="label">标题例子</div>
+          <ul class="examples"><li><a href="https://www.xiaohongshu.com/explore/69c0ef10000000001a0322e9" target="_blank" rel="noopener">没想到登山鞋平常穿也这么好看</a></li><li><a href="https://www.xiaohongshu.com/explore/69e08aa2000000001a0304e5" target="_blank" rel="noopener">邪修溯溪鞋!!!当做通勤鞋香得嘞~</a></li><li><a href="https://www.xiaohongshu.com/explore/681f70330000000021007727" target="_blank" rel="noopener">暴走2w步，户外/通勤的厚底户外潮鞋✅</a></li><li><a href="https://www.xiaohongshu.com/explore/69e093cc000000001a02c225" target="_blank" rel="noopener">不管爬山、徒步、还是 citywalk一双就够</a></li><li><a href="https://www.xiaohongshu.com/explore/68c79105000000001c033a11" target="_blank" rel="noopener">脚宽福音，能户外能通勤的宽楦运动鞋‼️</a></li></ul>
+        </article>
+
+        <article class="card">
+          <h3>极端天气要写具体温度或地点</h3>
+          <div class="label">具体怎么写</div>
+          <p>写零下30度、零下40度、东北、新疆、雪地、防水防雪，比只写保暖更可信。</p>
+          <div class="label">适合什么卖点</div>
+          <p>雪地靴、棉鞋、加绒登山鞋、防水防滑冬靴、东北旅行鞋。</p>
+          <div class="label">为什么管用</div>
+          <p>保暖和防滑是强信任卖点，具体温度/地点能让用户把商品代入真实出行。</p>
+          <div class="label">标题例子</div>
+          <ul class="examples"><li><a href="https://www.xiaohongshu.com/explore/698ba5ab000000000a03dcda" target="_blank" rel="noopener">零下40度东北雪地靴❄️男女抗寒王</a></li><li><a href="https://www.xiaohongshu.com/explore/676a56c5000000000b00ecfa" target="_blank" rel="noopener">-30度的新疆，靠它抗住了！</a></li><li><a href="https://www.xiaohongshu.com/explore/6905b06e000000000503bce3" target="_blank" rel="noopener">零下30℃靠它续命！毛绒绒雪地靴绝了！</a></li><li><a href="https://www.xiaohongshu.com/explore/69659f3f000000001a01d183" target="_blank" rel="noopener">韩系设计雪地靴！👢✨防滑防水又保暖</a></li><li><a href="https://www.xiaohongshu.com/explore/6965a341000000000c036598" target="_blank" rel="noopener">-30度的硬核装备‼️防水💦+新雪丽棉鞋天花板</a></li></ul>
+        </article>
+
+        <article class="card">
+          <h3>好价、平替、捡漏要补质量证据</h3>
+          <div class="label">具体怎么写</div>
+          <p>价格前置可以抓点击，但要接品牌感、鞋底、透气、防水、现货、出口、同品质这些证据。</p>
+          <div class="label">适合什么卖点</div>
+          <p>百元内溯溪鞋、清仓登山鞋、平替户外鞋、品牌折扣、补货款。</p>
+          <div class="label">为什么管用</div>
+          <p>低价户外鞋容易让用户担心不耐穿。标题补证据，才不会只吸引薅羊毛点击。</p>
+          <div class="label">标题例子</div>
+          <ul class="examples"><li><a href="https://www.xiaohongshu.com/explore/69cf5cc70000000023005905" target="_blank" rel="noopener">一千多的越野跑鞋，英国户外品牌，捡到大漏了</a></li><li><a href="https://www.xiaohongshu.com/explore/69fd9d25000000003601fb27" target="_blank" rel="noopener">省掉1900！💰198！一脚蹬徒步登山鞋</a></li><li><a href="https://www.xiaohongshu.com/explore/69b8f7d10000000020039e74" target="_blank" rel="noopener">降价大捡漏‼️便宜亏清‼️💰159！登山防水鞋</a></li><li><a href="https://www.xiaohongshu.com/explore/683eed9f0000000021009bde" target="_blank" rel="noopener">骆驼也有平替了🤣69块钱的溯溪鞋还不错！</a></li><li><a href="https://www.xiaohongshu.com/explore/69c7a4500000000021013371" target="_blank" rel="noopener">这次真赚麻了！💰39捡漏！户外溯溪训练鞋</a></li></ul>
+        </article>
+
+        <article class="card">
+          <h3>直接点名人群和脚型</h3>
+          <div class="label">具体怎么写</div>
+          <p>写徒步女孩、女生该有的徒步鞋、宽脚福音、4E宽楦、男鞋闭眼入、小个子这些身份词。</p>
+          <div class="label">适合什么卖点</div>
+          <p>女款徒步鞋、宽楦鞋、大码男鞋、轻量跑山鞋、脚型友好款。</p>
+          <div class="label">为什么管用</div>
+          <p>鞋子购买高度依赖脚型和人群，标题写清楚谁能穿，用户会先判断自己是不是目标人群。</p>
+          <div class="label">标题例子</div>
+          <ul class="examples"><li><a href="https://www.xiaohongshu.com/explore/69b3c765000000002003b882" target="_blank" rel="noopener">徒步女孩的白月光🌿要轻盈，更要野得安心</a></li><li><a href="https://www.xiaohongshu.com/explore/69ce3a8b000000001f0043ac" target="_blank" rel="noopener">✨专为女生做的越野跑鞋，又轻又飒！</a></li><li><a href="https://www.xiaohongshu.com/explore/68b18beb000000001d00ed0e" target="_blank" rel="noopener">超舒服的4E宽楦鞋</a></li><li><a href="https://www.xiaohongshu.com/explore/68c79105000000001c033a11" target="_blank" rel="noopener">脚宽福音，能户外能通勤的宽楦运动鞋‼️</a></li><li><a href="https://www.xiaohongshu.com/explore/6a154c19000000003701deb5" target="_blank" rel="noopener">夏日轻量透气男鞋闭眼入款推荐✨</a></li></ul>
+        </article>
+
+        <article class="card">
+          <h3>多色、补货和上新要做选择题</h3>
+          <div class="label">具体怎么写</div>
+          <p>写新色、配色、8色集齐、到货、补货时，可以加选色攻略、哪一双更适合你、闭眼冲。</p>
+          <div class="label">适合什么卖点</div>
+          <p>多色登山鞋、联名款、季节新色、断码补货、系列货盘。</p>
+          <div class="label">为什么管用</div>
+          <p>户外鞋同款多色很多，选择题标题能把种草内容变成选购内容。</p>
+          <div class="label">标题例子</div>
+          <ul class="examples"><li><a href="https://www.xiaohongshu.com/explore/69a2c982000000001b01d798" target="_blank" rel="noopener">全新登场⚡️XT-6调色盘🎨又添新色！</a></li><li><a href="https://www.xiaohongshu.com/explore/69aad49f000000002800a510" target="_blank" rel="noopener">打翻调色盘，XT-6不止一面</a></li><li><a href="https://www.xiaohongshu.com/explore/697c99be000000000d00bb7d" target="_blank" rel="noopener">XA PRO 3D 新配色🆕 浅冰绿到货</a></li><li><a href="https://www.xiaohongshu.com/explore/69e0bb16000000002102c7dd" target="_blank" rel="noopener">萨洛蒙XT Quest爆火8色集齐｜选色攻略来了</a></li><li><a href="https://www.xiaohongshu.com/explore/69961ae0000000000e00e7c7" target="_blank" rel="noopener">Salomon萨洛蒙小蜜蜂🐝是什么神仙配色呀！！</a></li></ul>
+        </article>
+        </div>
+    </section>
+    <section id="cutins">
+      <div class="section-head">
+        <h2>不同切入点标题教程</h2>
+        <p>每一种切入点都配真实标题例子，商家可以按自己的鞋型、季节和功能卖点直接套用。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <h3>徒步登山 / 山野功能切入</h3>
+          <p class="muted">适合登山鞋、徒步鞋、越野跑鞋、山系户外鞋和轻徒步装备。</p>
+          <div class="formula">具体路线/场景 + 鞋型 + 轻量/稳定/不累脚结果</div>
+          <div class="label">标题里要写清楚</div>
+          <p>写徒步、登山、越野、爬山、山野、跑山，以及轻盈、稳定、抓地、好走。</p>
+          <div class="label">不要这样写</div>
+          <p>不要只写户外鞋上新，用户需要先知道它能应对什么路。</p>
+          <div class="label">标题例子</div>
+          <ul class="examples"><li><a href="https://www.xiaohongshu.com/explore/6917f35d000000000701606d" target="_blank" rel="noopener">当要踏上徒步之旅，一双好鞋至关重要</a></li><li><a href="https://www.xiaohongshu.com/explore/69b3c765000000002003b882" target="_blank" rel="noopener">徒步女孩的白月光🌿要轻盈，更要野得安心</a></li><li><a href="https://www.xiaohongshu.com/explore/692aba87000000001b02340e" target="_blank" rel="noopener">好看的登山鞋！好穿的登山鞋！爱惨了</a></li><li><a href="https://www.xiaohongshu.com/explore/691d258e000000000d03e4f4" target="_blank" rel="noopener">这双鞋让我爱上了爬山！轻松拿捏</a></li><li><a href="https://www.xiaohongshu.com/explore/68ff8177000000000302160f" target="_blank" rel="noopener">一日徒步王者！轻松拿捏各种路！</a></li></ul>
+        </article>
+
+        <article class="card">
+          <h3>防水防滑 / 抓地耐磨切入</h3>
+          <p class="muted">适合有防水膜、防滑大底、Vibram 鞋底、耐磨纹路、防刺结构的商品。</p>
+          <div class="formula">雨雪湿滑场景 + 功能证据 + 安心结果</div>
+          <div class="label">标题里要写清楚</div>
+          <p>写防水、防滑、防刺、抓地、耐磨、爬山不怕滑、雨天也稳。</p>
+          <div class="label">不要这样写</div>
+          <p>不要把功能词孤零零堆在标题里，要让用户知道功能解决哪种担心。</p>
+          <div class="label">标题例子</div>
+          <ul class="examples"><li><a href="https://www.xiaohongshu.com/explore/689eec77000000001c010b63" target="_blank" rel="noopener">防滑+防刺+超轻 | 这双徒步鞋让你走得更远</a></li><li><a href="https://www.xiaohongshu.com/explore/69b10b14000000001d02659e" target="_blank" rel="noopener">雨天登山也稳了！防滑防水登山鞋太抗打</a></li><li><a href="https://www.xiaohongshu.com/explore/68d9e6c30000000013035604" target="_blank" rel="noopener">肯拓普｜防水黑科技登山鞋！！</a></li><li><a href="https://www.xiaohongshu.com/explore/6926c966000000001d03ae0b" target="_blank" rel="noopener">可防水可防滑｜专业级女生徒步鞋MOAB 3 WP</a></li><li><a href="https://www.xiaohongshu.com/explore/69dcd52b000000002103b56c" target="_blank" rel="noopener">这才是女生该有的徒步鞋！轻盈、稳定、防滑</a></li></ul>
+        </article>
+
+        <article class="card">
+          <h3>通勤 / CityWalk 两用切入</h3>
+          <p class="muted">适合既有户外功能又能日常穿的厚底户外潮鞋、溯溪鞋、徒步鞋、宽楦运动鞋。</p>
+          <div class="formula">城市日常 + 户外功能 + 暴走不累/好搭结果</div>
+          <div class="label">标题里要写清楚</div>
+          <p>写通勤、CityWalk、上班、出差、日常、暴走2万步，以及不累脚和好搭配。</p>
+          <div class="label">不要这样写</div>
+          <p>不要只讲专业户外，很多用户的真实使用场景在城市里。</p>
+          <div class="label">标题例子</div>
+          <ul class="examples"><li><a href="https://www.xiaohongshu.com/explore/69e08aa2000000001a0304e5" target="_blank" rel="noopener">邪修溯溪鞋!!!当做通勤鞋香得嘞~</a></li><li><a href="https://www.xiaohongshu.com/explore/697d68a0000000002103d25b" target="_blank" rel="noopener">轻量防雨户外鞋｜暴走一天脚不累</a></li><li><a href="https://www.xiaohongshu.com/explore/699dc9c6000000001a037744" target="_blank" rel="noopener">CityWalk两万步 全靠这双技能神鞋🦾</a></li><li><a href="https://www.xiaohongshu.com/explore/681f70330000000021007727" target="_blank" rel="noopener">暴走2w步，户外/通勤的厚底户外潮鞋✅</a></li><li><a href="https://www.xiaohongshu.com/explore/69e093cc000000001a02c225" target="_blank" rel="noopener">不管爬山、徒步、还是 citywalk一双就够</a></li></ul>
+        </article>
+
+        <article class="card">
+          <h3>溯溪 / 户外凉鞋 / 夏季透气切入</h3>
+          <p class="muted">适合溯溪鞋、运动凉鞋、洞洞鞋、户外拖鞋、沙滩凉鞋和夏季轻量款。</p>
+          <div class="formula">热/湿/水边场景 + 透气速干 + 能走能玩结果</div>
+          <div class="label">标题里要写清楚</div>
+          <p>写夏季、透气、不闷脚、能溯溪、能暴走、速干、折叠、漂流。</p>
+          <div class="label">不要这样写</div>
+          <p>不要只写凉鞋好看，夏季户外鞋要让用户知道能不能下水、会不会闷臭。</p>
+          <div class="label">标题例子</div>
+          <ul class="examples"><li><a href="https://www.xiaohongshu.com/explore/69e07762000000001e00f570" target="_blank" rel="noopener">夏季出行必备！透气不闷脚的徒步鞋✨</a></li><li><a href="https://www.xiaohongshu.com/explore/69d99f8f000000002003ad1d" target="_blank" rel="noopener">ETROL 轻量化户外拖鞋</a></li><li><a href="https://www.xiaohongshu.com/explore/69c5466f000000002301d398" target="_blank" rel="noopener">适合露营徒步小憩的便携式速干拖鞋</a></li><li><a href="https://www.xiaohongshu.com/explore/68d3c2130000000012031ded" target="_blank" rel="noopener">国庆我要把这双焊脚上！能溯溪能暴走还好看</a></li><li><a href="https://www.xiaohongshu.com/explore/687a286e000000001202f484" target="_blank" rel="noopener">夏天穿搭神器！可以登山溯溪的沙滩凉鞋</a></li></ul>
+        </article>
+
+        <article class="card">
+          <h3>雪地保暖 / 低温旅行切入</h3>
+          <p class="muted">适合雪地靴、棉鞋、加绒靴、防水防滑冬季户外鞋。</p>
+          <div class="formula">温度/地点 + 保暖防滑功能 + 上脚不臃肿结果</div>
+          <div class="label">标题里要写清楚</div>
+          <p>写零下30度、零下40度、东北、新疆、抗寒、防水防滑、显腿长。</p>
+          <div class="label">不要这样写</div>
+          <p>不要只写毛绒绒和可爱，冬季用户更关心能不能真的扛冷。</p>
+          <div class="label">标题例子</div>
+          <ul class="examples"><li><a href="https://www.xiaohongshu.com/explore/6933b053000000001f009494" target="_blank" rel="noopener">我的自留阿尔派雪地靴开箱～</a></li><li><a href="https://www.xiaohongshu.com/explore/698ba5ab000000000a03dcda" target="_blank" rel="noopener">零下40度东北雪地靴❄️男女抗寒王</a></li><li><a href="https://www.xiaohongshu.com/explore/676a56c5000000000b00ecfa" target="_blank" rel="noopener">-30度的新疆，靠它抗住了！</a></li><li><a href="https://www.xiaohongshu.com/explore/6905b06e000000000503bce3" target="_blank" rel="noopener">零下30℃靠它续命！毛绒绒雪地靴绝了！</a></li><li><a href="https://www.xiaohongshu.com/explore/6965a341000000000c036598" target="_blank" rel="noopener">-30度的硬核装备‼️防水💦+新雪丽棉鞋天花板</a></li></ul>
+        </article>
+
+        <article class="card">
+          <h3>增高显腿 / 小个子切入</h3>
+          <p class="muted">适合厚底登山鞋、内增高老爹鞋、增高雪地靴、户外潮鞋。</p>
+          <div class="formula">增高数字 + 鞋型 + 稳定好走证明</div>
+          <div class="label">标题里要写清楚</div>
+          <p>把 4.5cm、7cm、9cm、10cm、小个子、显腿长和暴走不累放在前半句。</p>
+          <div class="label">不要这样写</div>
+          <p>不要只写显高神器，如果不解释好不好走，用户会担心笨重。</p>
+          <div class="label">标题例子</div>
+          <ul class="examples"><li><a href="https://www.xiaohongshu.com/explore/69aba16f000000000e00dc10" target="_blank" rel="noopener">+7cm的登山鞋还能登山穿吗？</a></li><li><a href="https://www.xiaohongshu.com/explore/69bcab7a000000002100772b" target="_blank" rel="noopener">4.5cm暴走不累的登山鞋！特种兵们有救啦~</a></li><li><a href="https://www.xiaohongshu.com/explore/69ce333d000000001a022e4e" target="_blank" rel="noopener">视觉拉腿1米8！7.5cm增高登山鞋封神</a></li><li><a href="https://www.xiaohongshu.com/explore/6987d4fd000000001a0261ae" target="_blank" rel="noopener">155 90斤 | 韩系9cm黑武士老爹鞋暴走不累脚</a></li><li><a href="https://www.xiaohongshu.com/explore/69e05f16000000002102f0d2" target="_blank" rel="noopener">一键拔高🦶增高7.5cm登山鞋解锁日常穿搭</a></li></ul>
+        </article>
+
+        <article class="card">
+          <h3>宽脚 / 脚型舒适切入</h3>
+          <p class="muted">适合宽楦、4E、赤足鞋、零落差、轻量徒步鞋和大码男鞋。</p>
+          <div class="formula">脚型身份 + 鞋楦/结构 + 久走舒适结果</div>
+          <div class="label">标题里要写清楚</div>
+          <p>写宽脚、4E宽楦、零落差、赤足、轻量、男鞋、女鞋、脚感舒服。</p>
+          <div class="label">不要这样写</div>
+          <p>不要只写舒服，要说明它对哪类脚型舒服。</p>
+          <div class="label">标题例子</div>
+          <ul class="examples"><li><a href="https://www.xiaohongshu.com/explore/68b18beb000000001d00ed0e" target="_blank" rel="noopener">超舒服的4E宽楦鞋</a></li><li><a href="https://www.xiaohongshu.com/explore/69bf6002000000001a0215e3" target="_blank" rel="noopener">💰39我直接冲了！零落差综训鞋爽过光脚！</a></li><li><a href="https://www.xiaohongshu.com/explore/68c79105000000001c033a11" target="_blank" rel="noopener">脚宽福音，能户外能通勤的宽楦运动鞋‼️</a></li><li><a href="https://www.xiaohongshu.com/explore/6a154c19000000003701deb5" target="_blank" rel="noopener">夏日轻量透气男鞋闭眼入款推荐✨</a></li><li><a href="https://www.xiaohongshu.com/explore/699da2f5000000001a032a1d" target="_blank" rel="noopener">不到两百，比千元大牌还好穿的越野跑鞋‼️</a></li></ul>
+        </article>
+
+        <article class="card">
+          <h3>好价平替 / 现货补货切入</h3>
+          <p class="muted">适合清仓、断码、百元内、品牌折扣、出口单、补货现货和工厂货盘。</p>
+          <div class="formula">价格/补货状态 + 品质证据 + 立刻下单理由</div>
+          <div class="label">标题里要写清楚</div>
+          <p>写捡漏、平替、降价、现货秒发、补货到、到仓，同时补防水、鞋底、品牌感或实物证据。</p>
+          <div class="label">不要这样写</div>
+          <p>不要只写便宜，户外鞋低价更需要质量和发货信任。</p>
+          <div class="label">标题例子</div>
+          <ul class="examples"><li><a href="https://www.xiaohongshu.com/explore/69cf5cc70000000023005905" target="_blank" rel="noopener">一千多的越野跑鞋，英国户外品牌，捡到大漏了</a></li><li><a href="https://www.xiaohongshu.com/explore/693a6b20000000001b0322ff" target="_blank" rel="noopener">阿尔派今天发货300双！！</a></li><li><a href="https://www.xiaohongshu.com/explore/69fd4ea2000000003601d12d" target="_blank" rel="noopener">200双丝瓜鞋现货入仓！！秒发！！</a></li><li><a href="https://www.xiaohongshu.com/explore/69b8f7d10000000020039e74" target="_blank" rel="noopener">降价大捡漏‼️便宜亏清‼️💰159！登山防水鞋</a></li><li><a href="https://www.xiaohongshu.com/explore/69c7a4500000000021013371" target="_blank" rel="noopener">这次真赚麻了！💰39捡漏！户外溯溪训练鞋</a></li></ul>
+        </article>
+        </div>
+    </section>
+    <section id="selling-buying">
+      <div class="section-head">
+        <h2>不同卖点买点</h2>
+        <p>卖点是鞋子有什么，买点是用户为什么需要它。户外鞋尤其要把路线、天气、脚型和日常穿搭讲清楚。</p>
+      </div>
+      <div class="points">
+        <article class="point">
+          <h3>轻量、稳定、适合徒步登山</h3>
+          <div class="label">买点</div>
+          <p>用户想去爬山、轻徒步、旅行，但怕鞋重、磨脚、走一段路就累。</p>
+          <div class="label">适合人群</div>
+          <p>徒步新手、周末爬山、露营旅行、山系穿搭用户。</p>
+          <div class="label">标题怎么写</div>
+          <p>把徒步/登山场景和轻量、稳定、不累脚写在同一句里。</p>
+          <div class="label">内容怎么证明</div>
+          <p>拍户外实景、行走状态、鞋身重量感、鞋底纹路和上脚试走。</p>
+          <div class="label">可复用表达</div>
+          <p>徒步女孩 / 轻量稳定 / 爬山不累 / 一日徒步 / 山野通勤</p>
+          <div class="label">标题例子</div>
+          <ul class="examples"><li><a href="https://www.xiaohongshu.com/explore/69b3c765000000002003b882" target="_blank" rel="noopener">徒步女孩的白月光🌿要轻盈，更要野得安心</a></li><li><a href="https://www.xiaohongshu.com/explore/692aba87000000001b02340e" target="_blank" rel="noopener">好看的登山鞋！好穿的登山鞋！爱惨了</a></li><li><a href="https://www.xiaohongshu.com/explore/691d258e000000000d03e4f4" target="_blank" rel="noopener">这双鞋让我爱上了爬山！轻松拿捏</a></li><li><a href="https://www.xiaohongshu.com/explore/69ba7e82000000001f001a14" target="_blank" rel="noopener">游隼15丨仙女徒步减负密码！轻盈又好看</a></li><li><a href="https://www.xiaohongshu.com/explore/68ff8177000000000302160f" target="_blank" rel="noopener">一日徒步王者！轻松拿捏各种路！</a></li></ul>
+        </article>
+
+        <article class="point">
+          <h3>防水防滑、防刺耐磨、抓地强</h3>
+          <div class="label">买点</div>
+          <p>用户担心雨天、湿地、碎石路、雪地路面滑倒或鞋底不耐穿。</p>
+          <div class="label">适合人群</div>
+          <p>雨天通勤、户外徒步、越野跑、东北/新疆旅行、怕滑用户。</p>
+          <div class="label">标题怎么写</div>
+          <p>功能词后接结果，例如防滑防水登山鞋太抗打、雨天登山也稳了。</p>
+          <div class="label">内容怎么证明</div>
+          <p>拍鞋底大纹路、水滴、湿地、雪地、防滑测试和路面近景。</p>
+          <div class="label">可复用表达</div>
+          <p>防水防滑 / 抓地力 / 防刺 / 耐磨 / 雨天也稳 / 复杂地形</p>
+          <div class="label">标题例子</div>
+          <ul class="examples"><li><a href="https://www.xiaohongshu.com/explore/689eec77000000001c010b63" target="_blank" rel="noopener">防滑+防刺+超轻 | 这双徒步鞋让你走得更远</a></li><li><a href="https://www.xiaohongshu.com/explore/69b10b14000000001d02659e" target="_blank" rel="noopener">雨天登山也稳了！防滑防水登山鞋太抗打</a></li><li><a href="https://www.xiaohongshu.com/explore/69ddaeb5000000001a036441" target="_blank" rel="noopener">真的被这双鞋的防水防滑力惊艳到了！</a></li><li><a href="https://www.xiaohongshu.com/explore/6926c966000000001d03ae0b" target="_blank" rel="noopener">可防水可防滑｜专业级女生徒步鞋MOAB 3 WP</a></li><li><a href="https://www.xiaohongshu.com/explore/69dcd52b000000002103b56c" target="_blank" rel="noopener">这才是女生该有的徒步鞋！轻盈、稳定、防滑</a></li></ul>
+        </article>
+
+        <article class="point">
+          <h3>户外功能也能日常穿</h3>
+          <div class="label">买点</div>
+          <p>用户喜欢户外鞋的机能感，但更多时候是通勤、CityWalk、出差和日常搭配。</p>
+          <div class="label">适合人群</div>
+          <p>城市户外、通勤党、山系穿搭、想一鞋多穿的人。</p>
+          <div class="label">标题怎么写</div>
+          <p>写户外/通勤两用、CityWalk两万步、登山鞋平常穿也好看。</p>
+          <div class="label">内容怎么证明</div>
+          <p>拍城市路面、办公室、车内、牛仔裤/裙装搭配和户外实景对比。</p>
+          <div class="label">可复用表达</div>
+          <p>户外通勤 / CityWalk / 山野都市 / 日常也好看 / 万能鞋</p>
+          <div class="label">标题例子</div>
+          <ul class="examples"><li><a href="https://www.xiaohongshu.com/explore/69c0ef10000000001a0322e9" target="_blank" rel="noopener">没想到登山鞋平常穿也这么好看</a></li><li><a href="https://www.xiaohongshu.com/explore/69e08aa2000000001a0304e5" target="_blank" rel="noopener">邪修溯溪鞋!!!当做通勤鞋香得嘞~</a></li><li><a href="https://www.xiaohongshu.com/explore/699dc9c6000000001a037744" target="_blank" rel="noopener">CityWalk两万步 全靠这双技能神鞋🦾</a></li><li><a href="https://www.xiaohongshu.com/explore/681f70330000000021007727" target="_blank" rel="noopener">暴走2w步，户外/通勤的厚底户外潮鞋✅</a></li><li><a href="https://www.xiaohongshu.com/explore/69e093cc000000001a02c225" target="_blank" rel="noopener">不管爬山、徒步、还是 citywalk一双就够</a></li></ul>
+        </article>
+
+        <article class="point">
+          <h3>增高、厚底、显腿长但不笨重</h3>
+          <div class="label">买点</div>
+          <p>小个子想显高显腿长，但怕厚底登山鞋不稳、累脚、显脚大。</p>
+          <div class="label">适合人群</div>
+          <p>小个子、想拉比例、穿搭用户、通勤暴走用户。</p>
+          <div class="label">标题怎么写</div>
+          <p>数字要前置，再补暴走不累、登山能穿、运动底、上脚显腿长。</p>
+          <div class="label">内容怎么证明</div>
+          <p>拍侧面比例、跟高标注、上脚前后对比、走路动作和鞋底厚度。</p>
+          <div class="label">可复用表达</div>
+          <p>4.5cm / 7cm / 9cm / 隐形增高 / 小个子救赎 / 暴走不累</p>
+          <div class="label">标题例子</div>
+          <ul class="examples"><li><a href="https://www.xiaohongshu.com/explore/69aba16f000000000e00dc10" target="_blank" rel="noopener">+7cm的登山鞋还能登山穿吗？</a></li><li><a href="https://www.xiaohongshu.com/explore/69bcab7a000000002100772b" target="_blank" rel="noopener">4.5cm暴走不累的登山鞋！特种兵们有救啦~</a></li><li><a href="https://www.xiaohongshu.com/explore/69ce333d000000001a022e4e" target="_blank" rel="noopener">视觉拉腿1米8！7.5cm增高登山鞋封神</a></li><li><a href="https://www.xiaohongshu.com/explore/6987d4fd000000001a0261ae" target="_blank" rel="noopener">155 90斤 | 韩系9cm黑武士老爹鞋暴走不累脚</a></li><li><a href="https://www.xiaohongshu.com/explore/69e05f16000000002102f0d2" target="_blank" rel="noopener">一键拔高🦶增高7.5cm登山鞋解锁日常穿搭</a></li></ul>
+        </article>
+
+        <article class="point">
+          <h3>夏季透气、溯溪速干、户外凉鞋</h3>
+          <div class="label">买点</div>
+          <p>用户想夏天出行不闷脚，能下水、漂流、露营，也能日常穿。</p>
+          <div class="label">适合人群</div>
+          <p>夏季旅行、露营、溯溪、漂流、汗脚、喜欢凉鞋/拖鞋的人。</p>
+          <div class="label">标题怎么写</div>
+          <p>写透气不闷脚、能溯溪能暴走、户外凉鞋一上脚就爱住。</p>
+          <div class="label">内容怎么证明</div>
+          <p>拍水边、草地、车内、脚背露出、鞋面网孔、速干拖鞋收纳。</p>
+          <div class="label">可复用表达</div>
+          <p>透气不闷脚 / 能溯溪 / 速干 / 户外凉鞋 / 夏季出行</p>
+          <div class="label">标题例子</div>
+          <ul class="examples"><li><a href="https://www.xiaohongshu.com/explore/69e07762000000001e00f570" target="_blank" rel="noopener">夏季出行必备！透气不闷脚的徒步鞋✨</a></li><li><a href="https://www.xiaohongshu.com/explore/69d99f8f000000002003ad1d" target="_blank" rel="noopener">ETROL 轻量化户外拖鞋</a></li><li><a href="https://www.xiaohongshu.com/explore/68d3c2130000000012031ded" target="_blank" rel="noopener">国庆我要把这双焊脚上！能溯溪能暴走还好看</a></li><li><a href="https://www.xiaohongshu.com/explore/69ef0620000000001a02f11c" target="_blank" rel="noopener">没想到户外凉鞋一上脚…直接一整个爱住了！</a></li><li><a href="https://www.xiaohongshu.com/explore/687a286e000000001202f484" target="_blank" rel="noopener">夏天穿搭神器！可以登山溯溪的沙滩凉鞋</a></li></ul>
+        </article>
+
+        <article class="point">
+          <h3>雪地保暖、防水防滑、低温抗寒</h3>
+          <div class="label">买点</div>
+          <p>用户冬天出门怕冷、怕滑，也怕雪地靴臃肿不好搭。</p>
+          <div class="label">适合人群</div>
+          <p>东北、新疆、哈尔滨旅行、冬季通勤、怕冷人群。</p>
+          <div class="label">标题怎么写</div>
+          <p>写温度和地点，再写防水防滑、保暖、显腿长、不臃肿。</p>
+          <div class="label">内容怎么证明</div>
+          <p>拍雪地实景、毛绒内里、鞋底纹路、箱货到手和整套冬季穿搭。</p>
+          <div class="label">可复用表达</div>
+          <p>零下40度 / 东北雪地 / 防水防滑 / 抗寒王 / 毛绒绒 / 不臃肿</p>
+          <div class="label">标题例子</div>
+          <ul class="examples"><li><a href="https://www.xiaohongshu.com/explore/698ba5ab000000000a03dcda" target="_blank" rel="noopener">零下40度东北雪地靴❄️男女抗寒王</a></li><li><a href="https://www.xiaohongshu.com/explore/676a56c5000000000b00ecfa" target="_blank" rel="noopener">-30度的新疆，靠它抗住了！</a></li><li><a href="https://www.xiaohongshu.com/explore/6905b06e000000000503bce3" target="_blank" rel="noopener">零下30℃靠它续命！毛绒绒雪地靴绝了！</a></li><li><a href="https://www.xiaohongshu.com/explore/69659f3f000000001a01d183" target="_blank" rel="noopener">韩系设计雪地靴！👢✨防滑防水又保暖</a></li><li><a href="https://www.xiaohongshu.com/explore/6965a341000000000c036598" target="_blank" rel="noopener">-30度的硬核装备‼️防水💦+新雪丽棉鞋天花板</a></li></ul>
+        </article>
+
+        <article class="point">
+          <h3>宽楦、赤足、脚型友好</h3>
+          <div class="label">买点</div>
+          <p>用户怕夹脚、闷脚、脚宽穿不了，或者想要更自由的脚感。</p>
+          <div class="label">适合人群</div>
+          <p>宽脚、4E脚、赤足鞋用户、训练/徒步两用用户、大码男鞋用户。</p>
+          <div class="label">标题怎么写</div>
+          <p>直接写宽脚福音、4E宽楦、零落差、爽过光脚、男鞋闭眼入。</p>
+          <div class="label">内容怎么证明</div>
+          <p>拍脚型试穿、鞋头宽度、鞋垫结构、侧面鞋楦和走路状态。</p>
+          <div class="label">可复用表达</div>
+          <p>宽脚福音 / 4E宽楦 / 赤足自由 / 零落差 / 不夹脚</p>
+          <div class="label">标题例子</div>
+          <ul class="examples"><li><a href="https://www.xiaohongshu.com/explore/68b18beb000000001d00ed0e" target="_blank" rel="noopener">超舒服的4E宽楦鞋</a></li><li><a href="https://www.xiaohongshu.com/explore/69bf6002000000001a0215e3" target="_blank" rel="noopener">💰39我直接冲了！零落差综训鞋爽过光脚！</a></li><li><a href="https://www.xiaohongshu.com/explore/68c79105000000001c033a11" target="_blank" rel="noopener">脚宽福音，能户外能通勤的宽楦运动鞋‼️</a></li><li><a href="https://www.xiaohongshu.com/explore/6a154c19000000003701deb5" target="_blank" rel="noopener">夏日轻量透气男鞋闭眼入款推荐✨</a></li><li><a href="https://www.xiaohongshu.com/explore/69c8cb16000000001a021e83" target="_blank" rel="noopener">30块挑战全网蕞具性价比健身综训赤足鞋！</a></li></ul>
+        </article>
+
+        <article class="point">
+          <h3>好价、平替、清仓、现货补货</h3>
+          <div class="label">买点</div>
+          <p>用户想捡漏，但担心低价户外鞋不耐穿、假货感强、发货不确定。</p>
+          <div class="label">适合人群</div>
+          <p>性价比用户、学生党、断码福利、等补货和清仓的人。</p>
+          <div class="label">标题怎么写</div>
+          <p>价格后面补品质、功能或发货：防水鞋、出口单、现货秒发、品牌折扣。</p>
+          <div class="label">内容怎么证明</div>
+          <p>拍仓库、成箱、包装、吊牌、鞋底细节和实物上脚反馈。</p>
+          <div class="label">可复用表达</div>
+          <p>捡漏 / 平替 / 降价清仓 / 现货秒发 / 到仓 / 破价卖</p>
+          <div class="label">标题例子</div>
+          <ul class="examples"><li><a href="https://www.xiaohongshu.com/explore/69cf5cc70000000023005905" target="_blank" rel="noopener">一千多的越野跑鞋，英国户外品牌，捡到大漏了</a></li><li><a href="https://www.xiaohongshu.com/explore/69b8f7d10000000020039e74" target="_blank" rel="noopener">降价大捡漏‼️便宜亏清‼️💰159！登山防水鞋</a></li><li><a href="https://www.xiaohongshu.com/explore/683eed9f0000000021009bde" target="_blank" rel="noopener">骆驼也有平替了🤣69块钱的溯溪鞋还不错！</a></li><li><a href="https://www.xiaohongshu.com/explore/69c7a4500000000021013371" target="_blank" rel="noopener">这次真赚麻了！💰39捡漏！户外溯溪训练鞋</a></li><li><a href="https://www.xiaohongshu.com/explore/6a1184f50000000006033d67" target="_blank" rel="noopener">英国国宝级户外，全地形黄金底越野鞋，破价卖</a></li></ul>
+        </article>
+        </div>
+    </section>
+    <section id="image-guide">
+      <div class="section-head">
+        <h2>商品图拍摄形式教程</h2>
+        <p>户外鞋封面不能只拍一双鞋。要用不同拍法证明场景、功能、脚感、搭配、参数和到手信任。</p>
+      </div>
+
+        <article class="direction">
+          <div class="direction-top">
+            <div>
+              <h3>户外实景 / 山野赛事图</h3>
+              <p class="muted">适合越野跑鞋、徒步鞋、登山鞋和需要山野可信度的专业户外鞋。</p>
+            </div>
+            <div>
+              <div class="label">怎么拍</div>
+              <ul><li>让鞋子出现在真实山路、湖边、石滩、雪地或赛事场景里，先建立使用环境。</li><li>人物可以入镜，但鞋子要完整可见，不能只拍风景氛围。</li><li>标题同步写具体路线、赛事、徒步或旅行场景。</li></ul>
+            </div>
+          </div>
+          <div class="gallery">
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/69c0bf2c000000001a03254c" target="_blank" rel="noopener"><img src="outputs/covers/69c0bf2c000000001a03254c.jpg" alt="户外实景 / 山野赛事图 例图"></a>
+              <p>例图 1: 赛事试穿封面，适合专业越野跑鞋建立可信度。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/69c0bf2c000000001a03254c" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/6a0bdcf8000000003603166f" target="_blank" rel="noopener"><img src="outputs/covers/6a0bdcf8000000003603166f.jpg" alt="户外实景 / 山野赛事图 例图"></a>
+              <p>例图 2: 人物跑动和山路同框，能说明鞋子真的在户外使用。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/6a0bdcf8000000003603166f" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/69d4ce9e000000002102f5b5" target="_blank" rel="noopener"><img src="outputs/covers/69d4ce9e000000002102f5b5.jpg" alt="户外实景 / 山野赛事图 例图"></a>
+              <p>例图 3: 湖边路线场景明确，适合讲越野鞋试穿体验。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/69d4ce9e000000002102f5b5" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/6922d0e9000000001e00e2cd" target="_blank" rel="noopener"><img src="outputs/covers/6922d0e9000000001e00e2cd.jpg" alt="户外实景 / 山野赛事图 例图"></a>
+              <p>例图 4: 户外穿搭和车边场景同框，适合讲城市到山野。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/6922d0e9000000001e00e2cd" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/676a56c5000000000b00ecfa" target="_blank" rel="noopener"><img src="outputs/covers/676a56c5000000000b00ecfa.jpg" alt="户外实景 / 山野赛事图 例图"></a>
+              <p>例图 5: 雪地旅行实景，适合低温户外鞋和雪地靴。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/676a56c5000000000b00ecfa" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+            </div>
+        </article>
+
+        <article class="direction">
+          <div class="direction-top">
+            <div>
+              <h3>上脚穿搭 / 城市山系图</h3>
+              <p class="muted">适合想证明登山鞋、户外潮鞋、运动凉鞋能进入日常穿搭的商品。</p>
+            </div>
+            <div>
+              <div class="label">怎么拍</div>
+              <ul><li>拍全身或半身到脚，保留裤脚、袜子、外套和鞋子的搭配关系。</li><li>可以同时展示城市地面和户外元素，让用户看到一鞋多穿。</li><li>如果是女款户外鞋，注意鞋子在画面里不要被长裤或裙摆遮住。</li></ul>
+            </div>
+          </div>
+          <div class="gallery">
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/696623e6000000001a0337bb" target="_blank" rel="noopener"><img src="outputs/covers/696623e6000000001a0337bb.jpg" alt="上脚穿搭 / 城市山系图 例图"></a>
+              <p>例图 1: 户外穿搭完整露出登山鞋，适合讲山系风格。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/696623e6000000001a0337bb" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/6922d0e9000000001e00e2cd" target="_blank" rel="noopener"><img src="outputs/covers/6922d0e9000000001e00e2cd.jpg" alt="上脚穿搭 / 城市山系图 例图"></a>
+              <p>例图 2: 冲锋衣和鞋子同框，适合城市户外两用款。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/6922d0e9000000001e00e2cd" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/68ef090c0000000005000122" target="_blank" rel="noopener"><img src="outputs/covers/68ef090c0000000005000122.jpg" alt="上脚穿搭 / 城市山系图 例图"></a>
+              <p>例图 3: 上脚穿搭和鞋子细节同框，适合讲山系穿搭和鞋型。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/68ef090c0000000005000122" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/69d863d0000000001f005c0c" target="_blank" rel="noopener"><img src="outputs/covers/69d863d0000000001f005c0c.jpg" alt="上脚穿搭 / 城市山系图 例图"></a>
+              <p>例图 4: 咖啡店/城市场景上脚，适合讲通勤也能穿。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/69d863d0000000001f005c0c" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/695b80b0000000001a023c5f" target="_blank" rel="noopener"><img src="outputs/covers/695b80b0000000001a023c5f.jpg" alt="上脚穿搭 / 城市山系图 例图"></a>
+              <p>例图 5: 拼图展示多套穿法，适合讲同一双鞋的日常适配。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/695b80b0000000001a023c5f" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+            </div>
+        </article>
+
+        <article class="direction">
+          <div class="direction-top">
+            <div>
+              <h3>低头 POV / 通勤路面图</h3>
+              <p class="muted">适合强调真实日常、走路脚感、通勤路面、低成本拍摄的户外鞋。</p>
+            </div>
+            <div>
+              <div class="label">怎么拍</div>
+              <ul><li>低头拍自己的脚，带一点裤脚、车内、地砖、柏油路或台阶。</li><li>鞋头、鞋面和鞋底厚度要清楚，用户才看得出日常比例。</li><li>适合配合暴走不累、今天穿它、通勤路上这些标题。</li></ul>
+            </div>
+          </div>
+          <div class="gallery">
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/69aabdf00000000015033dbb" target="_blank" rel="noopener"><img src="outputs/covers/69aabdf00000000015033dbb.jpg" alt="低头 POV / 通勤路面图 例图"></a>
+              <p>例图 1: 坐姿上脚很生活化，适合讲日常穿着。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/69aabdf00000000015033dbb" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/69c5e7960000000023013794" target="_blank" rel="noopener"><img src="outputs/covers/69c5e7960000000023013794.jpg" alt="低头 POV / 通勤路面图 例图"></a>
+              <p>例图 2: 低头视角搭配白裤，适合一脚蹬和通勤鞋。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/69c5e7960000000023013794" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/69e07762000000001e00f570" target="_blank" rel="noopener"><img src="outputs/covers/69e07762000000001e00f570.jpg" alt="低头 POV / 通勤路面图 例图"></a>
+              <p>例图 3: 脚背和裤脚清楚，适合讲夏季轻量徒步鞋。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/69e07762000000001e00f570" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/69b7d88a000000002103a9b3" target="_blank" rel="noopener"><img src="outputs/covers/69b7d88a000000002103a9b3.jpg" alt="低头 POV / 通勤路面图 例图"></a>
+              <p>例图 4: 室外路面平拍，能带出日常出门感。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/69b7d88a000000002103a9b3" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/69c4ba7c0000000021005e22" target="_blank" rel="noopener"><img src="outputs/covers/69c4ba7c0000000021005e22.jpg" alt="低头 POV / 通勤路面图 例图"></a>
+              <p>例图 5: 俯拍鞋头和水泥地，适合讲通勤随手图。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/69c4ba7c0000000021005e22" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+            </div>
+        </article>
+
+        <article class="direction">
+          <div class="direction-top">
+            <div>
+              <h3>鞋底抓地 / 防滑结构图</h3>
+              <p class="muted">适合主打防滑、耐磨、防刺、Vibram 大底、越野抓地和复杂地形的商品。</p>
+            </div>
+            <div>
+              <div class="label">怎么拍</div>
+              <ul><li>把鞋底翻过来拍，纹路、颗粒、橡胶区和防滑结构要占画面主体。</li><li>可以手持鞋底，也可以同框鞋面和鞋底，让用户知道是哪双鞋。</li><li>画面文字只标关键功能，不要遮住大底纹路。</li></ul>
+            </div>
+          </div>
+          <div class="gallery">
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/69e08aa2000000001a0304e5" target="_blank" rel="noopener"><img src="outputs/covers/69e08aa2000000001a0304e5.jpg" alt="鞋底抓地 / 防滑结构图 例图"></a>
+              <p>例图 1: 商品和鞋底同框，适合讲溯溪鞋的抓地结构。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/69e08aa2000000001a0304e5" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/69ba4f8c0000000021039529" target="_blank" rel="noopener"><img src="outputs/covers/69ba4f8c0000000021039529.jpg" alt="鞋底抓地 / 防滑结构图 例图"></a>
+              <p>例图 2: 鞋底特写直观，适合证明不是只靠标题说防滑。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/69ba4f8c0000000021039529" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/69b10b14000000001d02659e" target="_blank" rel="noopener"><img src="outputs/covers/69b10b14000000001d02659e.jpg" alt="鞋底抓地 / 防滑结构图 例图"></a>
+              <p>例图 3: 双脚鞋底朝镜头，适合强调雨天登山稳定性。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/69b10b14000000001d02659e" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/695a3639000000001f00f1f5" target="_blank" rel="noopener"><img src="outputs/covers/695a3639000000001f00f1f5.jpg" alt="鞋底抓地 / 防滑结构图 例图"></a>
+              <p>例图 4: 黑色大底纹路清楚，适合讲复杂路面抓地。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/695a3639000000001f00f1f5" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/68e36ec2000000000302d87c" target="_blank" rel="noopener"><img src="outputs/covers/68e36ec2000000000302d87c.jpg" alt="鞋底抓地 / 防滑结构图 例图"></a>
+              <p>例图 5: 真人拿鞋底讲解，适合视频封面解释防滑点。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/68e36ec2000000000302d87c" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+            </div>
+        </article>
+
+        <article class="direction">
+          <div class="direction-top">
+            <div>
+              <h3>防水防滑 / 雨雪保暖图</h3>
+              <p class="muted">适合雪地靴、棉鞋、防水登山鞋、GTX/防水膜卖点和冬季旅行鞋。</p>
+            </div>
+            <div>
+              <div class="label">怎么拍</div>
+              <ul><li>用雪地、水滴、湿地、低温场景或毛绒内里来证明功能。</li><li>如果主打保暖，内里和鞋底都要露出，别只拍毛毛质感。</li><li>标题里可以写温度、地点、防水防滑，画面要能看出对应证据。</li></ul>
+            </div>
+          </div>
+          <div class="gallery">
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/6933b053000000001f009494" target="_blank" rel="noopener"><img src="outputs/covers/6933b053000000001f009494.jpg" alt="防水防滑 / 雨雪保暖图 例图"></a>
+              <p>例图 1: 手持雪地靴内里，适合讲保暖和到手质感。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/6933b053000000001f009494" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/670f3537000000002401911a" target="_blank" rel="noopener"><img src="outputs/covers/670f3537000000002401911a.jpg" alt="防水防滑 / 雨雪保暖图 例图"></a>
+              <p>例图 2: 毛绒内里翻开，适合证明冬季厚度。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/670f3537000000002401911a" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/698ba5ab000000000a03dcda" target="_blank" rel="noopener"><img src="outputs/covers/698ba5ab000000000a03dcda.jpg" alt="防水防滑 / 雨雪保暖图 例图"></a>
+              <p>例图 3: 零下40度标题配雪地靴，适合低温刚需。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/698ba5ab000000000a03dcda" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/676a56c5000000000b00ecfa" target="_blank" rel="noopener"><img src="outputs/covers/676a56c5000000000b00ecfa.jpg" alt="防水防滑 / 雨雪保暖图 例图"></a>
+              <p>例图 4: 真实雪地旅行图，适合东北/新疆场景。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/676a56c5000000000b00ecfa" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/6958d693000000001e03b391" target="_blank" rel="noopener"><img src="outputs/covers/6958d693000000001e03b391.jpg" alt="防水防滑 / 雨雪保暖图 例图"></a>
+              <p>例图 5: 增高雪地靴加内里，适合兼顾保暖和显高。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/6958d693000000001e03b391" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+            </div>
+        </article>
+
+        <article class="direction">
+          <div class="direction-top">
+            <div>
+              <h3>增高参数 / 功能标注图</h3>
+              <p class="muted">适合厚底登山鞋、内增高老爹鞋、增高雪地靴和多跟高版本。</p>
+            </div>
+            <div>
+              <div class="label">怎么拍</div>
+              <ul><li>把 4.5cm、7cm、9cm、10cm 这类数字标在鞋子旁边或上脚图旁边。</li><li>参数图最好同时出现实物和真人比例，避免变成纯文字海报。</li><li>标注后补一个好走证明，例如暴走不累、运动底、登山也能穿。</li></ul>
+            </div>
+          </div>
+          <div class="gallery">
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/69ef331000000000220291b5" target="_blank" rel="noopener"><img src="outputs/covers/69ef331000000000220291b5.jpg" alt="增高参数 / 功能标注图 例图"></a>
+              <p>例图 1: 多双增高鞋和参数同框，适合做一组选择型封面。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/69ef331000000000220291b5" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/69aba16f000000000e00dc10" target="_blank" rel="noopener"><img src="outputs/covers/69aba16f000000000e00dc10.jpg" alt="增高参数 / 功能标注图 例图"></a>
+              <p>例图 2: 登山鞋加 7cm 标注，适合讲增高也能户外。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/69aba16f000000000e00dc10" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/68abbc8f000000001d00f280" target="_blank" rel="noopener"><img src="outputs/covers/68abbc8f000000001d00f280.jpg" alt="增高参数 / 功能标注图 例图"></a>
+              <p>例图 3: 9cm 上脚比例强，适合讲显腿长。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/68abbc8f000000001d00f280" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/69fd5aa3000000001e00d9b7" target="_blank" rel="noopener"><img src="outputs/covers/69fd5aa3000000001e00d9b7.jpg" alt="增高参数 / 功能标注图 例图"></a>
+              <p>例图 4: 9cm 增高和多角度试穿同框，适合讲显高也好搭。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/69fd5aa3000000001e00d9b7" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/6894b1040000000025017191" target="_blank" rel="noopener"><img src="outputs/covers/6894b1040000000025017191.jpg" alt="增高参数 / 功能标注图 例图"></a>
+              <p>例图 5: 6cm 参数和实物同框，适合讲通勤暴走不累脚。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/6894b1040000000025017191" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+            </div>
+        </article>
+
+        <article class="direction">
+          <div class="direction-top">
+            <div>
+              <h3>白底平铺 / 多色货盘图</h3>
+              <p class="muted">适合多色登山鞋、系列鞋、凉鞋合集、品牌货盘和需要展示款式选择的商品。</p>
+            </div>
+            <div>
+              <div class="label">怎么拍</div>
+              <ul><li>同系列鞋尽量用统一角度摆放，颜色差异要一眼看清。</li><li>平铺图背景要干净，适合加颜色、尺码、鞋型选择信息。</li><li>多色图最好服务一个选购问题，例如哪双更适合通勤、夏季或徒步。</li></ul>
+            </div>
+          </div>
+          <div class="gallery">
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/69b3c765000000002003b882" target="_blank" rel="noopener"><img src="outputs/covers/69b3c765000000002003b882.jpg" alt="白底平铺 / 多色货盘图 例图"></a>
+              <p>例图 1: 白底两双鞋展示，适合讲鞋底和配色。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/69b3c765000000002003b882" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/69a2c982000000001b01d798" target="_blank" rel="noopener"><img src="outputs/covers/69a2c982000000001b01d798.jpg" alt="白底平铺 / 多色货盘图 例图"></a>
+              <p>例图 2: 同款两色并排，适合新色上新。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/69a2c982000000001b01d798" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/69e1d91c000000002301c63e" target="_blank" rel="noopener"><img src="outputs/covers/69e1d91c000000002301c63e.jpg" alt="白底平铺 / 多色货盘图 例图"></a>
+              <p>例图 3: 凉鞋多色合集清楚，适合夏季货盘展示。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/69e1d91c000000002301c63e" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/69a13b34000000000d0084f8" target="_blank" rel="noopener"><img src="outputs/covers/69a13b34000000000d0084f8.jpg" alt="白底平铺 / 多色货盘图 例图"></a>
+              <p>例图 4: 三色鞋平铺，适合选色和系列介绍。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/69a13b34000000000d0084f8" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/69aad49f000000002800a510" target="_blank" rel="noopener"><img src="outputs/covers/69aad49f000000002800a510.jpg" alt="白底平铺 / 多色货盘图 例图"></a>
+              <p>例图 5: 多款配色同框，适合讲调色盘和选择。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/69aad49f000000002800a510" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+            </div>
+        </article>
+
+        <article class="direction">
+          <div class="direction-top">
+            <div>
+              <h3>开箱包装 / 到手质感图</h3>
+              <p class="muted">适合品牌鞋、雪地靴、联名款、贵价户外鞋和强调真实到手的内容。</p>
+            </div>
+            <div>
+              <div class="label">怎么拍</div>
+              <ul><li>鞋盒、包装纸、吊牌、购物袋和鞋子一起出现，增强到手真实感。</li><li>可以拍开箱过程或手拿实物，重点是让鞋面、鞋底和包装都清楚。</li><li>适合配合开箱、质感、现货、同款、到仓这些标题。</li></ul>
+            </div>
+          </div>
+          <div class="gallery">
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/6933b053000000001f009494" target="_blank" rel="noopener"><img src="outputs/covers/6933b053000000001f009494.jpg" alt="开箱包装 / 到手质感图 例图"></a>
+              <p>例图 1: 鞋盒和雪地靴同框，适合讲自留开箱。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/6933b053000000001f009494" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/697b0ac8000000000b011089" target="_blank" rel="noopener"><img src="outputs/covers/697b0ac8000000000b011089.jpg" alt="开箱包装 / 到手质感图 例图"></a>
+              <p>例图 2: 鞋盒上实物摆拍，适合德训鞋质感展示。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/697b0ac8000000000b011089" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/688897ea000000000400650e" target="_blank" rel="noopener"><img src="outputs/covers/688897ea000000000400650e.jpg" alt="开箱包装 / 到手质感图 例图"></a>
+              <p>例图 3: 现货到仓标题配实物，适合到手信任。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/688897ea000000000400650e" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/693a6b20000000001b0322ff" target="_blank" rel="noopener"><img src="outputs/covers/693a6b20000000001b0322ff.jpg" alt="开箱包装 / 到手质感图 例图"></a>
+              <p>例图 4: 仓库盒堆和雪地靴同框，适合补货发货。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/693a6b20000000001b0322ff" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/69604d8a0000000022033bf9" target="_blank" rel="noopener"><img src="outputs/covers/69604d8a0000000022033bf9.jpg" alt="开箱包装 / 到手质感图 例图"></a>
+              <p>例图 5: 鞋盒价格信息入镜，适合讲贵价毛鞋开箱。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/69604d8a0000000022033bf9" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+            </div>
+        </article>
+
+        <article class="direction">
+          <div class="direction-top">
+            <div>
+              <h3>手持讲解 / 局部细节图</h3>
+              <p class="muted">适合解释鞋底、内里、防水膜、扣件、鞋楦、鞋面材料和结构差异的商品。</p>
+            </div>
+            <div>
+              <div class="label">怎么拍</div>
+              <ul><li>手拿鞋靠近镜头，只讲一个重点：鞋底、鞋头、内里、鞋面或扣件。</li><li>局部图要保留商品轮廓，别只拍到一块材料让用户看不出是哪双鞋。</li><li>适合配合功能讲解、尺码说明、结构款简介和视频口播。</li></ul>
+            </div>
+          </div>
+          <div class="gallery">
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/69730034000000001a030b19" target="_blank" rel="noopener"><img src="outputs/covers/69730034000000001a030b19.jpg" alt="手持讲解 / 局部细节图 例图"></a>
+              <p>例图 1: 手持户外鞋悬挂，鞋型和结构都清楚。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/69730034000000001a030b19" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/69cf5cc70000000023005905" target="_blank" rel="noopener"><img src="outputs/covers/69cf5cc70000000023005905.jpg" alt="手持讲解 / 局部细节图 例图"></a>
+              <p>例图 2: 手指鞋底，适合讲英国户外品牌和大底。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/69cf5cc70000000023005905" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/670f3537000000002401911a" target="_blank" rel="noopener"><img src="outputs/covers/670f3537000000002401911a.jpg" alt="手持讲解 / 局部细节图 例图"></a>
+              <p>例图 3: 手持雪地靴内里，适合解释保暖结构。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/670f3537000000002401911a" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/69d9be6300000000220027e3" target="_blank" rel="noopener"><img src="outputs/covers/69d9be6300000000220027e3.jpg" alt="手持讲解 / 局部细节图 例图"></a>
+              <p>例图 4: 鞋底纹路近景，适合讲出口单和防滑。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/69d9be6300000000220027e3" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/6926e667000000001b02588f" target="_blank" rel="noopener"><img src="outputs/covers/6926e667000000001b02588f.jpg" alt="手持讲解 / 局部细节图 例图"></a>
+              <p>例图 5: 手持户外鞋侧面，适合讲鞋型和中底。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/6926e667000000001b02588f" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+            </div>
+        </article>
+
+        <article class="direction">
+          <div class="direction-top">
+            <div>
+              <h3>仓库现货 / 补货信任图</h3>
+              <p class="muted">适合现货、补货、到仓、断码福利、清仓、秒发和批量发货内容。</p>
+            </div>
+            <div>
+              <div class="label">怎么拍</div>
+              <ul><li>拍成箱、货架、仓库、包装袋和多双实物，让用户看到货是真的到了。</li><li>画面里最好能看出款式和颜色，不要只拍一堆箱子。</li><li>标题写现货或补货时，画面要同步出现库存、发货或到仓证据。</li></ul>
+            </div>
+          </div>
+          <div class="gallery">
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/69fbf5830000000038020583" target="_blank" rel="noopener"><img src="outputs/covers/69fbf5830000000038020583.jpg" alt="仓库现货 / 补货信任图 例图"></a>
+              <p>例图 1: 鞋盒墙背景，适合讲现货和到仓。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/69fbf5830000000038020583" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/6967973e000000002102a17a" target="_blank" rel="noopener"><img src="outputs/covers/6967973e000000002102a17a.jpg" alt="仓库现货 / 补货信任图 例图"></a>
+              <p>例图 2: 多箱雪地靴同框，适合说明批量发货。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/6967973e000000002102a17a" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/693a6b20000000001b0322ff" target="_blank" rel="noopener"><img src="outputs/covers/693a6b20000000001b0322ff.jpg" alt="仓库现货 / 补货信任图 例图"></a>
+              <p>例图 3: 仓库箱堆和雪地靴，适合补货通知。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/693a6b20000000001b0322ff" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/69fd4ea2000000003601d12d" target="_blank" rel="noopener"><img src="outputs/covers/69fd4ea2000000003601d12d.jpg" alt="仓库现货 / 补货信任图 例图"></a>
+              <p>例图 4: 仓库背景手持实物，适合讲入仓和秒发。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/69fd4ea2000000003601d12d" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/68db34c1000000001201cc0a" target="_blank" rel="noopener"><img src="outputs/covers/68db34c1000000001201cc0a.jpg" alt="仓库现货 / 补货信任图 例图"></a>
+              <p>例图 5: 400双入仓标题，适合发货确定性内容。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/68db34c1000000001201cc0a" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+            </div>
+        </article>
+
+    </section>
+  </main>
+</body>
+</html>

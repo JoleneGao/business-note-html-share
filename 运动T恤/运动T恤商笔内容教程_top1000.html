@@ -1,0 +1,899 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>运动T恤商笔内容教程</title>
+  <style>
+    :root {
+      --ink:#1e2425;
+      --muted:#667276;
+      --line:#dde4e0;
+      --paper:#f7f6ee;
+      --soft:#edf4ef;
+      --white:#fffefa;
+      --green:#286855;
+      --rust:#9c5c3c;
+      --navy:#2f526c;
+      --gold:#b38331;
+    }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body {
+      margin:0;
+      font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",Arial,sans-serif;
+      color:var(--ink);
+      background:var(--paper);
+      line-height:1.72;
+      letter-spacing:0;
+      overflow-x:hidden;
+    }
+    a { color:inherit; }
+    .hero {
+      min-height:620px;
+      display:flex;
+      align-items:end;
+      padding:56px 26px 30px;
+      color:white;
+      background:
+        linear-gradient(90deg, rgba(23,29,30,.9), rgba(40,104,85,.68) 54%, rgba(179,131,49,.34)),
+        url("outputs/covers/691ed818000000001d03fe6c.jpg") center 42% / cover no-repeat;
+    }
+    .hero-inner, main { width:100%; max-width:1180px; margin:0 auto; }
+    .eyebrow { font-size:14px; opacity:.92; margin:0 0 10px; font-weight:760; }
+    h1 { font-size:64px; line-height:1.04; margin:0 0 16px; letter-spacing:0; max-width:980px; overflow-wrap:anywhere; }
+    .hero p { max-width:790px; margin:0; font-size:18px; opacity:.94; overflow-wrap:anywhere; }
+    .nav { display:flex; flex-wrap:wrap; gap:10px; padding:22px 0 0; }
+    .nav a {
+      display:inline-flex;
+      align-items:center;
+      min-height:36px;
+      padding:7px 13px;
+      border:1px solid rgba(255,255,255,.58);
+      border-radius:999px;
+      text-decoration:none;
+      font-size:14px;
+      background:rgba(255,255,255,.16);
+      backdrop-filter:blur(8px);
+    }
+    main { padding:34px 24px 72px; }
+    .section-title {
+      display:flex;
+      align-items:end;
+      justify-content:space-between;
+      gap:20px;
+      margin:42px 0 18px;
+      border-bottom:1px solid var(--line);
+      padding-bottom:12px;
+    }
+    .section-title h2 { margin:0; font-size:30px; line-height:1.2; }
+    .section-title p { margin:0; max-width:600px; color:var(--muted); font-size:15px; }
+    .grid-2 {
+      display:grid;
+      grid-template-columns:repeat(2, minmax(0,1fr));
+      gap:16px;
+      min-width:0;
+    }
+    .lesson-card, .cutin-card, .sb-card {
+      background:var(--white);
+      border:1px solid var(--line);
+      border-radius:8px;
+      padding:18px;
+      min-width:0;
+      box-shadow:0 8px 22px rgba(33,40,39,.05);
+    }
+    h3 { margin:0 0 10px; font-size:20px; line-height:1.28; overflow-wrap:anywhere; }
+    p { overflow-wrap:anywhere; }
+    .lesson-card p, .cutin-card p, .sb-card p { margin:8px 0; color:#34393b; }
+    .examples { display:flex; flex-direction:column; gap:8px; margin-top:12px; }
+    .title-example {
+      display:block;
+      padding:10px 12px;
+      border-radius:6px;
+      background:var(--soft);
+      border:1px solid #d8e2db;
+      text-decoration:none;
+      color:#253f37;
+      font-size:14px;
+      line-height:1.5;
+      overflow-wrap:anywhere;
+    }
+    .title-example:hover { border-color:#95b0a4; background:#e7f0ea; }
+    .sb-card .buy-point { color:var(--green); font-weight:760; margin-bottom:12px; }
+    dl { display:grid; grid-template-columns:86px minmax(0,1fr); gap:6px 10px; margin:10px 0; font-size:14px; }
+    dt { color:var(--rust); font-weight:760; }
+    dd { margin:0; color:#3b4042; min-width:0; overflow-wrap:anywhere; }
+    .image-section {
+      display:grid;
+      grid-template-columns:minmax(240px,320px) minmax(0,1fr);
+      gap:18px;
+      padding:20px 0;
+      border-bottom:1px solid var(--line);
+    }
+    .image-copy { position:sticky; top:12px; align-self:start; background:var(--paper); padding-right:8px; }
+    .image-copy ul { padding-left:20px; margin:10px 0 0; color:#3b4042; }
+    .image-grid { display:grid; grid-template-columns:repeat(5, minmax(0,1fr)); gap:12px; min-width:0; }
+    .image-card {
+      background:var(--white);
+      border:1px solid var(--line);
+      border-radius:8px;
+      overflow:hidden;
+      min-width:0;
+      box-shadow:0 8px 20px rgba(33,40,39,.05);
+    }
+    .image-card img { display:block; width:100%; aspect-ratio:3/4; object-fit:cover; background:#e9ece9; }
+    .image-caption { padding:10px 10px 6px; display:grid; gap:3px; font-size:13px; color:#444b4d; }
+    .image-caption strong { color:var(--navy); }
+    .image-caption span { overflow-wrap:anywhere; }
+    .source-link { display:inline-block; margin:0 10px 10px; color:var(--green); font-size:13px; font-weight:760; text-decoration:none; }
+    @media (max-width: 980px) {
+      h1 { font-size:48px; }
+      .grid-2 { grid-template-columns:1fr; }
+      .image-section { grid-template-columns:1fr; }
+      .image-copy { position:static; padding-right:0; }
+      .image-grid { grid-template-columns:repeat(3, minmax(0,1fr)); }
+    }
+    @media (max-width: 620px) {
+      .hero { min-height:560px; padding:38px 18px 24px; }
+      h1 { font-size:34px; }
+      .hero p { font-size:16px; }
+      main { padding:22px 16px 50px; }
+      .section-title { display:block; }
+      .section-title h2 { font-size:25px; margin-bottom:8px; }
+      .lesson-card, .cutin-card, .sb-card { padding:15px; }
+      dl { grid-template-columns:1fr; }
+      .image-grid { grid-template-columns:repeat(2, minmax(0,1fr)); gap:10px; }
+      .nav a { font-size:13px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">小红书商笔内容教程</p>
+      <h1>运动T恤商笔内容教程</h1>
+      <p>围绕运动T恤、速干上衣、健身短袖和户外运动T的标题、卖点买点与商品图拍摄形式，整理商家可以直接照着写、照着拍的内容方法。</p>
+      <nav class="nav"><a href="#title-tricks">通用标题技巧</a><a href="#cutins">不同切入点标题教程</a><a href="#selling-buying">不同卖点买点</a><a href="#image-guide">商品图拍摄形式教程</a></nav>
+    </div>
+  </header>
+  <main>
+    <section id="title-tricks">
+      <div class="section-title">
+        <h2>通用标题技巧</h2>
+        <p>先把用户在运动时的体感、身材、场景和价格顾虑写清楚，再用商品卖点承接。</p>
+      </div>
+      <div class="grid-2">
+            <article class="lesson-card">
+              <h3>先写体感问题，再写速干透气结果</h3>
+              <p><b>具体怎么写：</b>用升温、出汗、别闷着、不粘腿、夏天健身这些词开头，再接速干、透气、凉感或羊毛打底的体感结果。</p>
+              <p><b>适合什么卖点：</b>速干T、凉感T、羊毛打底衣、防晒运动长袖、健身房高频穿款。</p>
+              <p><b>为什么管用：</b>运动T恤的点击阻力常常是怕热、怕汗湿、怕贴身，先说体感问题能让用户马上代入。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69070164000000000700eaf7" target="_blank" rel="noopener">升温了，也别闷着｜速干透气的羊毛打底衣</a><a class="title-example" href="https://www.xiaohongshu.com/explore/691ed818000000001d03fe6c" target="_blank" rel="noopener">健身房拒绝紧身衣！这套宽松速干衣赢了</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69ad3fa5000000001a01cce3" target="_blank" rel="noopener">这是什么宝藏速干衣呀❗</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6856bdcd000000002400a831" target="_blank" rel="noopener">🧊夏日清爽运动套！大裤脚不粘腿，49.9搞定🔥</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69faf62100000000220262b6" target="_blank" rel="noopener">听劝！夏天健身真别硬穿紧身了</a></div>
+            </article>
+
+            <article class="lesson-card">
+              <h3>把健身场景写得像真实日常</h3>
+              <p><b>具体怎么写：</b>写健身房、普拉提、瑜伽、撸铁、骑行、露营、跑山，不要只写运动上衣；可以写常穿 top1、被追链接、拒绝紧身衣。</p>
+              <p><b>适合什么卖点：</b>训练短袖、宽松速干衣、瑜伽上衣、骑行衣、户外跑步上衣。</p>
+              <p><b>为什么管用：</b>用户买运动T恤往往是为了某个具体运动时刻，场景越清楚，越容易判断自己会不会穿。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69f0aa860000000035021d6a" target="_blank" rel="noopener">🩰薄巧健身日常｜不显黑的粉色ootd</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68c4efa3000000001d0088bc" target="_blank" rel="noopener">一个人带动整个健身房买了8件……🔥</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69c798c2000000002301ed32" target="_blank" rel="noopener">见人不如健身</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6958b69d000000001e01139b" target="_blank" rel="noopener">薄荷可可就是坠韩的🫧普拉提穿搭日记</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69b91ddb0000000023013f6e" target="_blank" rel="noopener">🍲🍲健身房被追要五次✋链接的运动短袖…………</a></div>
+            </article>
+
+            <article class="lesson-card">
+              <h3>身材词要配版型证据</h3>
+              <p><b>具体怎么写：</b>写微胖、梨形、显瘦、宽松、修身、爆袖、显腰时，要说明是正肩、宽松下摆、收袖口、拉线还是面料支撑在起作用。</p>
+              <p><b>适合什么卖点：</b>微胖友好款、宽松健身T、修身短袖、爆袖T、大码瑜伽上衣。</p>
+              <p><b>为什么管用：</b>运动服容易暴露身材，用户需要知道这件衣服是遮肉、显线条，还是单纯紧身。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/694f5275000000001d039df6" target="_blank" rel="noopener">微胖女孩请大方走进健身房！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69cde9b8000000001d01b13e" target="_blank" rel="noopener">微胖姐妹健身穿速干衣 好处真的多…</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69b3df1b0000000021005845" target="_blank" rel="noopener">🫐不知道，我的健身短袖很曼妙🏋️‍♀️</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6991da35000000001a02998d" target="_blank" rel="noopener">健身女的超级爆袖速干健身衣</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69cb7f9a00000000220012ba" target="_blank" rel="noopener">170 斤穿大码瑜伽上衣，遮肉显瘦巨舒服</a></div>
+            </article>
+
+            <article class="lesson-card">
+              <h3>颜色种草要落到上身氛围</h3>
+              <p><b>具体怎么写：</b>不要只写粉色、蓝色、清水绿；把颜色写成不显黑、薄荷可可、草莓奶昔、奶黄、黑巧、温柔韩感或春夏活力。</p>
+              <p><b>适合什么卖点：</b>多色运动T、芭蕾粉、薄荷绿、雾霾蓝、奶黄、粉紫色和春夏新色。</p>
+              <p><b>为什么管用：</b>运动T恤很容易款式相似，颜色和氛围能让基础款变成想要复制的穿搭。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69f0aa860000000035021d6a" target="_blank" rel="noopener">🩰薄巧健身日常｜不显黑的粉色ootd</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6958b69d000000001e01139b" target="_blank" rel="noopener">薄荷可可就是坠韩的🫧普拉提穿搭日记</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69ec39c6000000001e00f030" target="_blank" rel="noopener">🩵🧊渐变蓝的速干防晒衣➕雾霾蓝裙裤</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69f1af0200000000360019f2" target="_blank" rel="noopener">💌草莓奶昔健身日常｜芭蕾粉look</a><a class="title-example" href="https://www.xiaohongshu.com/explore/693bd39a000000001d03ad64" target="_blank" rel="noopener">到底哪个女人还没有拥有扬子纱😭</a></div>
+            </article>
+
+            <article class="lesson-card">
+              <h3>好价要带上品质或场景</h3>
+              <p><b>具体怎么写：</b>写 39、49.9、不到50、清仓、现货、上新时，同句补充透气、防走光、质感、品牌联名或健身出街都能穿。</p>
+              <p><b>适合什么卖点：</b>平价速干套装、清仓T、联名球衣、工厂款、现货补货和引流基础款。</p>
+              <p><b>为什么管用：</b>低价运动T容易被怀疑面料差，把好价和体感证据放一起，用户才会觉得是捡到而不是将就。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/6856bdcd000000002400a831" target="_blank" rel="noopener">🧊夏日清爽运动套！大裤脚不粘腿，49.9搞定🔥</a><a class="title-example" href="https://www.xiaohongshu.com/explore/697850d7000000000e00c48e" target="_blank" rel="noopener">160 103女｜我找到了不到50的质感健身衣！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69a2aef6000000002603ff0c" target="_blank" rel="noopener">这么好穿的羊毛T恤竟然才39😭</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69ce2254000000002302118c" target="_blank" rel="noopener">这么好穿的羊毛T恤竟然才💰39‼️</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6836a8d20000000022004943" target="_blank" rel="noopener">Wow…🍧真没想到39💰入的速干骑行衣真的巨好</a></div>
+            </article>
+
+            <article class="lesson-card">
+              <h3>品牌同款要写“为什么值得跟”</h3>
+              <p><b>具体怎么写：</b>写阿迪、安踏联名、迪卡侬平替、NIKE鱼骨衣、樊振东同款时，要补充上身好看、透气、联名补货、赛场/球类场景。</p>
+              <p><b>适合什么卖点：</b>运动品牌同款、联名款、球衣、羽毛球T、跑步/越野品牌款。</p>
+              <p><b>为什么管用：</b>同款和品牌名负责制造熟悉感，但标题还要告诉用户这件为什么适合自己穿。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/694e4775000000001e02a5e4" target="_blank" rel="noopener">再见迪卡侬！我找到了不到50的质感健身衣！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69f3804d000000001a036b87" target="_blank" rel="noopener">后悔没早买！超级安踏x哭喊中心这波太会了</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69f8baf3000000003502b4fa" target="_blank" rel="noopener">安踏✖️哭喊中心联名球衣，我先穿了！🏸</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69a6dba5000000000d008dd6" target="_blank" rel="noopener">阿迪达斯假两件叠穿YYDS！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69fea1e3000000001f007def" target="_blank" rel="noopener">被问爆💥终于补货❗️｜超级安踏哭喊中心联名</a></div>
+            </article>
+
+            <article class="lesson-card">
+              <h3>用用户反馈制造真实感</h3>
+              <p><b>具体怎么写：</b>可以写被问爆、被追链接、带动健身房买了8件、姐妹一定试试、亲测好穿，但后面要接具体商品结果。</p>
+              <p><b>适合什么卖点：</b>健身房高频款、穿搭款、联名补货、显瘦款和颜色种草款。</p>
+              <p><b>为什么管用：</b>运动T恤的说服力来自真实穿着反馈，用户更愿意相信别人穿过后还想要链接。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/68c4efa3000000001d0088bc" target="_blank" rel="noopener">一个人带动整个健身房买了8件……🔥</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69b91ddb0000000023013f6e" target="_blank" rel="noopener">🍲🍲健身房被追要五次✋链接的运动短袖…………</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69fea1e3000000001f007def" target="_blank" rel="noopener">被问爆💥终于补货❗️｜超级安踏哭喊中心联名</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69ca3a38000000001a0269eb" target="_blank" rel="noopener">高智淡人感🤍花纱Polo短袖+拉线表弟🩶</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69e34699000000001d01f917" target="_blank" rel="noopener">老铁们‼️亲测巨好穿😭</a></div>
+            </article>
+
+            <article class="lesson-card">
+              <h3>图案和赛事感要写身份</h3>
+              <p><b>具体怎么写：</b>写羽球人、网球场、跑山女孩、斑马、地图、猫系、球衣时，要说这件代表什么运动身份或情绪。</p>
+              <p><b>适合什么卖点：</b>球衣、背后印花、联名图案T、赛事训练T、户外跑步T和趣味IP款。</p>
+              <p><b>为什么管用：</b>印花运动T不只是衣服，它还表达用户喜欢的运动、团队、赛事或生活态度。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69c667c3000000001a024d3e" target="_blank" rel="noopener">羽球人集合的正确打开方式</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68777e0b0000000015021b88" target="_blank" rel="noopener">🏸️穿这件去打羽毛球，闺蜜直接笑成大粪</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69fcb432000000003502f78e" target="_blank" rel="noopener">穿斑马闯进山野！做不被束缚的跑山女孩</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69e4f4b8000000002202a70f" target="_blank" rel="noopener">这些猫系速干衣有点可爱！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/67fbad70000000001d020369" target="_blank" rel="noopener">Oneup｜网球场上见🎾</a></div>
+            </article>
+            </div>
+    </section>
+    <section id="cutins">
+      <div class="section-title">
+        <h2>不同切入点标题教程</h2>
+        <p>每个切入点都配了真实标题例子，适合商家做选题和标题模板。</p>
+      </div>
+      <div class="grid-2">
+            <article class="cutin-card">
+              <h3>速干凉感 / 夏天不闷</h3>
+              <p><b>适合商家：</b>适合速干T、凉感T、防晒长袖、羊毛打底衣、夏季健身和通勤运动款。</p>
+              <p><b>核心公式：</b>天气或出汗问题 + 功能面料 + 穿上后的体感</p>
+              <p><b>标题里要写清楚：</b>写热、闷、出汗、不粘、透气、速干、凉感、防晒和一整天都能穿。</p>
+              <p><b>不要这样写：</b>不要只写科技面料，用户更想知道穿起来到底会不会闷、汗后会不会尴尬。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69070164000000000700eaf7" target="_blank" rel="noopener">升温了，也别闷着｜速干透气的羊毛打底衣</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69ad3fa5000000001a01cce3" target="_blank" rel="noopener">这是什么宝藏速干衣呀❗</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6856bdcd000000002400a831" target="_blank" rel="noopener">🧊夏日清爽运动套！大裤脚不粘腿，49.9搞定🔥</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69faf62100000000220262b6" target="_blank" rel="noopener">听劝！夏天健身真别硬穿紧身了</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68da5a9a000000001202e894" target="_blank" rel="noopener">跑者亲测！越跑越透气的羊毛速干衣</a></div>
+            </article>
+
+            <article class="cutin-card">
+              <h3>健身房 / 训练常穿</h3>
+              <p><b>适合商家：</b>适合健身房、普拉提、瑜伽、撸铁、跑步、骑行等高频训练场景款。</p>
+              <p><b>核心公式：</b>具体运动场景 + 穿着顾虑 + 解决后的状态</p>
+              <p><b>标题里要写清楚：</b>写健身房、拒绝紧身衣、常穿top1、被追链接、训练不受限和出街也能穿。</p>
+              <p><b>不要这样写：</b>不要泛泛写运动百搭，最好让用户一眼看到它适合哪种运动。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/691ed818000000001d03fe6c" target="_blank" rel="noopener">健身房拒绝紧身衣！这套宽松速干衣赢了</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69f0aa860000000035021d6a" target="_blank" rel="noopener">🩰薄巧健身日常｜不显黑的粉色ootd</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68c4efa3000000001d0088bc" target="_blank" rel="noopener">一个人带动整个健身房买了8件……🔥</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69c798c2000000002301ed32" target="_blank" rel="noopener">见人不如健身</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69b91ddb0000000023013f6e" target="_blank" rel="noopener">🍲🍲健身房被追要五次✋链接的运动短袖…………</a></div>
+            </article>
+
+            <article class="cutin-card">
+              <h3>微胖显瘦 / 版型安全</h3>
+              <p><b>适合商家：</b>适合宽松速干T、微胖友好款、修身短袖、正肩T、大码瑜伽上衣和爆袖训练T。</p>
+              <p><b>核心公式：</b>身材焦虑 + 版型设计 + 上身变化</p>
+              <p><b>标题里要写清楚：</b>写微胖、梨形、显瘦、遮肉、爆袖、修身、宽松不贴和上身更有线条。</p>
+              <p><b>不要这样写：</b>不要只说显瘦，要告诉用户是袖口、肩线、腰线、下摆还是面料在帮忙。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/694f5275000000001d039df6" target="_blank" rel="noopener">微胖女孩请大方走进健身房！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69cde9b8000000001d01b13e" target="_blank" rel="noopener">微胖姐妹健身穿速干衣 好处真的多…</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6991da35000000001a02998d" target="_blank" rel="noopener">健身女的超级爆袖速干健身衣</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6a016929000000003502bc20" target="_blank" rel="noopener">梨形姐妹本命健身穿搭｜速干宽松太合适</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69cb7f9a00000000220012ba" target="_blank" rel="noopener">170 斤穿大码瑜伽上衣，遮肉显瘦巨舒服</a></div>
+            </article>
+
+            <article class="cutin-card">
+              <h3>颜色氛围 / 运动穿搭</h3>
+              <p><b>适合商家：</b>适合多色运动T、套装、芭蕾粉、薄荷绿、雾霾蓝、奶黄、黑巧和春夏配色款。</p>
+              <p><b>核心公式：</b>颜色昵称 + 上身氛围 + 场景穿搭</p>
+              <p><b>标题里要写清楚：</b>写不显黑、温柔、韩感、活力、老钱、松弛、春夏和可以直接复制的搭配。</p>
+              <p><b>不要这样写：</b>不要只堆颜色名，颜色要和肤色、风格、场景或整套搭配发生关系。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/6958b69d000000001e01139b" target="_blank" rel="noopener">薄荷可可就是坠韩的🫧普拉提穿搭日记</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69ec39c6000000001e00f030" target="_blank" rel="noopener">🩵🧊渐变蓝的速干防晒衣➕雾霾蓝裙裤</a><a class="title-example" href="https://www.xiaohongshu.com/explore/682e8b4900000000230114f8" target="_blank" rel="noopener">姐妹们，这件浅灰色瑜伽短袖拍照好有高级感</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69f1af0200000000360019f2" target="_blank" rel="noopener">💌草莓奶昔健身日常｜芭蕾粉look</a><a class="title-example" href="https://www.xiaohongshu.com/explore/693bd39a000000001d03ad64" target="_blank" rel="noopener">到底哪个女人还没有拥有扬子纱😭</a></div>
+            </article>
+
+            <article class="cutin-card">
+              <h3>户外跑步 / 球类赛事</h3>
+              <p><b>适合商家：</b>适合跑步T、骑行上衣、网球/羽毛球T、户外跑山、露营可穿和赛事感球衣。</p>
+              <p><b>核心公式：</b>运动身份 + 功能或图案 + 穿出去的理由</p>
+              <p><b>标题里要写清楚：</b>写跑山、骑行、羽球人、网球场、越跑越透气、联名球衣和运动身份。</p>
+              <p><b>不要这样写：</b>不要只写户外运动，具体到跑步、骑行、羽毛球或网球，用户更容易对号入座。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69c667c3000000001a024d3e" target="_blank" rel="noopener">羽球人集合的正确打开方式</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69fcb432000000003502f78e" target="_blank" rel="noopener">穿斑马闯进山野！做不被束缚的跑山女孩</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68da5a9a000000001202e894" target="_blank" rel="noopener">跑者亲测！越跑越透气的羊毛速干衣</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69f8baf3000000003502b4fa" target="_blank" rel="noopener">安踏✖️哭喊中心联名球衣，我先穿了！🏸</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69dc66a4000000001b001540" target="_blank" rel="noopener">Runfit | 跑在巴黎🏃</a></div>
+            </article>
+
+            <article class="cutin-card">
+              <h3>品牌联名 / 同款补货</h3>
+              <p><b>适合商家：</b>适合阿迪、安踏、NIKE、迪卡侬、Relo、Oneup、SKIMS 等品牌或同款货盘。</p>
+              <p><b>核心公式：</b>品牌/同款信号 + 上身亮点 + 到货或补货节点</p>
+              <p><b>标题里要写清楚：</b>写同款、联名、补货、假两件、被问爆、上身好看和哪个运动场景适合。</p>
+              <p><b>不要这样写：</b>不要只报品牌名，标题需要讲清楚这件的风格、功能或稀缺点。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/694e4775000000001e02a5e4" target="_blank" rel="noopener">再见迪卡侬！我找到了不到50的质感健身衣！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69f3804d000000001a036b87" target="_blank" rel="noopener">后悔没早买！超级安踏x哭喊中心这波太会了</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69f8baf3000000003502b4fa" target="_blank" rel="noopener">安踏✖️哭喊中心联名球衣，我先穿了！🏸</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69a6dba5000000000d008dd6" target="_blank" rel="noopener">阿迪达斯假两件叠穿YYDS！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69fea1e3000000001f007def" target="_blank" rel="noopener">被问爆💥终于补货❗️｜超级安踏哭喊中心联名</a></div>
+            </article>
+
+            <article class="cutin-card">
+              <h3>好价现货 / 不花冤枉钱</h3>
+              <p><b>适合商家：</b>适合 39/49.9 平价款、清仓款、现货补货、工厂款、撤柜款和基础引流款。</p>
+              <p><b>核心公式：</b>价格或货期节点 + 品质证据 + 现在买的理由</p>
+              <p><b>标题里要写清楚：</b>写现货、发货、补货、上新、39、49.9、不到50、清仓、质感和健身出街都OK。</p>
+              <p><b>不要这样写：</b>不要只喊便宜，运动T恤低价也要让用户看到面料、版型或品牌感。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/6856bdcd000000002400a831" target="_blank" rel="noopener">🧊夏日清爽运动套！大裤脚不粘腿，49.9搞定🔥</a><a class="title-example" href="https://www.xiaohongshu.com/explore/693a81ad000000001e00beb1" target="_blank" rel="noopener">有一个算一个😭别再去花冤枉钱啦</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69a2aef6000000002603ff0c" target="_blank" rel="noopener">这么好穿的羊毛T恤竟然才39😭</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69ce2254000000002302118c" target="_blank" rel="noopener">这么好穿的羊毛T恤竟然才💰39‼️</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6836a8d20000000022004943" target="_blank" rel="noopener">Wow…🍧真没想到39💰入的速干骑行衣真的巨好</a></div>
+            </article>
+
+            <article class="cutin-card">
+              <h3>趣味图案 / 运动身份</h3>
+              <p><b>适合商家：</b>适合背后LOGO、地图印花、猫系速干衣、球类图案、联名IP和运动社群款。</p>
+              <p><b>核心公式：</b>图案身份 + 情绪态度 + 上身场景</p>
+              <p><b>标题里要写清楚：</b>写羽球人、猫系、斑马、地图、球队感、精神状态和穿它去哪里。</p>
+              <p><b>不要这样写：</b>不要只写印花短袖，图案要变成用户愿意穿出去表达的身份。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69c667c3000000001a024d3e" target="_blank" rel="noopener">羽球人集合的正确打开方式</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68777e0b0000000015021b88" target="_blank" rel="noopener">🏸️穿这件去打羽毛球，闺蜜直接笑成大粪</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69e4f4b8000000002202a70f" target="_blank" rel="noopener">这些猫系速干衣有点可爱！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/67fbad70000000001d020369" target="_blank" rel="noopener">Oneup｜网球场上见🎾</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69cf7967000000002200e048" target="_blank" rel="noopener">斑马纹不是印花，是我不被驯服的态度。</a></div>
+            </article>
+            </div>
+    </section>
+    <section id="selling-buying">
+      <div class="section-title">
+        <h2>不同卖点买点</h2>
+        <p>卖点是商品有什么，买点是用户为什么现在需要它。两者要在标题和画面里同时出现。</p>
+      </div>
+      <div class="grid-2">
+            <article class="sb-card">
+              <h3>速干透气，夏天运动不闷不粘</h3>
+              <p class="buy-point">用户怕健身、通勤和户外时汗湿贴身，也怕运动上衣穿一会儿就闷。</p>
+              <dl>
+                <dt>适合人群</dt><dd>夏季健身、跑步骑行、户外露营、通勤运动和怕热易出汗用户。</dd>
+                <dt>标题怎么写</dt><dd>把出汗、升温、不粘、透气、速干和凉感写在一起，让体感先出现。</dd>
+                <dt>内容怎么证明</dt><dd>拍健身房上身、户外运动、面料近景、汗后状态或透气细节，不要只拍衣服吊牌。</dd>
+                <dt>可复用表达</dt><dd>升温也别闷着 / 不粘腿 / 越跑越透气 / 透气到起飞 / 汗后不尴尬</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69070164000000000700eaf7" target="_blank" rel="noopener">升温了，也别闷着｜速干透气的羊毛打底衣</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69ad3fa5000000001a01cce3" target="_blank" rel="noopener">这是什么宝藏速干衣呀❗</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6856bdcd000000002400a831" target="_blank" rel="noopener">🧊夏日清爽运动套！大裤脚不粘腿，49.9搞定🔥</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69faf62100000000220262b6" target="_blank" rel="noopener">听劝！夏天健身真别硬穿紧身了</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68da5a9a000000001202e894" target="_blank" rel="noopener">跑者亲测！越跑越透气的羊毛速干衣</a></div>
+            </article>
+
+            <article class="sb-card">
+              <h3>宽松或修身版型能照顾身材焦虑</h3>
+              <p class="buy-point">用户想穿运动T，但担心紧身显肉、胯宽、胸/手臂太明显，或者宽松款没精神。</p>
+              <dl>
+                <dt>适合人群</dt><dd>微胖女孩、梨形身材、健身新手、大码用户、喜欢宽松训练服的人。</dd>
+                <dt>标题怎么写</dt><dd>写微胖、梨形、拒绝紧身、遮肉、显瘦、爆袖或修身，再指出具体版型原因。</dd>
+                <dt>内容怎么证明</dt><dd>拍正面、侧面、背面和前后对比；关键处可以加箭头，但不要遮住衣服轮廓。</dd>
+                <dt>可复用表达</dt><dd>微胖也能大方进健身房 / 拒绝紧身衣 / 版型选对 / 遮肉显瘦 / 爆袖短袖</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/691ed818000000001d03fe6c" target="_blank" rel="noopener">健身房拒绝紧身衣！这套宽松速干衣赢了</a><a class="title-example" href="https://www.xiaohongshu.com/explore/694f5275000000001d039df6" target="_blank" rel="noopener">微胖女孩请大方走进健身房！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69cde9b8000000001d01b13e" target="_blank" rel="noopener">微胖姐妹健身穿速干衣 好处真的多…</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6991da35000000001a02998d" target="_blank" rel="noopener">健身女的超级爆袖速干健身衣</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6a016929000000003502bc20" target="_blank" rel="noopener">梨形姐妹本命健身穿搭｜速干宽松太合适</a></div>
+            </article>
+
+            <article class="sb-card">
+              <h3>训练场景明确，用户知道买来怎么穿</h3>
+              <p class="buy-point">用户不是抽象地买运动T，而是想解决健身房、普拉提、瑜伽、跑步、骑行里具体怎么穿。</p>
+              <dl>
+                <dt>适合人群</dt><dd>有明确运动习惯的人、运动新手、想买一套训练穿搭的人。</dd>
+                <dt>标题怎么写</dt><dd>写健身房、普拉提、骑行、跑步、羽毛球、网球、露营，再接上身体验。</dd>
+                <dt>内容怎么证明</dt><dd>在真实运动环境里拍，镜子、器械、跑道、户外道路、球场都可以当场景证据。</dd>
+                <dt>可复用表达</dt><dd>健身房常穿top1 / 普拉提穿搭日记 / 骑行刚需 / 羽球人集合 / 跑山女孩</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69f0aa860000000035021d6a" target="_blank" rel="noopener">🩰薄巧健身日常｜不显黑的粉色ootd</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69c798c2000000002301ed32" target="_blank" rel="noopener">见人不如健身</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69c667c3000000001a024d3e" target="_blank" rel="noopener">羽球人集合的正确打开方式</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69dc66a4000000001b001540" target="_blank" rel="noopener">Runfit | 跑在巴黎🏃</a><a class="title-example" href="https://www.xiaohongshu.com/explore/696f0ae1000000001a01f9bc" target="_blank" rel="noopener">日常露营都能穿的速干T！姐妹们一定要试试</a></div>
+            </article>
+
+            <article class="sb-card">
+              <h3>颜色和套装搭配让基础款更有记忆点</h3>
+              <p class="buy-point">用户想穿得好看，而不是只买一件功能衣；颜色、肤色友好和整套搭配会影响下单。</p>
+              <dl>
+                <dt>适合人群</dt><dd>春夏运动穿搭、喜欢多色套装、想拍照出片、怕运动服太普通的人。</dd>
+                <dt>标题怎么写</dt><dd>写颜色昵称、不显黑、韩感、温柔、活力、老钱、松弛感，再告诉用户怎么搭。</dd>
+                <dt>内容怎么证明</dt><dd>拍全身 OOTD、多色货盘、同色系套装和上身近景，让颜色在自然光下清楚。</dd>
+                <dt>可复用表达</dt><dd>薄荷可可 / 草莓奶昔 / 奶黄假两件 / 清水绿 / 黑巧健身穿搭 / 不显黑粉色</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/6958b69d000000001e01139b" target="_blank" rel="noopener">薄荷可可就是坠韩的🫧普拉提穿搭日记</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69ec39c6000000001e00f030" target="_blank" rel="noopener">🩵🧊渐变蓝的速干防晒衣➕雾霾蓝裙裤</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69f1af0200000000360019f2" target="_blank" rel="noopener">💌草莓奶昔健身日常｜芭蕾粉look</a><a class="title-example" href="https://www.xiaohongshu.com/explore/693bd39a000000001d03ad64" target="_blank" rel="noopener">到底哪个女人还没有拥有扬子纱😭</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68dba80100000000070142c6" target="_blank" rel="noopener">听取了大家意见后把这个颜色命名为：见手青</a></div>
+            </article>
+
+            <article class="sb-card">
+              <h3>面料和细节能把功能说实</h3>
+              <p class="buy-point">用户会担心速干是假、面料粗糙、袖口勒、领口变形，细节证据能降低不信任。</p>
+              <dl>
+                <dt>适合人群</dt><dd>看重质感、成分、透气、收袖口、领口和长期穿着体验的用户。</dd>
+                <dt>标题怎么写</dt><dd>写羊毛、美利奴、和纸纱、棉麻、收袖口、拉线、网眼、肌理感，并翻译成穿着结果。</dd>
+                <dt>内容怎么证明</dt><dd>拍面料纹理、领口、袖口、吊牌、局部拉伸和真人细节，最好配一句体感解释。</dd>
+                <dt>可复用表达</dt><dd>羊毛速干衣 / 收袖口设计 / 运动届短袖白月光 / 和纸纱 / 透气黑科技</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/689dd223000000001d007810" target="_blank" rel="noopener">一件颜值体感两不误的羊毛速干衣</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69ec81f2000000003601be16" target="_blank" rel="noopener">谁懂！和纸纱才是夏天续命神衫✨</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6991e48a000000000e00ff24" target="_blank" rel="noopener">健身女也能拥有的超级爆袖健身短袖</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69c1d85a00000000230205d2" target="_blank" rel="noopener">我愿称之为运动届短袖的白月光啊啊啊</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69a7a8080000000016008bba" target="_blank" rel="noopener">3到4厘米收袖口设计，轻松撑爆💪</a></div>
+            </article>
+
+            <article class="sb-card">
+              <h3>品牌联名和同款自带信任入口</h3>
+              <p class="buy-point">用户会被熟悉品牌、联名、赛事和明星同款吸引，但仍然需要看到它适不适合日常穿。</p>
+              <dl>
+                <dt>适合人群</dt><dd>品牌偏好用户、球类运动爱好者、同款党、联名款和运动潮流人群。</dd>
+                <dt>标题怎么写</dt><dd>品牌名不要单独出现，要接联名、补货、上身效果、球类场景或穿搭风格。</dd>
+                <dt>内容怎么证明</dt><dd>拍上身、标识、吊牌、球场/健身场景和完整搭配，让品牌感与穿着场景同时成立。</dd>
+                <dt>可复用表达</dt><dd>安踏哭喊中心 / 阿迪假两件 / NIKE鱼骨衣 / 樊振东联名 / 再见迪卡侬</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/694e4775000000001e02a5e4" target="_blank" rel="noopener">再见迪卡侬！我找到了不到50的质感健身衣！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69f3804d000000001a036b87" target="_blank" rel="noopener">后悔没早买！超级安踏x哭喊中心这波太会了</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69f8baf3000000003502b4fa" target="_blank" rel="noopener">安踏✖️哭喊中心联名球衣，我先穿了！🏸</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69a6dba5000000000d008dd6" target="_blank" rel="noopener">阿迪达斯假两件叠穿YYDS！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69cc6d00000000002003a819" target="_blank" rel="noopener">樊振东联名款9248还有码！</a></div>
+            </article>
+
+            <article class="sb-card">
+              <h3>好价现货让用户有马上买的理由</h3>
+              <p class="buy-point">基础运动T容易被收藏观望，价格、现货、补货和清仓节点能提高行动感。</p>
+              <dl>
+                <dt>适合人群</dt><dd>价格敏感用户、基础款囤货、多色复购、清仓捡漏和新品现货用户。</dd>
+                <dt>标题怎么写</dt><dd>写 39、49.9、不到50、现货、发货、补货、上新，但要同时写质感或功能。</dd>
+                <dt>内容怎么证明</dt><dd>拍吊牌、包装、成堆现货、货架和多色实物，不要只放价格大字。</dd>
+                <dt>可复用表达</dt><dd>不到50的质感健身衣 / 39入的速干骑行衣 / 49透气到起飞 / 终于补货</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/6856bdcd000000002400a831" target="_blank" rel="noopener">🧊夏日清爽运动套！大裤脚不粘腿，49.9搞定🔥</a><a class="title-example" href="https://www.xiaohongshu.com/explore/697850d7000000000e00c48e" target="_blank" rel="noopener">160 103女｜我找到了不到50的质感健身衣！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69ce2254000000002302118c" target="_blank" rel="noopener">这么好穿的羊毛T恤竟然才💰39‼️</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6836a8d20000000022004943" target="_blank" rel="noopener">Wow…🍧真没想到39💰入的速干骑行衣真的巨好</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69fea1e3000000001f007def" target="_blank" rel="noopener">被问爆💥终于补货❗️｜超级安踏哭喊中心联名</a></div>
+            </article>
+
+            <article class="sb-card">
+              <h3>图案和运动身份让T恤不只是基础款</h3>
+              <p class="buy-point">用户想通过球衣、图案、背后LOGO、猫系印花表达自己的运动爱好或情绪。</p>
+              <dl>
+                <dt>适合人群</dt><dd>羽毛球、网球、跑步、户外、联名IP、潮流运动和社群身份用户。</dd>
+                <dt>标题怎么写</dt><dd>把图案写成人设或身份，例如羽球人、跑山女孩、猫系速干衣、斑马态度。</dd>
+                <dt>内容怎么证明</dt><dd>拍背面图案、胸前图案、球场上身、户外场景和多图案平铺，图案要清楚。</dd>
+                <dt>可复用表达</dt><dd>羽球人集合 / 猫系速干衣 / 斑马不是印花 / 地图满背 / 运动身份感</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69c667c3000000001a024d3e" target="_blank" rel="noopener">羽球人集合的正确打开方式</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69fcb432000000003502f78e" target="_blank" rel="noopener">穿斑马闯进山野！做不被束缚的跑山女孩</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69e4f4b8000000002202a70f" target="_blank" rel="noopener">这些猫系速干衣有点可爱！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/67fbad70000000001d020369" target="_blank" rel="noopener">Oneup｜网球场上见🎾</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69cf7967000000002200e048" target="_blank" rel="noopener">斑马纹不是印花，是我不被驯服的态度。</a></div>
+            </article>
+            </div>
+    </section>
+    <section id="image-guide">
+      <div class="section-title">
+        <h2>商品图拍摄形式教程</h2>
+        <p>运动T恤更依赖上身、运动场景和面料证明。例图选择以清楚、可模仿为主。</p>
+      </div>
+
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>健身房镜拍 / 训练上身图</h3>
+                <p><b>适合：</b>健身T、速干短袖、瑜伽上衣、普拉提套装、宽松训练服和显瘦运动上衣。</p>
+                <ul><li>在器械区、镜子前或更衣间拍全身/半身，上身比例和运动环境要同时出现。</li><li>可以用正面、背面、侧面补充版型，画面里保留水壶、哑铃、跑步机等运动信号。</li><li>标题写健身房、普拉提、常穿top1时，封面要让用户看到真实运动场景。</li></ul>
+              </div>
+              <div class="image-grid">
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/691ed818000000001d03fe6c" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/691ed818000000001d03fe6c.jpg" alt="运动T恤拍摄例图 1">
+              </a>
+              <div class="image-caption"><strong>例图 1</strong><span>跑步机旁背面上身，适合讲宽松速干的训练场景。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/691ed818000000001d03fe6c" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69f0aa860000000035021d6a" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69f0aa860000000035021d6a.jpg" alt="运动T恤拍摄例图 2">
+              </a>
+              <div class="image-caption"><strong>例图 2</strong><span>健身房镜拍半身，颜色和短袖版型都清楚。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69f0aa860000000035021d6a" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69db2905000000001d01d12a" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69db2905000000001d01d12a.jpg" alt="运动T恤拍摄例图 3">
+              </a>
+              <div class="image-caption"><strong>例图 3</strong><span>浅绿色上身加镜子环境，适合讲薄巧健身日常。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69db2905000000001d01d12a" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69d1c6560000000023014180" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69d1c6560000000023014180.jpg" alt="运动T恤拍摄例图 4">
+              </a>
+              <div class="image-caption"><strong>例图 4</strong><span>器械区全身镜拍，适合做健身房常穿模板。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69d1c6560000000023014180" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69faf62100000000220262b6" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69faf62100000000220262b6.jpg" alt="运动T恤拍摄例图 5">
+              </a>
+              <div class="image-caption"><strong>例图 5</strong><span>背面靠近哑铃区，适合讲速干衣的训练感。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69faf62100000000220262b6" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            </div>
+            </section>
+
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>户外跑步 / 骑行 / 球场图</h3>
+                <p><b>适合：</b>跑步T、骑行罩衫、网球/羽毛球T、户外跑山、露营可穿和赛事感球衣。</p>
+                <ul><li>把路跑、山野、球场、骑行或露营环境拍进去，让用户知道这件不只适合室内。</li><li>动作可以是跑、骑、挥拍、走路或回头，主体要完整，不要只拍风景。</li><li>适合配合防晒、透气、越跑越干、球类身份和户外出片标题。</li></ul>
+              </div>
+              <div class="image-grid">
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/6984ab77000000000a03eca3" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/6984ab77000000000a03eca3.jpg" alt="运动T恤拍摄例图 1">
+              </a>
+              <div class="image-caption"><strong>例图 1</strong><span>山野背影加品牌LOGO，适合讲户外跑山氛围。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/6984ab77000000000a03eca3" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69fcb432000000003502f78e" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69fcb432000000003502f78e.jpg" alt="运动T恤拍摄例图 2">
+              </a>
+              <div class="image-caption"><strong>例图 2</strong><span>森林跑步动图感强，适合讲跑山女孩和不受束缚。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69fcb432000000003502f78e" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/68da5a9a000000001202e894" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/68da5a9a000000001202e894.jpg" alt="运动T恤拍摄例图 3">
+              </a>
+              <div class="image-caption"><strong>例图 3</strong><span>日落户外上身，适合讲越跑越透气的体感。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/68da5a9a000000001202e894" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69ba63dc0000000023020279" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69ba63dc0000000023020279.jpg" alt="运动T恤拍摄例图 4">
+              </a>
+              <div class="image-caption"><strong>例图 4</strong><span>网球场真人讲解，适合讲肌理速干T。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69ba63dc0000000023020279" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69dc66a4000000001b001540" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69dc66a4000000001b001540.jpg" alt="运动T恤拍摄例图 5">
+              </a>
+              <div class="image-caption"><strong>例图 5</strong><span>街区跑步背面，适合讲运动与城市日常结合。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69dc66a4000000001b001540" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            </div>
+            </section>
+
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>身材版型 / 显瘦对比图</h3>
+                <p><b>适合：</b>微胖友好款、宽松速干T、爆袖短袖、修身上衣、大码瑜伽上衣和梨形穿搭。</p>
+                <ul><li>用正面、侧面、背面或穿前穿后对比，让遮肉、显瘦、爆袖、显腰被看见。</li><li>文字可以标出不紧、收袖口、遮胯、显腰，但不要盖住肩线和腰线。</li><li>如果主打大码/微胖，真人体型要真实，过度修图会削弱可信度。</li></ul>
+              </div>
+              <div class="image-grid">
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69fbe76100000000350297eb" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69fbe76100000000350297eb.jpg" alt="运动T恤拍摄例图 1">
+              </a>
+              <div class="image-caption"><strong>例图 1</strong><span>手臂围度对比清楚，适合讲爆袖和显线条。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69fbe76100000000350297eb" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/6991da35000000001a02998d" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/6991da35000000001a02998d.jpg" alt="运动T恤拍摄例图 2">
+              </a>
+              <div class="image-caption"><strong>例图 2</strong><span>胸肩和袖口近景明确，适合讲爆袖短袖。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/6991da35000000001a02998d" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/6a016929000000003502bc20" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/6a016929000000003502bc20.jpg" alt="运动T恤拍摄例图 3">
+              </a>
+              <div class="image-caption"><strong>例图 3</strong><span>穿前穿后对比强，适合讲梨形运动穿搭。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/6a016929000000003502bc20" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69cb7f9a00000000220012ba" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69cb7f9a00000000220012ba.jpg" alt="运动T恤拍摄例图 4">
+              </a>
+              <div class="image-caption"><strong>例图 4</strong><span>大码真人上身，适合降低尺码焦虑。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69cb7f9a00000000220012ba" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/68365ff0000000001101db11" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/68365ff0000000001101db11.jpg" alt="运动T恤拍摄例图 5">
+              </a>
+              <div class="image-caption"><strong>例图 5</strong><span>双人版型对比，适合说明选对衣服后的身材变化。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/68365ff0000000001101db11" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            </div>
+            </section>
+
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>面料局部 / 袖口领口细节图</h3>
+                <p><b>适合：</b>羊毛速干、和纸纱、棉麻、肌理面料、收袖口、拉线设计、网眼透气和领口不变形。</p>
+                <ul><li>近距离拍面料纹理、袖口、领口、走线、标签或拉伸，保留一点衣服轮廓。</li><li>可以用手捏、拉、翻领、露袖口，让软硬、弹力、厚薄更直观。</li><li>细节图旁边最好配一句体感解释，例如透气、不勒、显臂围、夏天不闷。</li></ul>
+              </div>
+              <div class="image-grid">
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69ad3fa5000000001a01cce3" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69ad3fa5000000001a01cce3.jpg" alt="运动T恤拍摄例图 1">
+              </a>
+              <div class="image-caption"><strong>例图 1</strong><span>手捏袖口近景，适合讲运动短袖的细节。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69ad3fa5000000001a01cce3" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/6991e48a000000000e00ff24" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/6991e48a000000000e00ff24.jpg" alt="运动T恤拍摄例图 2">
+              </a>
+              <div class="image-caption"><strong>例图 2</strong><span>肩袖局部清楚，适合讲版型和爆袖。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/6991e48a000000000e00ff24" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69eac8a10000000012029805" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69eac8a10000000012029805.jpg" alt="运动T恤拍摄例图 3">
+              </a>
+              <div class="image-caption"><strong>例图 3</strong><span>上身近景看得到面料纹理，适合讲短袖曼妙感。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69eac8a10000000012029805" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69c1d85a00000000230205d2" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69c1d85a00000000230205d2.jpg" alt="运动T恤拍摄例图 4">
+              </a>
+              <div class="image-caption"><strong>例图 4</strong><span>袖口和手臂比例明确，适合讲不紧不勒。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69c1d85a00000000230205d2" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69a7a8080000000016008bba" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69a7a8080000000016008bba.jpg" alt="运动T恤拍摄例图 5">
+              </a>
+              <div class="image-caption"><strong>例图 5</strong><span>手臂与收袖口同框，适合讲3-4厘米袖口设计。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69a7a8080000000016008bba" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            </div>
+            </section>
+
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>单件平铺 / 挂拍图</h3>
+                <p><b>适合：</b>基础速干T、品牌短袖、球衣、吊牌款、白T、黑T和需要看清版型的单件商品。</p>
+                <ul><li>平铺或挂拍要让衣身完整，领口、袖长、下摆和吊牌尽量清楚。</li><li>背景保持干净，单件图可以搭配一两个局部细节，但不要堆太多道具。</li><li>适合做商品识别封面，让用户一眼知道卖的是哪件T恤。</li></ul>
+              </div>
+              <div class="image-grid">
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69070164000000000700eaf7" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69070164000000000700eaf7.jpg" alt="运动T恤拍摄例图 1">
+              </a>
+              <div class="image-caption"><strong>例图 1</strong><span>长袖单件平铺，适合讲速干透气打底衣。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69070164000000000700eaf7" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69f3804d000000001a036b87" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69f3804d000000001a036b87.jpg" alt="运动T恤拍摄例图 2">
+              </a>
+              <div class="image-caption"><strong>例图 2</strong><span>球衣挂拍清楚，适合讲联名和赛事感。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69f3804d000000001a036b87" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69c0ac5d000000001d019bfe" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69c0ac5d000000001d019bfe.jpg" alt="运动T恤拍摄例图 3">
+              </a>
+              <div class="image-caption"><strong>例图 3</strong><span>绑带短袖平铺加吊牌，适合看清版型。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69c0ac5d000000001d019bfe" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69d1db0a000000001d01e3a5" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69d1db0a000000001d01e3a5.jpg" alt="运动T恤拍摄例图 4">
+              </a>
+              <div class="image-caption"><strong>例图 4</strong><span>多色平铺，适合讲同版型基础货盘。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69d1db0a000000001d01e3a5" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69988a50000000001a0287db" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69988a50000000001a0287db.jpg" alt="运动T恤拍摄例图 5">
+              </a>
+              <div class="image-caption"><strong>例图 5</strong><span>蓝色短袖单件完整，适合讲品牌训练T。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69988a50000000001a0287db" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            </div>
+            </section>
+
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>多色货盘 / 套装陈列图</h3>
+                <p><b>适合：</b>多色运动T、同版型系列、套装、联名系列、上新色、春夏颜色货盘。</p>
+                <ul><li>把颜色数量拍出来，可以平铺矩阵、挂拍整排、套装组合或多模特拼图。</li><li>颜色名可以写在图上，但不要遮住颜色和版型主体。</li><li>适合配合上新、补货、多色任选、春夏配色和套装穿搭标题。</li></ul>
+              </div>
+              <div class="image-grid">
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69c4a02a000000001a027c2b" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69c4a02a000000001a027c2b.jpg" alt="运动T恤拍摄例图 1">
+              </a>
+              <div class="image-caption"><strong>例图 1</strong><span>四件彩色平铺，适合讲 Easy Chic 多色选择。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69c4a02a000000001a027c2b" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/6a10189b000000003601dd3b" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/6a10189b000000003601dd3b.jpg" alt="运动T恤拍摄例图 2">
+              </a>
+              <div class="image-caption"><strong>例图 2</strong><span>套装矩阵清楚，适合讲联名系列货盘。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/6a10189b000000003601dd3b" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/67eccb18000000000900e6e2" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/67eccb18000000000900e6e2.jpg" alt="运动T恤拍摄例图 3">
+              </a>
+              <div class="image-caption"><strong>例图 3</strong><span>多色上身拼图，适合讲新配色和修身tee。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/67eccb18000000000900e6e2" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/6a068f72000000003601ea06" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/6a068f72000000003601ea06.jpg" alt="运动T恤拍摄例图 4">
+              </a>
+              <div class="image-caption"><strong>例图 4</strong><span>整套联名货盘，适合讲系列上架。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/6a068f72000000003601ea06" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69a7fd7e0000000028022ecd" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69a7fd7e0000000028022ecd.jpg" alt="运动T恤拍摄例图 5">
+              </a>
+              <div class="image-caption"><strong>例图 5</strong><span>白底套装模特图，适合讲运动套装成套购买。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69a7fd7e0000000028022ecd" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            </div>
+            </section>
+
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>日常出街 / OOTD穿搭图</h3>
+                <p><b>适合：</b>运动T出街穿搭、老钱风Polo、假两件、上短下长、小个子显高和通勤运动款。</p>
+                <ul><li>拍全身搭配，让用户看到T恤和裤子、裙裤、帽子、包、鞋怎么组合。</li><li>背景可以是街区、商场、停车场、咖啡店或日常空间，但衣服主体要明亮清楚。</li><li>标题写 OOTD、老钱、松弛、高级、显高时，图里要有完整搭配证据。</li></ul>
+              </div>
+              <div class="image-grid">
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/6958b69d000000001e01139b" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/6958b69d000000001e01139b.jpg" alt="运动T恤拍摄例图 1">
+              </a>
+              <div class="image-caption"><strong>例图 1</strong><span>楼内全身搭配，适合讲薄荷可可普拉提穿搭。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/6958b69d000000001e01139b" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69ec39c6000000001e00f030" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69ec39c6000000001e00f030.jpg" alt="运动T恤拍摄例图 2">
+              </a>
+              <div class="image-caption"><strong>例图 2</strong><span>蓝色速干防晒衣加裙裤，适合讲成套出街。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69ec39c6000000001e00f030" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69e4be3b000000001e00d395" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69e4be3b000000001e00d395.jpg" alt="运动T恤拍摄例图 3">
+              </a>
+              <div class="image-caption"><strong>例图 3</strong><span>街边上身自然，适合讲简单舒服。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69e4be3b000000001e00d395" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69c73b2500000000230267a4" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69c73b2500000000230267a4.jpg" alt="运动T恤拍摄例图 4">
+              </a>
+              <div class="image-caption"><strong>例图 4</strong><span>深色T配长裤完整，适合讲Old Money运动日常。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69c73b2500000000230267a4" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69d06669000000002102f69d" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69d06669000000002102f69d.jpg" alt="运动T恤拍摄例图 5">
+              </a>
+              <div class="image-caption"><strong>例图 5</strong><span>三条纹上身，适合讲阿迪新品出街穿搭。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69d06669000000002102f69d" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            </div>
+            </section>
+
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>真人讲解 / 门店手持封面</h3>
+                <p><b>适合：</b>需要解释面料、价格、Polo、联名、平替、长期主义和穿搭标准的商品。</p>
+                <ul><li>人在画面里拿衣服、指细节或站在门店货架前，文字只抓一个讲解重点。</li><li>适合把复杂卖点讲清楚，比如羊毛T为什么好穿、Polo为什么显贵、花纱为什么高级。</li><li>表情和动作要自然，画面里最好有商品实物，不要只做纯口播截图。</li></ul>
+              </div>
+              <div class="image-grid">
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69ce2254000000002302118c" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69ce2254000000002302118c.jpg" alt="运动T恤拍摄例图 1">
+              </a>
+              <div class="image-caption"><strong>例图 1</strong><span>门店讲解加价格，适合讲39元羊毛T。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69ce2254000000002302118c" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69353fa8000000001d03d9d8" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69353fa8000000001d03d9d8.jpg" alt="运动T恤拍摄例图 2">
+              </a>
+              <div class="image-caption"><strong>例图 2</strong><span>真人讲解打底衫，适合讲春夏两件打底。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69353fa8000000001d03d9d8" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/693bd39a000000001d03ad64" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/693bd39a000000001d03ad64.jpg" alt="运动T恤拍摄例图 3">
+              </a>
+              <div class="image-caption"><strong>例图 3</strong><span>大字标题加真人，适合讲颜色和面料新高度。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/693bd39a000000001d03ad64" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69c79b72000000001a026776" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69c79b72000000001a026776.jpg" alt="运动T恤拍摄例图 4">
+              </a>
+              <div class="image-caption"><strong>例图 4</strong><span>Polo上身讲解，适合讲眼镜一戴贵气感。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69c79b72000000001a026776" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69ca3a38000000001a0269eb" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69ca3a38000000001a0269eb.jpg" alt="运动T恤拍摄例图 5">
+              </a>
+              <div class="image-caption"><strong>例图 5</strong><span>货架前讲解穿搭，适合讲高智淡人感。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69ca3a38000000001a0269eb" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            </div>
+            </section>
+
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>包装吊牌 / 到手信任图</h3>
+                <p><b>适合：</b>好价现货、联名款、品牌吊牌、清仓款、工厂款、包装完整和可发货商品。</p>
+                <ul><li>拍吊牌、包装袋、折叠实物、衣架现货或成套摆放，让用户相信真实可买。</li><li>价格可以出现，但要和商品、吊牌、包装同时出现，避免只像促销海报。</li><li>适合配合现货、发货、清仓、补货、上新、不到50和品牌同款标题。</li></ul>
+              </div>
+              <div class="image-grid">
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/694bad53000000001e012c55" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/694bad53000000001e012c55.jpg" alt="运动T恤拍摄例图 1">
+              </a>
+              <div class="image-caption"><strong>例图 1</strong><span>袋装库存和货架同屏，适合讲仓库现货和发货准备。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/694bad53000000001e012c55" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69dc89bc000000002102cf13" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69dc89bc000000002102cf13.jpg" alt="运动T恤拍摄例图 2">
+              </a>
+              <div class="image-caption"><strong>例图 2</strong><span>透明袋打包动作清楚，适合讲出货前整理。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69dc89bc000000002102cf13" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/6974e5a7000000000a029b80" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/6974e5a7000000000a029b80.jpg" alt="运动T恤拍摄例图 3">
+              </a>
+              <div class="image-caption"><strong>例图 3</strong><span>包装袋整齐摆放，适合讲现货和到手状态。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/6974e5a7000000000a029b80" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69c7e9310000000023010146" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69c7e9310000000023010146.jpg" alt="运动T恤拍摄例图 4">
+              </a>
+              <div class="image-caption"><strong>例图 4</strong><span>批量短袖折叠整理，适合讲补货和发货前备货。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69c7e9310000000023010146" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69c781420000000023027ce9" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69c781420000000023027ce9.jpg" alt="运动T恤拍摄例图 5">
+              </a>
+              <div class="image-caption"><strong>例图 5</strong><span>成叠现货放在箱筐旁，适合讲24小时现货发。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69c781420000000023027ce9" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            </div>
+            </section>
+
+    </section>
+  </main>
+</body>
+</html>

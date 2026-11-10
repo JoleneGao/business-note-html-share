@@ -1,5 +1,12 @@
 # 商笔内容教程合集
 
-This repository hosts the static HTML pages for GitHub Pages.
+公开页面：https://jolenegao.github.io/business-note-html-share/
 
-Only the shareable HTML pages and the images referenced by those pages are included. Source spreadsheets are intentionally excluded.
+收录 30 个细分类目的通用标题技巧、不同切入点标题教程、卖点买点拆解和商品图拍摄形式教程。
+
+- 男装：T 恤、衬衫、牛仔裤、POLO、卫衣、夹克（6 类）
+- 运动户外：户外服装、户外装备、户外鞋、露营、瑜伽、运动 T 恤、防晒服（7 类）
+- 鞋靴箱包：单鞋、凉鞋、拖鞋、运动鞋、童鞋、靴子、女士包袋、鞋包皮带配件（8 类）
+- 服配内睡：光学眼镜、功能眼镜及太阳眼镜、防晒配件、帽子、围巾/丝巾/披肩、短袜、睡衣家居服、文胸、内裤（9 类）
+
+仅包含对外分享的教程 HTML 与所引用图片。通过 GitHub Pages 从 main 分支根目录发布。

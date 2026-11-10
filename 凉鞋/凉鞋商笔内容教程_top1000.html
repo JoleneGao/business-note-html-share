@@ -1,0 +1,1096 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>凉鞋商笔内容教程</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", Arial, sans-serif;
+      color: #252525;
+      background: #f7f4ef;
+      line-height: 1.65;
+    }
+    a { color: inherit; }
+    .hero {
+      background: #f0ede4;
+      border-bottom: 1px solid #ded6ca;
+      padding: 38px 24px 26px;
+    }
+    .hero-inner, main {
+      width: min(1160px, calc(100% - 32px));
+      margin: 0 auto;
+    }
+    .eyebrow {
+      margin: 0 0 8px;
+      color: #7a5b39;
+      font-size: 14px;
+      font-weight: 700;
+    }
+    h1 {
+      margin: 0;
+      font-size: 36px;
+      line-height: 1.18;
+      letter-spacing: 0;
+    }
+    .hero p {
+      margin: 14px 0 0;
+      max-width: 780px;
+      color: #5d574f;
+      font-size: 16px;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 22px;
+    }
+    nav a {
+      text-decoration: none;
+      border: 1px solid #cfc4b5;
+      background: #fffaf3;
+      border-radius: 8px;
+      padding: 8px 12px;
+      font-size: 14px;
+      color: #4f3b27;
+    }
+    main {
+      padding: 28px 0 48px;
+    }
+    .section-head {
+      margin: 34px 0 18px;
+      display: grid;
+      gap: 6px;
+    }
+    .section-head h2 {
+      margin: 0;
+      font-size: 26px;
+      line-height: 1.25;
+      letter-spacing: 0;
+    }
+    .section-head p {
+      margin: 0;
+      color: #686058;
+    }
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .guide-card, .sell-card, .image-section {
+      background: #fffdf8;
+      border: 1px solid #e1d8cb;
+      border-radius: 8px;
+      padding: 18px;
+      min-width: 0;
+    }
+    .guide-card h3, .sell-card h3, .image-copy h3 {
+      margin: 0 0 12px;
+      font-size: 19px;
+      line-height: 1.35;
+      letter-spacing: 0;
+    }
+    dl {
+      display: grid;
+      gap: 8px;
+      margin: 0;
+    }
+    dt {
+      font-weight: 700;
+      color: #7a4d24;
+    }
+    dd {
+      margin: -4px 0 0;
+      color: #423d38;
+      overflow-wrap: anywhere;
+    }
+    .examples {
+      display: grid;
+      gap: 8px;
+      margin-top: 14px;
+    }
+    .title-example {
+      display: block;
+      padding: 10px 12px;
+      border-radius: 8px;
+      background: #f7efe4;
+      text-decoration: none;
+      color: #32291f;
+      overflow-wrap: anywhere;
+    }
+    .title-example:hover, .note-link:hover {
+      text-decoration: underline;
+    }
+    .sell-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .buy-point {
+      margin: 0 0 12px;
+      color: #59412f;
+      font-weight: 700;
+      overflow-wrap: anywhere;
+    }
+    .image-section {
+      display: grid;
+      grid-template-columns: 310px minmax(0, 1fr);
+      gap: 18px;
+      margin-bottom: 18px;
+      align-items: start;
+    }
+    .image-copy p {
+      margin: 0 0 10px;
+      color: #4f4941;
+    }
+    .image-copy ul {
+      margin: 0;
+      padding-left: 20px;
+      color: #4d4740;
+    }
+    .cover-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 12px;
+    }
+    .cover-card {
+      margin: 0;
+      min-width: 0;
+    }
+    .cover-card img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 1px solid #ded6ca;
+      background: #eee5d8;
+    }
+    figcaption {
+      margin-top: 8px;
+      color: #4d4740;
+      font-size: 13px;
+      line-height: 1.45;
+      overflow-wrap: anywhere;
+    }
+    .note-link {
+      display: inline-block;
+      margin-top: 5px;
+      font-size: 13px;
+      color: #7a4d24;
+      text-decoration: none;
+    }
+    @media (max-width: 900px) {
+      h1 { font-size: 30px; }
+      .card-grid, .sell-grid { grid-template-columns: 1fr; }
+      .image-section { grid-template-columns: 1fr; }
+      .cover-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+    @media (max-width: 560px) {
+      .hero { padding: 28px 16px 20px; }
+      .hero-inner, main { width: min(100% - 24px, 1160px); }
+      h1 { font-size: 26px; }
+      .section-head h2 { font-size: 22px; }
+      nav a { flex: 1 1 auto; text-align: center; }
+      .cover-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .guide-card, .sell-card, .image-section { padding: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">小红书商家内容教程</p>
+      <h1>凉鞋标题与商品图怎么做，用户更容易看懂</h1>
+      <p>这份教程聚焦凉鞋、凉拖、洞洞鞋、通勤高跟和小众设计款。商家可以直接参考标题写法、卖点表达和封面拍摄形式，结合自己的款式做内容。</p>
+      <nav aria-label="页面导航">
+        <a href="#title-tricks">通用标题技巧</a>
+        <a href="#title-cutins">不同切入点标题教程</a>
+        <a href="#selling-buying">不同卖点买点</a>
+        <a href="#image-guide">商品图拍摄形式教程</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section id="title-tricks">
+      <div class="section-head">
+        <h2>通用标题技巧</h2>
+        <p>先让用户判断“这双鞋和我有什么关系”，再讲款式、价格和好看。</p>
+      </div>
+      <div class="card-grid">
+            <article class="guide-card">
+              <h3>数字后面要接结果，不只写数字本身</h3>
+              <dl>
+                <dt>具体怎么写</dt><dd>可以写已售、加购、价格、跟高、足弓、码数，但同一句要补上好穿、显高、平替、现货或不累脚。</dd>
+                <dt>适合什么卖点</dt><dd>足弓支撑、跟高显高、好价平替、现货到货、尺码补齐。</dd>
+                <dt>为什么管用</dt><dd>凉鞋用户很快会判断“值不值、稳不稳、好不好走”，数字能把卖点变成可比较的信息。</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69d49f870000000023024b0a" target="_blank" rel="noopener">感谢XHS🍠！！韩女足弓洞洞鞋已售1.8W➕双🔗</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69b7a087000000001a0264ed" target="_blank" rel="noopener">卖了1.3w双的洞洞鞋！看后台消息被感动到😭…</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6a0539d700000000380351fc" target="_blank" rel="noopener">扁平足🔒死足弓洞洞鞋～35r💰（不闷汗不臭脚）</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6a0ea15f000000003501dea0" target="_blank" rel="noopener">改版N次！56元VS399豹纹🐆我们尽力了！！🩰</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6a01fd32000000003601f2dd" target="_blank" rel="noopener">爆闪星月凉拖！增高5cm！现货啦</a></div>
+            </article>
+
+            <article class="guide-card">
+              <h3>先写痛点，再写鞋子解决什么</h3>
+              <dl>
+                <dt>具体怎么写</dt><dd>用不臭不响、不塌脚、不累脚、汗脚、扁平足、不掉跟、不崴脚开头，再接材质、结构或场景。</dd>
+                <dt>适合什么卖点</dt><dd>洞洞鞋、足弓鞋、拖鞋、罗马凉鞋、通勤高跟。</dd>
+                <dt>为什么管用</dt><dd>用户买凉鞋常见顾虑是磨脚、累脚、臭脚、走路响，痛点写清楚会比单说好看更抓人。</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69cfade9000000001a02761a" target="_blank" rel="noopener">不塌脚不累脚！这双足弓洞洞鞋也太会了吧🥹</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69cfbe33000000002103bacb" target="_blank" rel="noopener">封神！扁平足姐妹都在穿的足弓支撑洞洞鞋！！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69d5b438000000001a036008" target="_blank" rel="noopener">汗脚姐妹必🐛！上脚巨凉快的镂空小单鞋！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69f175ab000000003601db01" target="_blank" rel="noopener">不臭脚洞洞鞋，十几块一双你敢信</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69e5b6e30000000021011734" target="_blank" rel="noopener">洞门永存！云朵可爱洞洞鞋还不臭不响～</a></div>
+            </article>
+
+            <article class="guide-card">
+              <h3>把脚型、人群直接写进标题</h3>
+              <dl>
+                <dt>具体怎么写</dt><dd>写宽胖脚、扁平足、大脚、汗脚、小个子、打工人、新手穿高跟，让用户先判断是不是自己。</dd>
+                <dt>适合什么卖点</dt><dd>宽脚友好、显脚瘦、足弓支撑、低跟稳、加肥加宽码。</dd>
+                <dt>为什么管用</dt><dd>鞋子最怕买错脚型，标题越具体，用户越容易代入并愿意点进去看试穿。</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/68b84d13000000001d00b0fe" target="_blank" rel="noopener">打工人被上班同事一直问链接的足弓厨师鞋！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69bc07a500000000230160e7" target="_blank" rel="noopener">36码宽胖脚穿花仙子和小开扇的对比来啦</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6846e15f000000002202ca4f" target="_blank" rel="noopener">38码大脚试穿宽胖脚天菜简直！太温柔辣~</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6a0deef60000000038021f9e" target="_blank" rel="noopener">为数不多的适合宽脚穿的踩屎感高跟尖头凉鞋</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69d7862f000000001f003a71" target="_blank" rel="noopener">宽胖脚凉鞋分享~加肥加宽的大码高跟鞋</a></div>
+            </article>
+
+            <article class="guide-card">
+              <h3>场景要具体到一天里怎么穿</h3>
+              <dl>
+                <dt>具体怎么写</dt><dd>写上班、通勤、毕业旅行、普吉海边、图书馆、下雨天、工鞋、旅游暴走，不要只写百搭。</dd>
+                <dt>适合什么卖点</dt><dd>通勤凉鞋、洞洞鞋、凉拖、旅行鞋、雨天可穿款。</dd>
+                <dt>为什么管用</dt><dd>凉鞋是强场景商品，场景越具体，用户越能想象自己什么时候会穿它。</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69d99d9d000000001f00335c" target="_blank" rel="noopener">在普吉被问🔗的豹纹芭蕾洞洞鞋🫧🌊</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6863ab290000000022033498" target="_blank" rel="noopener">毕业旅行就穿这双酷似小皮鞋的洞洞鞋暴走✈️</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69fc55fb000000003701da5e" target="_blank" rel="noopener">月入五千打工人用洞洞鞋伪装皮鞋成功……</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69d9e5400000000020038855" target="_blank" rel="noopener">洞洞鞋直接当工鞋穿了🤣下雨天上班伪装皮鞋</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68d63dd8000000000e00dcdc" target="_blank" rel="noopener">国庆旅游必备的Puxi洞洞鞋！好穿又出片📷</a></div>
+            </article>
+
+            <article class="guide-card">
+              <h3>把工厂、改版、打版写成信任感</h3>
+              <dl>
+                <dt>具体怎么写</dt><dd>写工厂改版几次、打版多久、哪里改了、为什么改，最好接上不臭不响、带足弓、现货这些结果。</dd>
+                <dt>适合什么卖点</dt><dd>源头工厂、平替款、改版鞋型、足弓结构、现货大货。</dd>
+                <dt>为什么管用</dt><dd>凉鞋相似款多，改版和打版能说明不是随便拿货，而是真的解决过细节问题。</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/6a0b298600000000350336f1" target="_blank" rel="noopener">改版了n次...终于做出这种高级感咖色洞洞鞋</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69b7dfad000000001a02266b" target="_blank" rel="noopener">工厂改版6次！不臭不响的洞洞鞋我真的爱了～！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69cc931d00000000230142f1" target="_blank" rel="noopener">工厂打版3️⃣个月的爆款芭蕾鞋！58r平替版！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69b7ed3c0000000023013cea" target="_blank" rel="noopener">洞内永存！工厂打版了2个月带足弓芭蕾鞋🩰</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69cb21810000000021004483" target="_blank" rel="noopener">用臀发力走路❗人只要够懒就会发现好东西..</a></div>
+            </article>
+
+            <article class="guide-card">
+              <h3>用户反馈要写得像真实需求</h3>
+              <dl>
+                <dt>具体怎么写</dt><dd>写催出来了、姐妹返图、同事问链接、大家催的现货、后台消息，但要对应画面里的返图、聊天或发货证据。</dd>
+                <dt>适合什么卖点</dt><dd>复购款、现货款、被催补货款、买家返图多的款。</dd>
+                <dt>为什么管用</dt><dd>反馈型标题能降低商家自夸感，让用户觉得这双鞋是被真实需求推出来的。</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/6a0fc95f0000000008000393" target="_blank" rel="noopener">催出来了！提前发货！😙🙌🏻</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69d5d17d0000000023020847" target="_blank" rel="noopener">大家催的凉鞋现货啦！！速速发货👅</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6835a34f000000002300dcd6" target="_blank" rel="noopener">按姐妹们的要求，再改了一版😭😭😭</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68523aeb000000002203513d" target="_blank" rel="noopener">姐妹们的返图都太美啦！！裸色高跟yyds！！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69f9fac9000000003501c550" target="_blank" rel="noopener">蹲波点现货的姐妹们有福了🥳波点它来啦！！</a></div>
+            </article>
+            </div>
+    </section>
+    <section id="title-cutins">
+      <div class="section-head">
+        <h2>不同切入点标题教程</h2>
+        <p>同一双凉鞋可以从脚感、通勤、显高、脚型、平替、风格等不同角度切入。</p>
+      </div>
+      <div class="card-grid">
+            <article class="guide-card cutin-card">
+              <h3>足弓支撑 / 暴走不累脚切入</h3>
+              <dl>
+                <dt>适合商家</dt><dd>适合主打足弓、软底、久走不累、图书馆/旅行/通勤暴走的洞洞鞋、凉拖和厚底鞋。</dd>
+                <dt>核心公式</dt><dd>脚感痛点 + 足弓/软底结构 + 具体场景结果</dd>
+                <dt>标题里要写清楚</dt><dd>写清楚是不塌脚、不累脚、走路不响、扁平足能穿，还是旅行暴走舒服。</dd>
+                <dt>不要这样写</dt><dd>不要只写舒服好穿，用户要知道舒服来自足弓、软底、跟高还是鞋型。</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69b66602000000002101244f" target="_blank" rel="noopener">4cm悄悄增高！足弓支撑洞洞鞋绝了</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69dcc191000000002103be77" target="_blank" rel="noopener">1w人蹲的足弓一体式洞洞鞋来啦！巨好穿🙌🏻</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69dbc52b000000002102c0ed" target="_blank" rel="noopener">泡图书馆必备！走路不响带足弓的洞洞鞋！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69d4a2e90000000021013175" target="_blank" rel="noopener">救我扁平足😭三亚旅暴走不累脚洞洞鞋找到了</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69fe8aea0000000038037bc7" target="_blank" rel="noopener">长期主义洞洞鞋🔗4cm 带足弓！软糯舒服不闷</a></div>
+            </article>
+
+            <article class="guide-card cutin-card">
+              <h3>通勤上班 / 职场百搭切入</h3>
+              <dl>
+                <dt>适合商家</dt><dd>适合上班可穿的高跟凉鞋、罗马凉鞋、包头凉鞋、奶皮子单鞋和低调洞洞鞋。</dd>
+                <dt>核心公式</dt><dd>人群场景 + 鞋型气质 + 稳/不累/显高结果</dd>
+                <dt>标题里要写清楚</dt><dd>写金融人、打工人、通勤、上班、办公室、暴走一天、可以搭裙子或裤子。</dd>
+                <dt>不要这样写</dt><dd>不要只写百搭，上班用户更关心能不能走、是否显正式、会不会太休闲。</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69e0f838000000002301f204" target="_blank" rel="noopener">金融人增高6cm，可以上班穿的高跟鞋凉鞋！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69ce03bc0000000021012f51" target="_blank" rel="noopener">打工人通勤神器，这双凉鞋又美又稳</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69fbe5c4000000002003a2cf" target="_blank" rel="noopener">法式通勤王炸！6cm增高还能暴走一天！！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6a043e2e0000000036031b3e" target="_blank" rel="noopener">打工人的梦中情鞋｜温柔又高级！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69e896ff000000001f003270" target="_blank" rel="noopener">金融人可以上班穿的罗马凉鞋，暴走不累脚耶！</a></div>
+            </article>
+
+            <article class="guide-card cutin-card">
+              <h3>显高 / 跟高 / 小个子切入</h3>
+              <dl>
+                <dt>适合商家</dt><dd>适合 3cm、5cm、6cm、8cm、内增高、粗跟、坡跟、防水台和新手可穿的跟鞋。</dd>
+                <dt>核心公式</dt><dd>身高或腿型需求 + 跟高数字 + 稳定/好走证明</dd>
+                <dt>标题里要写清楚</dt><dd>跟高要写具体数字，也要写稳不稳、累不累、适不适合新手。</dd>
+                <dt>不要这样写</dt><dd>不要只写显高神器，如果画面看不出跟高或上脚比例，信任感会弱。</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69a949f6000000002603ed27" target="_blank" rel="noopener">小个子也能当气质大美女！隐形增高6cm谁懂啊</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68a980cc000000001d014b06" target="_blank" rel="noopener">好显腿细腿长！！暴走不累！4cm带足弓～</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69e4ee3e000000001e00db22" target="_blank" rel="noopener">5cm小跟穿一次,被夸3天！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69b4c147000000001a02c2ca" target="_blank" rel="noopener">✨5cm粗跟太顶了！通勤显高不累脚</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69f6202b0000000035039ea7" target="_blank" rel="noopener">8cm显高显瘦😼6cm如履平地 新手也可驾驭～</a></div>
+            </article>
+
+            <article class="guide-card cutin-card">
+              <h3>脚型焦虑 / 宽脚不磨脚切入</h3>
+              <dl>
+                <dt>适合商家</dt><dd>适合宽胖脚、大脚、脚背高、拇外翻、怕磨脚、怕显脚宽的凉鞋和高跟鞋。</dd>
+                <dt>核心公式</dt><dd>脚型身份 + 试穿结果 + 鞋型解决点</dd>
+                <dt>标题里要写清楚</dt><dd>写宽脚、胖脚、脚背、码数、显脚瘦、不磨脚、加肥加宽、实测。</dd>
+                <dt>不要这样写</dt><dd>不要空喊不挑脚，最好用脚型实拍、不同鞋型对比或尺码说明来证明。</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69e6e032000000001a027773" target="_blank" rel="noopener">适合小宽脚的细跟高跟凉鞋终于出现了！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/67288a94000000001b02920a" target="_blank" rel="noopener">宽胖脚女孩也能美丽出街！！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/67d194ce000000002803f0e8" target="_blank" rel="noopener">宽胖脚超友好的✨高跟鞋！！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69e30d9f000000001a021d91" target="_blank" rel="noopener">啊啊啊！不磨脚的高跟鞋真的被我找到了</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69fca964000000002003ad9a" target="_blank" rel="noopener">宽脚显脚瘦！可以暴走的尖头细跟凉鞋！！</a></div>
+            </article>
+
+            <article class="guide-card cutin-card">
+              <h3>洞洞鞋 / 凉拖日常切入</h3>
+              <dl>
+                <dt>适合商家</dt><dd>适合洞洞鞋、云朵鞋、EVA 凉拖、沙滩鞋、可爱鞋花款和日常懒人鞋。</dd>
+                <dt>核心公式</dt><dd>日常动作或场景 + 洞洞鞋/凉拖卖点 + 到手价格或脚感</dd>
+                <dt>标题里要写清楚</dt><dd>写不臭不响、带足弓、软、可爱、夏天、图书馆、旅行、雨天、性价比。</dd>
+                <dt>不要这样写</dt><dd>不要只写洞洞鞋上新，最好讲和普通拖鞋/普通洞洞鞋的差异。</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69b9f6b20000000022002405" target="_blank" rel="noopener">做出这双洞洞鞋后 收到了最真心的祝福。。。🥲</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69c67e93000000001a02eb14" target="_blank" rel="noopener">实况！59r的芭蕾洞洞鞋！C家vs小妮家‼️</a><a class="title-example" href="https://www.xiaohongshu.com/explore/687b122c000000001703100b" target="_blank" rel="noopener">怒发11w单！不敢想穿上这双洞洞鞋有多幸福🥹</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69cd1103000000001a02f2da" target="_blank" rel="noopener">❤️实况！C家洞洞鞋平替！58r的性价比谁懂啊！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68885eaa00000000040037bc" target="_blank" rel="noopener">不臭不响带足弓的洞洞鞋！我将永远追随你！！！</a></div>
+            </article>
+
+            <article class="guide-card cutin-card">
+              <h3>小众设计 / 风格穿搭切入</h3>
+              <dl>
+                <dt>适合商家</dt><dd>适合豹纹、镂空、水钻、蝴蝶结、法式、miu 系、甜酷、松弛感这类视觉记忆点强的款。</dd>
+                <dt>核心公式</dt><dd>风格关键词 + 上脚效果 + 适配穿搭</dd>
+                <dt>标题里要写清楚</dt><dd>写豹纹、法式、辣妹、温柔、裙子、牛仔裤、旅游出片这些风格词和搭配方式。</dd>
+                <dt>不要这样写</dt><dd>不要只说高级小众，画面里要让用户看到风格为什么成立。</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69afbbc5000000001b01622a" target="_blank" rel="noopener">时髦松弛小众设计｜匠人手作编织羊皮半拖</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69d22c2c000000002003ad83" target="_blank" rel="noopener">实拍！1w人点赞的黑皮辣妹芭蕾豹纹鞋来了🤎</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69e62bfe00000000230040cb" target="_blank" rel="noopener">WOW～这凉鞋也太高级了吧！👠</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69f5dc720000000035023053" target="_blank" rel="noopener">小众不撞款！这双机能风镂空溯溪鞋我锁死了</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69cdd1450000000028009836" target="_blank" rel="noopener">🤎豹一丝，这个kitty豹纹芭蕾鞋有亿点可爱！</a></div>
+            </article>
+
+            <article class="guide-card cutin-card">
+              <h3>好价平替 / 工厂源头切入</h3>
+              <dl>
+                <dt>适合商家</dt><dd>适合平替、同品质、源头工厂、低价捡漏、清仓、授权、防伪、现货款。</dd>
+                <dt>核心公式</dt><dd>价格或替代对象 + 品质证据 + 用户到手结果</dd>
+                <dt>标题里要写清楚</dt><dd>写价格、对比对象、授权/防伪、工厂打版、细节测评或现货发货，不要只写便宜。</dd>
+                <dt>不要这样写</dt><dd>不要只写平替和低价，鞋子用户还会担心脚感、材质和做工。</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69dcc8eb000000001a033eb4" target="_blank" rel="noopener">爆款捡漏！牛剖层革！商场639的厚底勃肯拖鞋</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69c01b8f0000000023027838" target="_blank" rel="noopener">不是399买不起而是平替47更有性价比😎</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69e9bad7000000001901e000" target="_blank" rel="noopener">38码做出来了！23块一双！正版授权！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69d1bb3000000000200396dc" target="_blank" rel="noopener">在做了在做了‼️4000+人加购的平替芭蕾鞋🩰</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69c142ca000000001d01f74e" target="_blank" rel="noopener">我爸厂里做的平替芭蕾洞洞鞋优不优秀‼️🩰</a></div>
+            </article>
+
+            <article class="guide-card cutin-card">
+              <h3>对比测评 / 尺码选择切入</h3>
+              <dl>
+                <dt>适合商家</dt><dd>适合多跟高、多颜色、多品牌平替、宽脚试穿、细跟粗跟对比、尺码纠结的款。</dd>
+                <dt>核心公式</dt><dd>对比对象 + 差异点 + 帮用户少踩坑</dd>
+                <dt>标题里要写清楚</dt><dd>写 3cm/6cm/8cm、裸色 vs 黑色、C 家 vs 我家、宽脚试穿、哪双更适合。</dd>
+                <dt>不要这样写</dt><dd>不要只做情绪拉踩，对比必须落到跟高、脚型、舒适度、颜色和价格。</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69ee252900000000350218f1" target="_blank" rel="noopener">纠结党必看！！🆚缎面蝴蝶结凉拖高度对比</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68a334e6000000001d00c628" target="_blank" rel="noopener">《斥巨资！测评市面上很🔥的透明高跟鞋》</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69ed7a29000000003501f388" target="_blank" rel="noopener">158小个子 脂包肌腿👉穿8cm高跟鞋 前后对比</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68877a57000000002203f009" target="_blank" rel="noopener">宽脚试穿！一字带四种高跟鞋凉鞋拖鞋对比🆚</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69ce4d990000000023021eca" target="_blank" rel="noopener">论古早我只服鱼嘴！5cm和9cm对比来啦~</a></div>
+            </article>
+            </div>
+    </section>
+    <section id="selling-buying">
+      <div class="section-head">
+        <h2>不同卖点买点</h2>
+        <p>卖点是鞋子有什么，买点是用户为什么现在需要它。</p>
+      </div>
+      <div class="sell-grid">
+            <article class="sell-card">
+              <h3>足弓支撑、软底和久走不累</h3>
+              <p class="buy-point">用户想穿凉拖和洞洞鞋轻松出门，但怕塌脚、累脚、走久脚底疼。</p>
+              <dl>
+                <dt>适合人群</dt><dd>扁平足、通勤暴走、旅行、学生、每天久站久走的人。</dd>
+                <dt>标题怎么写</dt><dd>把足弓、软底、走路不累和具体场景放在同一句里。</dd>
+                <dt>内容怎么证明</dt><dd>拍鞋垫弧度、侧面厚度、上脚走路、旅行或通勤场景。</dd>
+                <dt>可复用表达</dt><dd>带足弓 / 暴走不累 / 不塌脚 / 软糯舒服 / 久走友好</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69e0f439000000001a029600" target="_blank" rel="noopener">封神！小海狸太可爱啦自带足弓支撑的洞洞鞋</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69faf683000000003700f2c2" target="_blank" rel="noopener">可爱修勾🩵洞洞鞋！夏天独宠的一双🔗带足弓</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6a072c350000000006034ffb" target="_blank" rel="noopener">满钻玛丽珍🩰带足弓+3cm真的很好穿耶</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69cfbe33000000002103bacb" target="_blank" rel="noopener">封神！扁平足姐妹都在穿的足弓支撑洞洞鞋！！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69d20ad10000000020038555" target="_blank" rel="noopener">6cm带足弓🩵韩里韩气的洞洞鞋 不臭不响！！</a></div>
+            </article>
+
+            <article class="sell-card">
+              <h3>跟高显高但稳定好走</h3>
+              <p class="buy-point">用户想显腿长、显气质，又怕高跟鞋累、崴脚、不会穿。</p>
+              <dl>
+                <dt>适合人群</dt><dd>小个子、高跟新手、通勤上班、穿裙子和阔腿裤的人。</dd>
+                <dt>标题怎么写</dt><dd>写 3cm/5cm/6cm/8cm，再补稳、粗跟、防水台、暴走一天。</dd>
+                <dt>内容怎么证明</dt><dd>拍侧面比例、走路短视频封面、跟高对比、前后比例对比。</dd>
+                <dt>可复用表达</dt><dd>悄悄增高 / 5cm小跟 / 新手可穿 / 稳不崴 / 显腿长</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/697766ab000000002103ef0b" target="_blank" rel="noopener">Lacerta堆堆靴｜自带内增高太显高啦</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69a949f6000000002603ed27" target="_blank" rel="noopener">小个子也能当气质大美女！隐形增高6cm谁懂啊</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68a980cc000000001d014b06" target="_blank" rel="noopener">好显腿细腿长！！暴走不累！4cm带足弓～</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69fbe5c4000000002003a2cf" target="_blank" rel="noopener">法式通勤王炸！6cm增高还能暴走一天！！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69b4c147000000001a02c2ca" target="_blank" rel="noopener">✨5cm粗跟太顶了！通勤显高不累脚</a></div>
+            </article>
+
+            <article class="sell-card">
+              <h3>脚型适配和不磨脚</h3>
+              <p class="buy-point">用户担心宽脚、胖脚、脚背高、脚趾外露不好看或穿一会儿就磨。</p>
+              <dl>
+                <dt>适合人群</dt><dd>宽胖脚、大脚、拇外翻、脚背高、第一次买细带凉鞋的人。</dd>
+                <dt>标题怎么写</dt><dd>直接写脚型身份和试穿结果：宽脚能穿、显脚瘦、不磨脚、加肥加宽。</dd>
+                <dt>内容怎么证明</dt><dd>拍脚型近景、不同鞋型对比、尺码说明和上脚前后。</dd>
+                <dt>可复用表达</dt><dd>宽脚友好 / 显脚瘦 / 不磨脚 / 加肥加宽 / 大脚也能穿</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69e6e032000000001a027773" target="_blank" rel="noopener">适合小宽脚的细跟高跟凉鞋终于出现了！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/67288a94000000001b02920a" target="_blank" rel="noopener">宽胖脚女孩也能美丽出街！！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69b6c040000000001b022751" target="_blank" rel="noopener">实测不磨脚！Susie舒服到惊喜</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69e30d9f000000001a021d91" target="_blank" rel="noopener">啊啊啊！不磨脚的高跟鞋真的被我找到了</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69fca964000000002003ad9a" target="_blank" rel="noopener">宽脚显脚瘦！可以暴走的尖头细跟凉鞋！！</a></div>
+            </article>
+
+            <article class="sell-card">
+              <h3>洞洞鞋、凉拖的日常便利</h3>
+              <p class="buy-point">用户想要一脚蹬、雨天能穿、遛弯能穿、可爱又不臭不响的懒人鞋。</p>
+              <dl>
+                <dt>适合人群</dt><dd>学生、宝妈、通勤、宿舍、图书馆、旅行和下雨天用户。</dd>
+                <dt>标题怎么写</dt><dd>把洞洞鞋/凉拖和不臭不响、软、足弓、便宜、可爱鞋花写在一起。</dd>
+                <dt>内容怎么证明</dt><dd>拍上脚、鞋花细节、车内/户外/图书馆场景和鞋底结构。</dd>
+                <dt>可复用表达</dt><dd>不臭不响 / 一脚蹬 / 雨天可穿 / 洞洞鞋平替 / 可爱鞋花</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69b9f6b20000000022002405" target="_blank" rel="noopener">做出这双洞洞鞋后 收到了最真心的祝福。。。🥲</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69dbc52b000000002102c0ed" target="_blank" rel="noopener">泡图书馆必备！走路不响带足弓的洞洞鞋！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68885eaa00000000040037bc" target="_blank" rel="noopener">不臭不响带足弓的洞洞鞋！我将永远追随你！！！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69fe8aea0000000038037bc7" target="_blank" rel="noopener">长期主义洞洞鞋🔗4cm 带足弓！软糯舒服不闷</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69e5b6e30000000021011734" target="_blank" rel="noopener">洞门永存！云朵可爱洞洞鞋还不臭不响～</a></div>
+            </article>
+
+            <article class="sell-card">
+              <h3>通勤职场和日常百搭</h3>
+              <p class="buy-point">用户想要一双能上班、能搭裙裤、显得精致但不累的夏季鞋。</p>
+              <dl>
+                <dt>适合人群</dt><dd>打工人、金融人、办公室、通勤党、想用凉鞋替代皮鞋的人。</dd>
+                <dt>标题怎么写</dt><dd>写上班可穿、通勤神器、梦中情鞋、暴走不累、温柔高级。</dd>
+                <dt>内容怎么证明</dt><dd>拍全身穿搭、办公室/电梯/路上场景、裙装和裤装搭配。</dd>
+                <dt>可复用表达</dt><dd>打工人 / 金融人 / 通勤神器 / 可以上班穿 / 温柔高级</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69e0f838000000002301f204" target="_blank" rel="noopener">金融人增高6cm，可以上班穿的高跟鞋凉鞋！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69ce03bc0000000021012f51" target="_blank" rel="noopener">打工人通勤神器，这双凉鞋又美又稳</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69a31b9d000000001d012fed" target="_blank" rel="noopener">通勤穿搭|4cm胎牛皮单鞋春天搭小裙子好绝呀</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6a043e2e0000000036031b3e" target="_blank" rel="noopener">打工人的梦中情鞋｜温柔又高级！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69ee06b00000000038022698" target="_blank" rel="noopener">这双奶皮子单鞋真的软到飞起！通勤神鞋！</a></div>
+            </article>
+
+            <article class="sell-card">
+              <h3>小众设计和风格记忆点</h3>
+              <p class="buy-point">用户想要不是普通基础款，能搭出风格、拍照出片、被人问链接。</p>
+              <dl>
+                <dt>适合人群</dt><dd>喜欢法式、甜酷、辣妹、豹纹、水钻、蝴蝶结、miu 系穿搭的人。</dd>
+                <dt>标题怎么写</dt><dd>把风格词写具体，再接上脚效果和搭配场景。</dd>
+                <dt>内容怎么证明</dt><dd>拍完整穿搭、局部细节、不同颜色和场景出片效果。</dd>
+                <dt>可复用表达</dt><dd>小众不撞款 / 法式复古 / 豹纹芭蕾 / 甜而不腻 / 松弛感</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69afbbc5000000001b01622a" target="_blank" rel="noopener">时髦松弛小众设计｜匠人手作编织羊皮半拖</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69d22c2c000000002003ad83" target="_blank" rel="noopener">实拍！1w人点赞的黑皮辣妹芭蕾豹纹鞋来了🤎</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69cdd1450000000028009836" target="_blank" rel="noopener">🤎豹一丝，这个kitty豹纹芭蕾鞋有亿点可爱！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69d99d9d000000001f00335c" target="_blank" rel="noopener">在普吉被问🔗的豹纹芭蕾洞洞鞋🫧🌊</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69e0d5c10000000023016044" target="_blank" rel="noopener">春夏穿裸粉心情都会变好诶～</a></div>
+            </article>
+
+            <article class="sell-card">
+              <h3>平替、好价和源头工厂</h3>
+              <p class="buy-point">用户想省钱，但又担心低价鞋不好穿、没质感、做工差。</p>
+              <dl>
+                <dt>适合人群</dt><dd>学生党、性价比用户、想买大牌相似款但预算有限的人。</dd>
+                <dt>标题怎么写</dt><dd>价格后面补品质证据：细节测评、工厂打版、授权防伪、对比原款。</dd>
+                <dt>内容怎么证明</dt><dd>拍平替对比、细节近景、包装防伪、成箱现货和试穿反馈。</dd>
+                <dt>可复用表达</dt><dd>平替 / 同品质 / 58r / 工厂打版 / 授权防伪 / 现货</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69cd1103000000001a02f2da" target="_blank" rel="noopener">❤️实况！C家洞洞鞋平替！58r的性价比谁懂啊！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69deff41000000001b022d8a" target="_blank" rel="noopener">实况！C家和平替芭蕾洞洞鞋细节测评对比🆚</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69c01b8f0000000023027838" target="_blank" rel="noopener">不是399买不起而是平替47更有性价比😎</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69d1bb3000000000200396dc" target="_blank" rel="noopener">在做了在做了‼️4000+人加购的平替芭蕾鞋🩰</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69c142ca000000001d01f74e" target="_blank" rel="noopener">我爸厂里做的平替芭蕾洞洞鞋优不优秀‼️🩰</a></div>
+            </article>
+
+            <article class="sell-card">
+              <h3>现货、补货和发货确定性</h3>
+              <p class="buy-point">用户怕等、怕缺码、怕买不到喜欢的颜色，现货和补货能提高下单安心感。</p>
+              <dl>
+                <dt>适合人群</dt><dd>追爆款、蹲补货、需要尺码齐全、想马上穿的人。</dd>
+                <dt>标题怎么写</dt><dd>写现货、补货、到齐、发货、出货，但要对应真实大货画面。</dd>
+                <dt>内容怎么证明</dt><dd>拍仓库、成箱包装、货架、生产线和款式尺码到货图。</dd>
+                <dt>可复用表达</dt><dd>现货啦 / 终于出货 / 补货到啦 / 尺码齐 / 速速发货</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69d5d17d0000000023020847" target="_blank" rel="noopener">大家催的凉鞋现货啦！！速速发货👅</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69e9bad7000000001901e000" target="_blank" rel="noopener">38码做出来了！23块一双！正版授权！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69f81369000000003503004b" target="_blank" rel="noopener">36码有了！23元捡漏！带授权，有防伪！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69cc931d00000000230142f1" target="_blank" rel="noopener">工厂打版3️⃣个月的爆款芭蕾鞋！58r平替版！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69b7b6280000000023020062" target="_blank" rel="noopener">蹲芭蕾🩰洞洞鞋的姐妹在哪！！！出货啦📣📣</a></div>
+            </article>
+            </div>
+    </section>
+    <section id="image-guide">
+      <div class="section-head">
+        <h2>商品图拍摄形式教程</h2>
+        <p>封面优先让用户看清上脚效果、脚型适配、场景和信任证据。</p>
+      </div>
+
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>真人穿搭 / 全身搭配图</h3>
+                <p><strong>适合：</strong>适合有明显风格属性的高跟凉鞋、罗马凉鞋、芭蕾鞋、凉靴和小众设计款。</p>
+                <ul><li>拍全身或半身，让用户看到鞋子和裙子、短裤、牛仔裤、通勤装怎么搭。</li><li>鞋子不要被裙摆完全遮住，可以用镜子、门店、街拍或试衣间场景。</li><li>标题里同步写风格词，例如法式、miu 系、甜酷、通勤、出片。</li></ul>
+              </div>
+              <div class="cover-grid">
+
+            <figure class="cover-card">
+              <a href="https://www.xiaohongshu.com/explore/696a44fc0000000022032baa" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/696a44fc0000000022032baa.jpg" alt="例图 1：全身穿搭里露出凉靴，适合讲整套风格。" loading="lazy">
+              </a>
+              <figcaption>例图 1：全身穿搭里露出凉靴，适合讲整套风格。</figcaption>
+              <a class="note-link" href="https://www.xiaohongshu.com/explore/696a44fc0000000022032baa" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+
+            <figure class="cover-card">
+              <a href="https://www.xiaohongshu.com/explore/69b143840000000022033328" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69b143840000000022033328.jpg" alt="例图 2：户外试穿有穿搭氛围，适合小众鞋款种草。" loading="lazy">
+              </a>
+              <figcaption>例图 2：户外试穿有穿搭氛围，适合小众鞋款种草。</figcaption>
+              <a class="note-link" href="https://www.xiaohongshu.com/explore/69b143840000000022033328" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+
+            <figure class="cover-card">
+              <a href="https://www.xiaohongshu.com/explore/69cd6ec0000000001b0227e0" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69cd6ec0000000001b0227e0.jpg" alt="例图 3：真人站姿展示鞋型，用户能判断上脚气质。" loading="lazy">
+              </a>
+              <figcaption>例图 3：真人站姿展示鞋型，用户能判断上脚气质。</figcaption>
+              <a class="note-link" href="https://www.xiaohongshu.com/explore/69cd6ec0000000001b0227e0" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+
+            <figure class="cover-card">
+              <a href="https://www.xiaohongshu.com/explore/69c267d0000000002202a660" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69c267d0000000002202a660.jpg" alt="例图 4：坐姿穿搭突出金色凉鞋，适合讲搭配适配度。" loading="lazy">
+              </a>
+              <figcaption>例图 4：坐姿穿搭突出金色凉鞋，适合讲搭配适配度。</figcaption>
+              <a class="note-link" href="https://www.xiaohongshu.com/explore/69c267d0000000002202a660" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+
+            <figure class="cover-card">
+              <a href="https://www.xiaohongshu.com/explore/69b72b37000000001b020f33" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69b72b37000000001b020f33.jpg" alt="例图 5：全身穿搭和鞋子同框，适合讲新手也能驾驭。" loading="lazy">
+              </a>
+              <figcaption>例图 5：全身穿搭和鞋子同框，适合讲新手也能驾驭。</figcaption>
+              <a class="note-link" href="https://www.xiaohongshu.com/explore/69b72b37000000001b020f33" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+              </div>
+            </section>
+
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>脚上试穿 / 上脚效果图</h3>
+                <p><strong>适合：</strong>适合要证明鞋型、颜色、脚背露出、显脚瘦和跟高比例的凉鞋。</p>
+                <ul><li>镜头靠近脚部，保留小腿和地面，用户才看得出比例。</li><li>同一双鞋可以拍站立、走路、侧面三个角度。</li><li>画面里可以少量写跟高、颜色、上脚感，但不要遮住鞋面。</li></ul>
+              </div>
+              <div class="cover-grid">
+
+            <figure class="cover-card">
+              <a href="https://www.xiaohongshu.com/explore/69d8fb06000000001a02ea10" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69d8fb06000000001a02ea10.jpg" alt="例图 1：裸色凉拖上脚，颜色和脚背露出都很清楚。" loading="lazy">
+              </a>
+              <figcaption>例图 1：裸色凉拖上脚，颜色和脚背露出都很清楚。</figcaption>
+              <a class="note-link" href="https://www.xiaohongshu.com/explore/69d8fb06000000001a02ea10" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+
+            <figure class="cover-card">
+              <a href="https://www.xiaohongshu.com/explore/69c93217000000002301f444" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69c93217000000002301f444.jpg" alt="例图 2：站立试穿突出鞋跟高度和腿部比例。" loading="lazy">
+              </a>
+              <figcaption>例图 2：站立试穿突出鞋跟高度和腿部比例。</figcaption>
+              <a class="note-link" href="https://www.xiaohongshu.com/explore/69c93217000000002301f444" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+
+            <figure class="cover-card">
+              <a href="https://www.xiaohongshu.com/explore/69e4ee3e000000001e00db22" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69e4ee3e000000001e00db22.jpg" alt="例图 3：镜面地面能放大上脚质感，适合小跟凉鞋。" loading="lazy">
+              </a>
+              <figcaption>例图 3：镜面地面能放大上脚质感，适合小跟凉鞋。</figcaption>
+              <a class="note-link" href="https://www.xiaohongshu.com/explore/69e4ee3e000000001e00db22" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+
+            <figure class="cover-card">
+              <a href="https://www.xiaohongshu.com/explore/69ec26ed00000000350222d0" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69ec26ed00000000350222d0.jpg" alt="例图 4：白色鞋和小腿同框，适合讲温柔感。" loading="lazy">
+              </a>
+              <figcaption>例图 4：白色鞋和小腿同框，适合讲温柔感。</figcaption>
+              <a class="note-link" href="https://www.xiaohongshu.com/explore/69ec26ed00000000350222d0" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+
+            <figure class="cover-card">
+              <a href="https://www.xiaohongshu.com/explore/69f892d0000000001b020dd5" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69f892d0000000001b020dd5.jpg" alt="例图 5：近距离试穿，适合讲脚背、鞋头和显白。" loading="lazy">
+              </a>
+              <figcaption>例图 5：近距离试穿，适合讲脚背、鞋头和显白。</figcaption>
+              <a class="note-link" href="https://www.xiaohongshu.com/explore/69f892d0000000001b020dd5" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+              </div>
+            </section>
+
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>通勤 / 上班场景图</h3>
+                <p><strong>适合：</strong>适合主打能上班、能走路、显正式但不累的凉鞋、单鞋和罗马凉鞋。</p>
+                <ul><li>用电梯、办公室、试衣间、通勤路上、裤装裙装搭配来强调真实穿着。</li><li>画面要能看出鞋子不是只适合摆拍，也能日常走动。</li><li>标题可以写金融人、打工人、通勤、暴走一天、上班可穿。</li></ul>
+              </div>
+              <div class="cover-grid">
+
+            <figure class="cover-card">
+              <a href="https://www.xiaohongshu.com/explore/698602020000000015039b50" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/698602020000000015039b50.jpg" alt="例图 1：高跟凉鞋真实上脚，适合讲通勤百搭。" loading="lazy">
+              </a>
+              <figcaption>例图 1：高跟凉鞋真实上脚，适合讲通勤百搭。</figcaption>
+              <a class="note-link" href="https://www.xiaohongshu.com/explore/698602020000000015039b50" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+
+            <figure class="cover-card">
+              <a href="https://www.xiaohongshu.com/explore/69ce03bc0000000021012f51" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69ce03bc0000000021012f51.jpg" alt="例图 2：门店试穿姿势自然，适合讲通勤稳定感。" loading="lazy">
+              </a>
+              <figcaption>例图 2：门店试穿姿势自然，适合讲通勤稳定感。</figcaption>
+              <a class="note-link" href="https://www.xiaohongshu.com/explore/69ce03bc0000000021012f51" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+
+            <figure class="cover-card">
+              <a href="https://www.xiaohongshu.com/explore/69fbe5c4000000002003a2cf" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69fbe5c4000000002003a2cf.jpg" alt="例图 3：裙装和鞋子同框，适合讲法式通勤。" loading="lazy">
+              </a>
+              <figcaption>例图 3：裙装和鞋子同框，适合讲法式通勤。</figcaption>
+              <a class="note-link" href="https://www.xiaohongshu.com/explore/69fbe5c4000000002003a2cf" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+
+            <figure class="cover-card">
+              <a href="https://www.xiaohongshu.com/explore/69d24e800000000023025c4a" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69d24e800000000023025c4a.jpg" alt="例图 4：黑色凉鞋和裤装同框，适合讲上班穿搭。" loading="lazy">
+              </a>
+              <figcaption>例图 4：黑色凉鞋和裤装同框，适合讲上班穿搭。</figcaption>
+              <a class="note-link" href="https://www.xiaohongshu.com/explore/69d24e800000000023025c4a" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+
+            <figure class="cover-card">
+              <a href="https://www.xiaohongshu.com/explore/68b84d13000000001d00b0fe" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/68b84d13000000001d00b0fe.jpg" alt="例图 5：通勤裤装上脚，适合讲正式但不累。" loading="lazy">
+              </a>
+              <figcaption>例图 5：通勤裤装上脚，适合讲正式但不累。</figcaption>
+              <a class="note-link" href="https://www.xiaohongshu.com/explore/68b84d13000000001d00b0fe" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+              </div>
+            </section>
+
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>洞洞鞋 / 凉拖日常场景图</h3>
+                <p><strong>适合：</strong>适合洞洞鞋、云朵鞋、EVA 凉拖、沙滩鞋、宿舍鞋和旅行鞋。</p>
+                <ul><li>拍车内、图书馆、户外、家里、旅行路上这些一脚蹬场景。</li><li>把鞋花、袜子、裤脚一起拍出来，用户更容易想象日常搭配。</li><li>如果主打足弓或不臭不响，可以在画面里给一个明确标注。</li></ul>
+              </div>
+              <div class="cover-grid">
+
+            <figure class="cover-card">
+              <a href="https://www.xiaohongshu.com/explore/69b66602000000002101244f" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69b66602000000002101244f.jpg" alt="例图 1：脚上和包装同框，适合讲可爱洞洞鞋到手感。" loading="lazy">
+              </a>
+              <figcaption>例图 1：脚上和包装同框，适合讲可爱洞洞鞋到手感。</figcaption>
+              <a class="note-link" href="https://www.xiaohongshu.com/explore/69b66602000000002101244f" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+
+            <figure class="cover-card">
+              <a href="https://www.xiaohongshu.com/explore/69dcc191000000002103be77" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69dcc191000000002103be77.jpg" alt="例图 2：坐姿试穿轻松，适合讲日常舒适。" loading="lazy">
+              </a>
+              <figcaption>例图 2：坐姿试穿轻松，适合讲日常舒适。</figcaption>
+              <a class="note-link" href="https://www.xiaohongshu.com/explore/69dcc191000000002103be77" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+
+            <figure class="cover-card">
+              <a href="https://www.xiaohongshu.com/explore/69dbc52b000000002102c0ed" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69dbc52b000000002102c0ed.jpg" alt="例图 3：图书馆场景，适合讲走路不响和久坐久走。" loading="lazy">
+              </a>
+              <figcaption>例图 3：图书馆场景，适合讲走路不响和久坐久走。</figcaption>
+              <a class="note-link" href="https://www.xiaohongshu.com/explore/69dbc52b000000002102c0ed" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+
+            <figure class="cover-card">
+              <a href="https://www.xiaohongshu.com/explore/69d4a2e90000000021013175" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69d4a2e90000000021013175.jpg" alt="例图 4：车内手持和上脚同框，适合讲旅行暴走。" loading="lazy">
+              </a>
+              <figcaption>例图 4：车内手持和上脚同框，适合讲旅行暴走。</figcaption>
+              <a class="note-link" href="https://www.xiaohongshu.com/explore/69d4a2e90000000021013175" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+
+            <figure class="cover-card">
+              <a href="https://www.xiaohongshu.com/explore/69de68a4000000001a02bba4" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69de68a4000000001a02bba4.jpg" alt="例图 5：粉色云朵鞋上脚，适合讲平价日常款。" loading="lazy">
+              </a>
+              <figcaption>例图 5：粉色云朵鞋上脚，适合讲平价日常款。</figcaption>
+              <a class="note-link" href="https://www.xiaohongshu.com/explore/69de68a4000000001a02bba4" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+              </div>
+            </section>
+
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>商品平铺 / 多色款式图</h3>
+                <p><strong>适合：</strong>适合多颜色、多款式、鞋花组合、套装搭配和一眼看货盘的商品。</p>
+                <ul><li>用干净地面、布面或桌面平铺，款式之间留出空隙。</li><li>多色图要让用户看出颜色差异，不要只堆在一起。</li><li>适合配合标题写颜色选择、尺码怎么选、春夏新色、搭配建议。</li></ul>
+              </div>
+              <div class="cover-grid">
+
+            <figure class="cover-card">
+              <a href="https://www.xiaohongshu.com/explore/69df3bfc0000000021007196" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69df3bfc0000000021007196.jpg" alt="例图 1：多双蝴蝶结凉鞋平铺，适合讲颜色和款式。" loading="lazy">
+              </a>
+              <figcaption>例图 1：多双蝴蝶结凉鞋平铺，适合讲颜色和款式。</figcaption>
+              <a class="note-link" href="https://www.xiaohongshu.com/explore/69df3bfc0000000021007196" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+
+            <figure class="cover-card">
+              <a href="https://www.xiaohongshu.com/explore/69e45b06000000002003a40c" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69e45b06000000002003a40c.jpg" alt="例图 2：四色情况清楚，适合选择困难用户。" loading="lazy">
+              </a>
+              <figcaption>例图 2：四色情况清楚，适合选择困难用户。</figcaption>
+              <a class="note-link" href="https://www.xiaohongshu.com/explore/69e45b06000000002003a40c" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+
+            <figure class="cover-card">
+              <a href="https://www.xiaohongshu.com/explore/69d7b824000000001f00427c" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69d7b824000000001f00427c.jpg" alt="例图 3：不同厚底凉鞋同框，适合讲货盘丰富。" loading="lazy">
+              </a>
+              <figcaption>例图 3：不同厚底凉鞋同框，适合讲货盘丰富。</figcaption>
+              <a class="note-link" href="https://www.xiaohongshu.com/explore/69d7b824000000001f00427c" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+
+            <figure class="cover-card">
+              <a href="https://www.xiaohongshu.com/explore/69ff26160000000035032492" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69ff26160000000035032492.jpg" alt="例图 4：品牌纸袋和多款鞋同框，适合讲搭配感。" loading="lazy">
+              </a>
+              <figcaption>例图 4：品牌纸袋和多款鞋同框，适合讲搭配感。</figcaption>
+              <a class="note-link" href="https://www.xiaohongshu.com/explore/69ff26160000000035032492" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+
+            <figure class="cover-card">
+              <a href="https://www.xiaohongshu.com/explore/69a85baf000000002203086b" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69a85baf000000002203086b.jpg" alt="例图 5：彩色花花凉拖集合，适合夏日新色种草。" loading="lazy">
+              </a>
+              <figcaption>例图 5：彩色花花凉拖集合，适合夏日新色种草。</figcaption>
+              <a class="note-link" href="https://www.xiaohongshu.com/explore/69a85baf000000002203086b" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+              </div>
+            </section>
+
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>跟高 / 足弓 / 鞋底参数图</h3>
+                <p><strong>适合：</strong>适合有跟高、足弓、鞋底厚度、防滑、软底、增高结构的商品。</p>
+                <ul><li>数字标注要落在鞋底、鞋跟、足弓位置，用户一眼看懂参数对应哪里。</li><li>可以手持鞋底或拍侧面，展示厚度、弧度、支撑结构。</li><li>参数后面要接体感文案，例如不塌脚、走路不累、前高后低更省力。</li></ul>
+              </div>
+              <div class="cover-grid">
+
+            <figure class="cover-card">
+              <a href="https://www.xiaohongshu.com/explore/6845467500000000210029d3" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/6845467500000000210029d3.jpg" alt="例图 1：洞洞鞋侧面标出增高，适合讲厚底参数。" loading="lazy">
+              </a>
+              <figcaption>例图 1：洞洞鞋侧面标出增高，适合讲厚底参数。</figcaption>
+              <a class="note-link" href="https://www.xiaohongshu.com/explore/6845467500000000210029d3" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+
+            <figure class="cover-card">
+              <a href="https://www.xiaohongshu.com/explore/69ee252900000000350218f1" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69ee252900000000350218f1.jpg" alt="例图 2：不同跟高同框，适合帮助用户选 6cm 还是 8cm。" loading="lazy">
+              </a>
+              <figcaption>例图 2：不同跟高同框，适合帮助用户选 6cm 还是 8cm。</figcaption>
+              <a class="note-link" href="https://www.xiaohongshu.com/explore/69ee252900000000350218f1" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+
+            <figure class="cover-card">
+              <a href="https://www.xiaohongshu.com/explore/689345c000000000050070f0" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/689345c000000000050070f0.jpg" alt="例图 3：鞋垫足弓近景，适合讲支撑结构。" loading="lazy">
+              </a>
+              <figcaption>例图 3：鞋垫足弓近景，适合讲支撑结构。</figcaption>
+              <a class="note-link" href="https://www.xiaohongshu.com/explore/689345c000000000050070f0" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+
+            <figure class="cover-card">
+              <a href="https://www.xiaohongshu.com/explore/685cf5ff000000001202363d" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/685cf5ff000000001202363d.jpg" alt="例图 4：手持鞋底，适合强调足弓和软底细节。" loading="lazy">
+              </a>
+              <figcaption>例图 4：手持鞋底，适合强调足弓和软底细节。</figcaption>
+              <a class="note-link" href="https://www.xiaohongshu.com/explore/685cf5ff000000001202363d" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+
+            <figure class="cover-card">
+              <a href="https://www.xiaohongshu.com/explore/69cb21810000000021004483" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69cb21810000000021004483.jpg" alt="例图 5：鞋底发力点说明，适合解释为什么好走。" loading="lazy">
+              </a>
+              <figcaption>例图 5：鞋底发力点说明，适合解释为什么好走。</figcaption>
+              <a class="note-link" href="https://www.xiaohongshu.com/explore/69cb21810000000021004483" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+              </div>
+            </section>
+
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>脚型测评 / 宽脚显瘦图</h3>
+                <p><strong>适合：</strong>适合宽胖脚、大脚、脚背高、拇外翻、怕磨脚和高跟新手人群。</p>
+                <ul><li>直接拍脚型和鞋型，不要只拍鞋；用户要看自己能不能穿。</li><li>可以做前后对比、不同鞋型对比、脚宽试穿和跟高试穿。</li><li>标题里把脚型身份写清楚，例如宽脚、胖脚、158 小个子、脂包肌腿。</li></ul>
+              </div>
+              <div class="cover-grid">
+
+            <figure class="cover-card">
+              <a href="https://www.xiaohongshu.com/explore/69e6e032000000001a027773" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69e6e032000000001a027773.jpg" alt="例图 1：小宽脚试穿，适合讲细跟也能穿。" loading="lazy">
+              </a>
+              <figcaption>例图 1：小宽脚试穿，适合讲细跟也能穿。</figcaption>
+              <a class="note-link" href="https://www.xiaohongshu.com/explore/69e6e032000000001a027773" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+
+            <figure class="cover-card">
+              <a href="https://www.xiaohongshu.com/explore/6835a34f000000002300dcd6" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/6835a34f000000002300dcd6.jpg" alt="例图 2：脚型细节有标注，适合讲改版解决点。" loading="lazy">
+              </a>
+              <figcaption>例图 2：脚型细节有标注，适合讲改版解决点。</figcaption>
+              <a class="note-link" href="https://www.xiaohongshu.com/explore/6835a34f000000002300dcd6" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+
+            <figure class="cover-card">
+              <a href="https://www.xiaohongshu.com/explore/69ed7a29000000003501f388" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69ed7a29000000003501f388.jpg" alt="例图 3：没穿和穿了对比，适合讲显高显腿型。" loading="lazy">
+              </a>
+              <figcaption>例图 3：没穿和穿了对比，适合讲显高显腿型。</figcaption>
+              <a class="note-link" href="https://www.xiaohongshu.com/explore/69ed7a29000000003501f388" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+
+            <figure class="cover-card">
+              <a href="https://www.xiaohongshu.com/explore/68877a57000000002203f009" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/68877a57000000002203f009.jpg" alt="例图 4：四种鞋型同框，适合宽脚用户选款。" loading="lazy">
+              </a>
+              <figcaption>例图 4：四种鞋型同框，适合宽脚用户选款。</figcaption>
+              <a class="note-link" href="https://www.xiaohongshu.com/explore/68877a57000000002203f009" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+
+            <figure class="cover-card">
+              <a href="https://www.xiaohongshu.com/explore/67288a94000000001b02920a" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/67288a94000000001b02920a.jpg" alt="例图 5：宽胖脚测评封面，适合直接抓痛点。" loading="lazy">
+              </a>
+              <figcaption>例图 5：宽胖脚测评封面，适合直接抓痛点。</figcaption>
+              <a class="note-link" href="https://www.xiaohongshu.com/explore/67288a94000000001b02920a" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+              </div>
+            </section>
+
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>对比测评 / 平替图</h3>
+                <p><strong>适合：</strong>适合 C 家平替、同款不同价、不同跟高、不同颜色、不同鞋型的选择题。</p>
+                <ul><li>把两个或多个对象放在同一画面，差异要足够明显。</li><li>标注价格、跟高、品牌款/我家款、颜色或脚感，不要只写谁更好。</li><li>适合做标题里的 VS、平替、细节测评、纠结党必看。</li></ul>
+              </div>
+              <div class="cover-grid">
+
+            <figure class="cover-card">
+              <a href="https://www.xiaohongshu.com/explore/69c67e93000000001a02eb14" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69c67e93000000001a02eb14.jpg" alt="例图 1：两双洞洞鞋正面对比，价格和对象都清楚。" loading="lazy">
+              </a>
+              <figcaption>例图 1：两双洞洞鞋正面对比，价格和对象都清楚。</figcaption>
+              <a class="note-link" href="https://www.xiaohongshu.com/explore/69c67e93000000001a02eb14" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+
+            <figure class="cover-card">
+              <a href="https://www.xiaohongshu.com/explore/69cd1103000000001a02f2da" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69cd1103000000001a02f2da.jpg" alt="例图 2：C 家和平替同框，适合讲性价比。" loading="lazy">
+              </a>
+              <figcaption>例图 2：C 家和平替同框，适合讲性价比。</figcaption>
+              <a class="note-link" href="https://www.xiaohongshu.com/explore/69cd1103000000001a02f2da" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+
+            <figure class="cover-card">
+              <a href="https://www.xiaohongshu.com/explore/69deff41000000001b022d8a" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69deff41000000001b022d8a.jpg" alt="例图 3：细节测评对比，适合平替款建立信任。" loading="lazy">
+              </a>
+              <figcaption>例图 3：细节测评对比，适合平替款建立信任。</figcaption>
+              <a class="note-link" href="https://www.xiaohongshu.com/explore/69deff41000000001b022d8a" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+
+            <figure class="cover-card">
+              <a href="https://www.xiaohongshu.com/explore/69c01b8f0000000023027838" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69c01b8f0000000023027838.jpg" alt="例图 4：价格对比醒目，适合低价平替封面。" loading="lazy">
+              </a>
+              <figcaption>例图 4：价格对比醒目，适合低价平替封面。</figcaption>
+              <a class="note-link" href="https://www.xiaohongshu.com/explore/69c01b8f0000000023027838" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+
+            <figure class="cover-card">
+              <a href="https://www.xiaohongshu.com/explore/69f0915a00000000350209e8" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69f0915a00000000350209e8.jpg" alt="例图 5：我家款和 C 家款并排，适合讲差异点。" loading="lazy">
+              </a>
+              <figcaption>例图 5：我家款和 C 家款并排，适合讲差异点。</figcaption>
+              <a class="note-link" href="https://www.xiaohongshu.com/explore/69f0915a00000000350209e8" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+              </div>
+            </section>
+
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>包装 / 仓库 / 工厂信任图</h3>
+                <p><strong>适合：</strong>适合现货、补货、工厂打版、源头好价、爆款大货和清仓发货。</p>
+                <ul><li>拍货架、成箱、生产线、包装袋、吊牌或仓库背景，让用户知道不是空口说现货。</li><li>如果标题写工厂或出货，画面里最好出现真实工作台、箱子或大货。</li><li>这类图适合配合好价、现货、授权、防伪、补码补色说明。</li></ul>
+              </div>
+              <div class="cover-grid">
+
+            <figure class="cover-card">
+              <a href="https://www.xiaohongshu.com/explore/69b2c018000000001b0144c9" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69b2c018000000001b0144c9.jpg" alt="例图 1：门店/货架陈列，适合讲爆款凉靴到货。" loading="lazy">
+              </a>
+              <figcaption>例图 1：门店/货架陈列，适合讲爆款凉靴到货。</figcaption>
+              <a class="note-link" href="https://www.xiaohongshu.com/explore/69b2c018000000001b0144c9" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+
+            <figure class="cover-card">
+              <a href="https://www.xiaohongshu.com/explore/69e9bad7000000001901e000" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69e9bad7000000001901e000.jpg" alt="例图 2：成箱包装，适合说明补码和现货。" loading="lazy">
+              </a>
+              <figcaption>例图 2：成箱包装，适合说明补码和现货。</figcaption>
+              <a class="note-link" href="https://www.xiaohongshu.com/explore/69e9bad7000000001901e000" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+
+            <figure class="cover-card">
+              <a href="https://www.xiaohongshu.com/explore/6a0c5ff00000000006022c1f" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/6a0c5ff00000000006022c1f.jpg" alt="例图 3：多双实物排开，适合讲工厂出货和批量现货。" loading="lazy">
+              </a>
+              <figcaption>例图 3：多双实物排开，适合讲工厂出货和批量现货。</figcaption>
+              <a class="note-link" href="https://www.xiaohongshu.com/explore/6a0c5ff00000000006022c1f" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+
+            <figure class="cover-card">
+              <a href="https://www.xiaohongshu.com/explore/69c631b60000000023010829" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69c631b60000000023010829.jpg" alt="例图 4：仓库背景手持实物，适合说明发货确定性。" loading="lazy">
+              </a>
+              <figcaption>例图 4：仓库背景手持实物，适合说明发货确定性。</figcaption>
+              <a class="note-link" href="https://www.xiaohongshu.com/explore/69c631b60000000023010829" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+
+            <figure class="cover-card">
+              <a href="https://www.xiaohongshu.com/explore/69b7b6280000000023020062" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69b7b6280000000023020062.jpg" alt="例图 5：仓库箱子和手持鞋，适合出货通知。" loading="lazy">
+              </a>
+              <figcaption>例图 5：仓库箱子和手持鞋，适合出货通知。</figcaption>
+              <a class="note-link" href="https://www.xiaohongshu.com/explore/69b7b6280000000023020062" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+              </div>
+            </section>
+
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>纯文字 / 评论反馈图</h3>
+                <p><strong>适合：</strong>适合痛点很强、用户反馈强、评论/后台消息能证明需求的款。</p>
+                <ul><li>文字要短，围绕一个问题，例如不臭不响、顾客祝福、后台消息、返图。</li><li>可以叠在真实上脚图或聊天截图上，不要做成密密麻麻的小字。</li><li>标题和画面要一致：写返图就放返图，写后台消息就放消息截图。</li></ul>
+              </div>
+              <div class="cover-grid">
+
+            <figure class="cover-card">
+              <a href="https://www.xiaohongshu.com/explore/69b9f6b20000000022002405" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69b9f6b20000000022002405.jpg" alt="例图 1：纯文字痛点开场，适合讲用户为什么需要这双鞋。" loading="lazy">
+              </a>
+              <figcaption>例图 1：纯文字痛点开场，适合讲用户为什么需要这双鞋。</figcaption>
+              <a class="note-link" href="https://www.xiaohongshu.com/explore/69b9f6b20000000022002405" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+
+            <figure class="cover-card">
+              <a href="https://www.xiaohongshu.com/explore/68523aeb000000002203513d" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/68523aeb000000002203513d.jpg" alt="例图 2：返图截图做封面，适合建立上脚信任。" loading="lazy">
+              </a>
+              <figcaption>例图 2：返图截图做封面，适合建立上脚信任。</figcaption>
+              <a class="note-link" href="https://www.xiaohongshu.com/explore/68523aeb000000002203513d" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+
+            <figure class="cover-card">
+              <a href="https://www.xiaohongshu.com/explore/69b7a087000000001a0264ed" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69b7a087000000001a0264ed.jpg" alt="例图 3：后台消息截图，适合讲真实购买反馈。" loading="lazy">
+              </a>
+              <figcaption>例图 3：后台消息截图，适合讲真实购买反馈。</figcaption>
+              <a class="note-link" href="https://www.xiaohongshu.com/explore/69b7a087000000001a0264ed" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+
+            <figure class="cover-card">
+              <a href="https://www.xiaohongshu.com/explore/6a15989700000000080333e5" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/6a15989700000000080333e5.jpg" alt="例图 4：上脚图加短文字，适合解释昵称和卖点。" loading="lazy">
+              </a>
+              <figcaption>例图 4：上脚图加短文字，适合解释昵称和卖点。</figcaption>
+              <a class="note-link" href="https://www.xiaohongshu.com/explore/6a15989700000000080333e5" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+
+            <figure class="cover-card">
+              <a href="https://www.xiaohongshu.com/explore/69e5b6e30000000021011734" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69e5b6e30000000021011734.jpg" alt="例图 5：产品图加不臭不响文字，适合痛点型洞洞鞋。" loading="lazy">
+              </a>
+              <figcaption>例图 5：产品图加不臭不响文字，适合痛点型洞洞鞋。</figcaption>
+              <a class="note-link" href="https://www.xiaohongshu.com/explore/69e5b6e30000000021011734" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+              </div>
+            </section>
+
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>真人讲解式封面</h3>
+                <p><strong>适合：</strong>适合视频讲解、尺码介绍、开箱、现货通知、2 双以上搭配推荐。</p>
+                <ul><li>人物、鞋子和标题字要同时出现，让用户一眼知道这条在讲哪双鞋。</li><li>手里拿鞋或脚边摆鞋，比只拍脸更适合商家内容。</li><li>适合讲尺码、试穿、平替、汗脚、旅游、现货这些需要解释的卖点。</li></ul>
+              </div>
+              <div class="cover-grid">
+
+            <figure class="cover-card">
+              <a href="https://www.xiaohongshu.com/explore/69f9f693000000003502b560" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69f9f693000000003502b560.jpg" alt="例图 1：人物拿拖鞋讲推荐，适合口播式种草。" loading="lazy">
+              </a>
+              <figcaption>例图 1：人物拿拖鞋讲推荐，适合口播式种草。</figcaption>
+              <a class="note-link" href="https://www.xiaohongshu.com/explore/69f9f693000000003502b560" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+
+            <figure class="cover-card">
+              <a href="https://www.xiaohongshu.com/explore/69d4af16000000001a02f503" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69d4af16000000001a02f503.jpg" alt="例图 2：人物坐着展示多双鞋，适合讲尺码和系列。" loading="lazy">
+              </a>
+              <figcaption>例图 2：人物坐着展示多双鞋，适合讲尺码和系列。</figcaption>
+              <a class="note-link" href="https://www.xiaohongshu.com/explore/69d4af16000000001a02f503" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+
+            <figure class="cover-card">
+              <a href="https://www.xiaohongshu.com/explore/68d63dd8000000000e00dcdc" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/68d63dd8000000000e00dcdc.jpg" alt="例图 3：人物手持洞洞鞋，适合旅游场景分享。" loading="lazy">
+              </a>
+              <figcaption>例图 3：人物手持洞洞鞋，适合旅游场景分享。</figcaption>
+              <a class="note-link" href="https://www.xiaohongshu.com/explore/68d63dd8000000000e00dcdc" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+
+            <figure class="cover-card">
+              <a href="https://www.xiaohongshu.com/explore/69ff2f320000000037037fdd" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69ff2f320000000037037fdd.jpg" alt="例图 4：人物拿鞋强调可两穿，适合讲结构和用法。" loading="lazy">
+              </a>
+              <figcaption>例图 4：人物拿鞋强调可两穿，适合讲结构和用法。</figcaption>
+              <a class="note-link" href="https://www.xiaohongshu.com/explore/69ff2f320000000037037fdd" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+
+            <figure class="cover-card">
+              <a href="https://www.xiaohongshu.com/explore/69fe8529000000001a02ce6a" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69fe8529000000001a02ce6a.jpg" alt="例图 5：人物拿鞋配大标题，适合讲汗脚和夏日搭配。" loading="lazy">
+              </a>
+              <figcaption>例图 5：人物拿鞋配大标题，适合讲汗脚和夏日搭配。</figcaption>
+              <a class="note-link" href="https://www.xiaohongshu.com/explore/69fe8529000000001a02ce6a" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+              </div>
+            </section>
+
+    </section>
+  </main>
+</body>
+</html>

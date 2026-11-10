@@ -1,0 +1,662 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>男装衬衫商笔内容教程</title>
+  <style>
+    :root {
+      --ink:#1d2325;
+      --muted:#677176;
+      --line:#e0e4e2;
+      --paper:#f8f6ef;
+      --soft:#eef4f0;
+      --white:#fffefb;
+      --green:#286855;
+      --rust:#9a5b3d;
+      --navy:#314f69;
+      --gold:#b18335;
+    }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body {
+      margin:0;
+      font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",Arial,sans-serif;
+      color:var(--ink);
+      background:var(--paper);
+      line-height:1.72;
+      letter-spacing:0;
+    }
+    a { color:inherit; }
+    .hero {
+      min-height:78vh;
+      display:flex;
+      align-items:end;
+      padding:54px 26px 28px;
+      color:white;
+      background:
+        linear-gradient(90deg, rgba(24,29,31,.88), rgba(40,104,85,.64) 52%, rgba(177,131,53,.36)),
+        url("outputs/covers/69f0a3ab0000000038020b74.jpg") center 42% / cover no-repeat;
+    }
+    .hero-inner, main { width:100%; max-width:1180px; margin:0 auto; }
+    .eyebrow { font-size:14px; opacity:.92; margin:0 0 10px; font-weight:760; }
+    h1 { font-size:clamp(36px, 6vw, 70px); line-height:1.04; margin:0 0 16px; letter-spacing:0; max-width:980px; }
+    .hero p { max-width:820px; margin:0; font-size:18px; opacity:.94; }
+    .nav {
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px;
+      padding:22px 0 0;
+    }
+    .nav a {
+      display:inline-flex;
+      align-items:center;
+      min-height:36px;
+      padding:7px 13px;
+      border:1px solid rgba(255,255,255,.58);
+      border-radius:999px;
+      text-decoration:none;
+      font-size:14px;
+      background:rgba(255,255,255,.16);
+      backdrop-filter:blur(8px);
+    }
+    main { padding:34px 24px 72px; }
+    .section-title {
+      display:flex;
+      align-items:end;
+      justify-content:space-between;
+      gap:20px;
+      margin:42px 0 18px;
+      border-bottom:1px solid var(--line);
+      padding-bottom:12px;
+    }
+    .section-title h2 { margin:0; font-size:30px; line-height:1.2; }
+    .section-title p { margin:0; max-width:640px; color:var(--muted); font-size:15px; }
+    .grid-2 {
+      display:grid;
+      grid-template-columns:repeat(2, minmax(0,1fr));
+      gap:16px;
+      min-width:0;
+    }
+    .lesson-card, .cutin-card, .sb-card {
+      background:var(--white);
+      border:1px solid var(--line);
+      border-radius:8px;
+      padding:18px;
+      min-width:0;
+      box-shadow:0 8px 22px rgba(33,40,39,.05);
+    }
+    h3 { margin:0 0 10px; font-size:20px; line-height:1.28; }
+    p { overflow-wrap:anywhere; }
+    .lesson-card p, .cutin-card p, .sb-card p { margin:8px 0; color:#34393b; }
+    .examples {
+      display:flex;
+      flex-direction:column;
+      gap:8px;
+      margin-top:12px;
+    }
+    .title-example {
+      display:block;
+      padding:10px 12px;
+      border-radius:6px;
+      background:var(--soft);
+      border:1px solid #d8e2db;
+      text-decoration:none;
+      color:#253f37;
+      font-size:14px;
+      line-height:1.5;
+      overflow-wrap:anywhere;
+    }
+    .title-example:hover { border-color:#95b0a4; background:#e7f0ea; }
+    .sb-card .buy-point {
+      color:var(--green);
+      font-weight:760;
+      margin-bottom:12px;
+    }
+    dl {
+      display:grid;
+      grid-template-columns:86px minmax(0,1fr);
+      gap:6px 10px;
+      margin:10px 0;
+      font-size:14px;
+    }
+    dt { color:var(--rust); font-weight:760; }
+    dd { margin:0; color:#3b4042; min-width:0; overflow-wrap:anywhere; }
+    .image-section {
+      display:grid;
+      grid-template-columns:minmax(240px,320px) minmax(0,1fr);
+      gap:18px;
+      padding:20px 0;
+      border-bottom:1px solid var(--line);
+    }
+    .image-copy {
+      position:sticky;
+      top:12px;
+      align-self:start;
+      background:var(--paper);
+      padding-right:8px;
+    }
+    .image-copy ul { padding-left:20px; margin:10px 0 0; color:#3b4042; }
+    .image-grid {
+      display:grid;
+      grid-template-columns:repeat(5, minmax(0,1fr));
+      gap:12px;
+      min-width:0;
+    }
+    .image-card {
+      background:var(--white);
+      border:1px solid var(--line);
+      border-radius:8px;
+      overflow:hidden;
+      min-width:0;
+      box-shadow:0 8px 20px rgba(33,40,39,.05);
+    }
+    .image-card img {
+      display:block;
+      width:100%;
+      aspect-ratio:3/4;
+      object-fit:cover;
+      background:#eef0ec;
+    }
+    .image-caption { padding:10px 10px 4px; font-size:13px; line-height:1.45; color:#3d4244; }
+    .image-caption strong { display:block; color:var(--green); margin-bottom:2px; }
+    .image-caption span { overflow-wrap:anywhere; }
+    .source-link {
+      display:inline-flex;
+      margin:4px 10px 12px;
+      color:var(--navy);
+      font-size:12px;
+      text-decoration:none;
+      border-bottom:1px solid currentColor;
+    }
+    .note {
+      margin:30px 0 0;
+      padding:16px 18px;
+      background:#fff7ec;
+      border:1px solid #ead7ba;
+      border-radius:8px;
+      color:#5b3f28;
+    }
+    @media (max-width: 960px) {
+      .grid-2 { grid-template-columns:1fr; }
+      .section-title { align-items:start; flex-direction:column; }
+      .image-section { grid-template-columns:1fr; }
+      .image-copy { position:static; padding-right:0; }
+      .image-grid { grid-template-columns:repeat(3, minmax(0,1fr)); }
+      .hero { min-height:72vh; }
+    }
+    @media (max-width: 560px) {
+      .hero { min-height:68vh; padding:40px 18px 22px; }
+      main { padding:24px 14px 52px; }
+      h1 { font-size:36px; }
+      .hero p { font-size:16px; }
+      .section-title h2 { font-size:25px; }
+      .image-grid { grid-template-columns:repeat(2, minmax(0,1fr)); gap:10px; }
+      .lesson-card, .cutin-card, .sb-card { padding:15px; }
+      dl { grid-template-columns:1fr; }
+      dt { margin-top:4px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">小红书男装衬衫商笔内容教程</p>
+      <h1>把一件衬衫讲成“清爽、有质感、好打理、穿出去体面”</h1>
+      <p>男装衬衫不要只写高级百搭，要把面料体感、抗皱免烫、颜色风格、细节工艺、身材适配、好价证据和场景穿搭讲清楚。下面每个方法都配真实笔记例子，可以直接点开学习。</p>
+      <nav class="nav"><a href="#通用标题技巧">通用标题技巧</a><a href="#不同切入点标题教程">不同切入点标题教程</a><a href="#不同卖点买点">不同卖点买点</a><a href="#商品图拍摄形式教程">商品图拍摄形式教程</a></nav>
+    </div>
+  </header>
+  <main>
+    <section id="通用标题技巧">
+      <div class="section-title">
+        <h2>通用标题技巧</h2>
+        <p>衬衫标题要先解决用户的判断问题：夏天闷不闷、通勤皱不皱、穿上是否干净有型、低价是否仍有质感。</p>
+      </div>
+      <div class="grid-2">
+            <article class="lesson-card">
+              <h3>面料词一定要翻译成体感</h3>
+              <p><b>具体怎么写：</b>写亚麻、汉麻、桑蚕丝、牛津纺、莫代尔时，同句接清爽、透气、不贴身、垂顺、细腻或有支撑。</p>
+              <p><b>适合什么卖点：</b>亚麻衬衫、汉麻套装、桑蚕丝白衬衫、牛津纺长袖、莫代尔抗皱款。</p>
+              <p><b>为什么管用：</b>衬衫用户不一定懂面料名，但会立刻判断夏天闷不闷、通勤皱不皱、上身有没有质感。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/68a48b36000000001d037356" target="_blank" rel="noopener">雨露 &amp; 亚麻，这样搭成套不想当靓仔都难！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/67c41b42000000002602fc15" target="_blank" rel="noopener">-这件亚麻衬衫，细节一定惊艳到你！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69bced59000000001b001418" target="_blank" rel="noopener">“懂行的才懂，亚麻的条纹到底多难做”</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69a19f37000000002602d34f" target="_blank" rel="noopener">不费力的高级感！100%亚麻假两件衬衫👔</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69bbd42a000000001a024ea9" target="_blank" rel="noopener">柔蓝绅士 | 一片领 · 南法100%亚麻衬衫</a></div>
+            </article>
+
+            <article class="lesson-card">
+              <h3>抗皱免烫要写成省心结果</h3>
+              <p><b>具体怎么写：</b>不要只写免烫，可以写不起褶、穿一天平整、通勤不尴尬、洗完好打理、办公室也有型。</p>
+              <p><b>适合什么卖点：</b>商务衬衫、200支/230支、莫代尔抗皱、通勤衬衫和长袖基础款。</p>
+              <p><b>为什么管用：</b>衬衫最容易被担心皱、塌、显廉价，标题要先帮用户解决穿出去的焦虑。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69a44fae0000000015039772" target="_blank" rel="noopener">终于做出这种不起褶子的衬衫啦🟟</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6901dfbb000000000402a7ff" target="_blank" rel="noopener">领导说💰100多的衬衫竟然穿出1K➕的质感🤣</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68bff586000000001c033b7f" target="_blank" rel="noopener">终于悟了！抗皱衬衫4个颜色这样选不出错了</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69032bae00000000050022e0" target="_blank" rel="noopener">对比了棉衬衫，我更喜欢这件抗皱的莫代尔</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69b25039000000000c015ac1" target="_blank" rel="noopener">衬衫还得买这种，穿一天还是平平整整的不皱</a></div>
+            </article>
+
+            <article class="lesson-card">
+              <h3>白衬衫和蓝衬衫要绑定风格场景</h3>
+              <p><b>具体怎么写：</b>写白衬衫、蓝衬衫时，最好接少年感、cleanfit、通勤、蓝白搭配、显白、夏天干净。</p>
+              <p><b>适合什么卖点：</b>白衬衫、蓝衬衫、条纹衬衫、浅色通勤款、春夏清爽款。</p>
+              <p><b>为什么管用：</b>颜色本身太基础，用户需要知道买回去能穿成什么气质、搭什么裤子、适合什么场合。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/68525229000000000f032c5a" target="_blank" rel="noopener">夏日少年感穿搭🧊蓝衬衫➕白裤 绝了❗️</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69f0a3ab0000000038020b74" target="_blank" rel="noopener">~一件白衬衫，整个夏天的干净~</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69fdea9e0000000038022078" target="_blank" rel="noopener">🧢谁懂啊！这蓝色衬衫也太显白了叭！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/684e9a6a000000000303aef6" target="_blank" rel="noopener">清爽少年感穿搭！！蓝➕白绝了…</a><a class="title-example" href="https://www.xiaohongshu.com/explore/697096d8000000001a02f13f" target="_blank" rel="noopener">谁懂啊…这件白衬衫穿出了我想要的少年感！</a></div>
+            </article>
+
+            <article class="lesson-card">
+              <h3>好价要加质感证据</h3>
+              <p><b>具体怎么写：</b>写 69、59、几十元、100 多时，同句补上面料、商场质感、细节、原版、穿到单位有面儿。</p>
+              <p><b>适合什么卖点：</b>低价引流款、库存清仓、工厂货、活动价、同款平替和福利款。</p>
+              <p><b>为什么管用：</b>便宜衬衫容易被怀疑薄、皱、土；用质感证据能把低价变成捡漏，而不是廉价。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/6967a8d6000000000e03cb14" target="_blank" rel="noopener">我去!!!被我花69💰买到真东西了 这衬衫绝了</a><a class="title-example" href="https://www.xiaohongshu.com/explore/67eebb0b000000001c00618c" target="_blank" rel="noopener">Vocal‼️Vocal‼️几十💰的条纹衬衫又回购了件</a><a class="title-example" href="https://www.xiaohongshu.com/explore/697c8619000000001a03024f" target="_blank" rel="noopener">6⃣️9⃣️能买到的衬衫，我好喜欢！！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/695a59a8000000001d03e686" target="_blank" rel="noopener">69💰买到了商场里价值199的衬衫！！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69b28dea000000002202fc4b" target="_blank" rel="noopener">阿联酋毁约全清了！老美衬衫59块</a></div>
+            </article>
+
+            <article class="lesson-card">
+              <h3>工艺细节要说清楚看哪里</h3>
+              <p><b>具体怎么写：</b>门襟、领型、袖口、条纹对位、针脚、后背、内里、原版细节都可以直接前置。</p>
+              <p><b>适合什么卖点：</b>有版型和做工优势的衬衫、原版复刻、设计款、条纹亚麻、商务高支衬衫。</p>
+              <p><b>为什么管用：</b>衬衫的差异常常藏在小处，标题点出细节，用户才会愿意点进去看图。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69d0d0dc000000002202b955" target="_blank" rel="noopener">~每一处细节，都试了很多遍~</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69be58e7000000001a0300b2" target="_blank" rel="noopener">~衬衫好不好，翻过来看就知道。~</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69d0d171000000002003881d" target="_blank" rel="noopener">~原版的灵魂，藏在每一毫米的细节里~</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69c26d92000000002102d21a" target="_blank" rel="noopener">~这件衬衫的门襟是斜的~</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6712b274000000001b013a5d" target="_blank" rel="noopener">细节决定胜负，凭什么吉國武80支卖199</a></div>
+            </article>
+
+            <article class="lesson-card">
+              <h3>风格身份要比品名更早出现</h3>
+              <p><b>具体怎么写：</b>可以写学院风、老钱度假、夏威夷、海岛、少年感、新中式、成熟男人、男友穿搭。</p>
+              <p><b>适合什么卖点：</b>领带衬衫、亚麻度假衬衫、夏威夷衬衫、新中式衬衫、复古格纹款。</p>
+              <p><b>为什么管用：</b>衬衫不是只解决穿衣，更是在替用户选择一种身份感和场景感。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69fb2fb6000000003701ee3a" target="_blank" rel="noopener">🔵Vintage 『Campus Blue』 学院风领带衬衫</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69b14a0e000000001600b34e" target="_blank" rel="noopener">WRH.301/春夏老钱度假风亚麻衬衫搭配</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69a4253a000000002602c2ba" target="_blank" rel="noopener">布克兄弟👕牛津纺衬衫大降价少年感拉满！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6827ff16000000000303c34d" target="_blank" rel="noopener">海岛度假穿什么？度假感穿搭合集分享🥥🌴</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68c07985000000001b035886" target="_blank" rel="noopener">🏝️好期待夏天的夏威夷海边度假衬衫</a></div>
+            </article>
+
+            <article class="lesson-card">
+              <h3>通勤款要给出正式但不油腻的理由</h3>
+              <p><b>具体怎么写：</b>写通勤、订婚、商务、办公室时，要接高智感、干净、挺括、领型、面料和不费力。</p>
+              <p><b>适合什么卖点：</b>商务长袖、纽扣领、牛津纺、200支缎面、天丝混纺、通勤套装。</p>
+              <p><b>为什么管用：</b>男装衬衫用户常怕太正式、太老气或太销售感，标题要说明它为什么自然高级。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69a25f5b000000000d009780" target="_blank" rel="noopener">春夏通勤穿搭｜那不勒斯条纹亚麻衬衫</a><a class="title-example" href="https://www.xiaohongshu.com/explore/683d94cf000000002100137a" target="_blank" rel="noopener">男生订婚这样穿也太帅了吧</a><a class="title-example" href="https://www.xiaohongshu.com/explore/673a00c9000000003c0145ba" target="_blank" rel="noopener">商务衬衫到这真的可以了、200支缎面</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69b41535000000001a022f4a" target="_blank" rel="noopener">果绿春夏 · 鲁泰200S | 通勤纽扣领衬衫</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68b833f9000000001c00e054" target="_blank" rel="noopener">OXFREAK「天丝混纺 高智感通勤」工装衬衫</a></div>
+            </article>
+
+            <article class="lesson-card">
+              <h3>身材适配要写上身变化</h3>
+              <p><b>具体怎么写：</b>写胖男生、微胖、遮肉、宽松、正肩、短袖衬衫时，要接不尴尬、显瘦、清爽、比例更好。</p>
+              <p><b>适合什么卖点：</b>微胖男装、宽松衬衫、短袖衬衫、叠穿外套、棉麻套装。</p>
+              <p><b>为什么管用：</b>衬衫版型强适配，用户先判断自己穿会不会紧、皱、显肚子或没精神。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/67db93f7000000000900de25" target="_blank" rel="noopener">夏天衣柜里不能少的Cleanfit短袖衬衫</a><a class="title-example" href="https://www.xiaohongshu.com/explore/687f4228000000000d01b225" target="_blank" rel="noopener">胖男生穿衬衫也能做到一点不尴尬！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6890b51d00000000030263de" target="_blank" rel="noopener">干净清爽就是我的菜～～～</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69e6aacc000000001a025e52" target="_blank" rel="noopener">不闷不皱不贴身「马尔代夫蓝」穿上就脱不下来</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69be7e76000000001a028121" target="_blank" rel="noopener">被男朋友这一身给清爽到了🙈</a></div>
+            </article>
+            </div>
+    </section>
+    <section id="不同切入点标题教程">
+      <div class="section-title">
+        <h2>不同切入点标题教程</h2>
+        <p>不同货盘用不同标题公式：麻料讲清爽，商务讲省心，白蓝基础款讲干净，设计款讲身份和场景。</p>
+      </div>
+      <div class="grid-2">
+            <article class="cutin-card">
+              <h3>亚麻 / 汉麻清爽切入</h3>
+              <p><b>适合商家：</b>适合亚麻衬衫、汉麻衬衫、棉麻套装、夏季短袖衬衫和度假风货盘。</p>
+              <p><b>核心公式：</b>面料名 + 夏季场景 + 清爽体感</p>
+              <p><b>标题里要写清楚：</b>写透气、清爽、会呼吸、不贴身、松弛感、夏天、春夏、套装和颜色。</p>
+              <p><b>不要这样写：</b>不要只写亚麻衬衫，用户需要知道它为什么比普通衬衫更适合夏天。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/68a48b36000000001d037356" target="_blank" rel="noopener">雨露 &amp; 亚麻，这样搭成套不想当靓仔都难！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69f1c45d000000001f00756c" target="_blank" rel="noopener">夏季亚麻穿搭天花板｜鼠尾草绿太绝了</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69cac61a000000001a022cd2" target="_blank" rel="noopener">~汉麻衬衫+汉麻裤，一套就够了~</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69e2c142000000001a020c65" target="_blank" rel="noopener">100汉麻短套装，解决夏天不显高级的穿搭焦虑</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69ded5a9000000002102ed41" target="_blank" rel="noopener">自留款｜北欧蓝100汉麻，不费力上身直接封神</a></div>
+            </article>
+
+            <article class="cutin-card">
+              <h3>白衬衫 / 蓝衬衫基础款切入</h3>
+              <p><b>适合商家：</b>适合白衬衫、蓝衬衫、浅色衬衫、条纹衬衫、cleanfit 和少年感穿搭。</p>
+              <p><b>核心公式：</b>颜色 + 穿搭风格 + 上身结果</p>
+              <p><b>标题里要写清楚：</b>写白、蓝、蓝白、显白、干净、少年感、通勤、百搭和夏天。</p>
+              <p><b>不要这样写：</b>不要只说基础百搭，基础颜色要给出可复制的穿搭方向。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69f0a3ab0000000038020b74" target="_blank" rel="noopener">~一件白衬衫，整个夏天的干净~</a><a class="title-example" href="https://www.xiaohongshu.com/explore/684e9a6a000000000303aef6" target="_blank" rel="noopener">清爽少年感穿搭！！蓝➕白绝了…</a><a class="title-example" href="https://www.xiaohongshu.com/explore/697096d8000000001a02f13f" target="_blank" rel="noopener">谁懂啊…这件白衬衫穿出了我想要的少年感！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69b62a4f000000002301c82b" target="_blank" rel="noopener">经典纯白·鲁泰200S | 18针品质衬衫【福利款】</a><a class="title-example" href="https://www.xiaohongshu.com/explore/699289db000000000d00b3d0" target="_blank" rel="noopener">GENTLE 260支 ｜奢华经典·浅青蓝衬衫</a></div>
+            </article>
+
+            <article class="cutin-card">
+              <h3>抗皱免烫 / 商务通勤切入</h3>
+              <p><b>适合商家：</b>适合免烫衬衫、莫代尔、牛津纺、200支/230支、商务长袖和办公室通勤款。</p>
+              <p><b>核心公式：</b>通勤痛点 + 面料或参数 + 平整体面结果</p>
+              <p><b>标题里要写清楚：</b>写抗皱、免烫、不起褶、不皱、200支、平整、通勤和省心。</p>
+              <p><b>不要这样写：</b>不要只写商务正装，用户更关心穿一天是否体面、好不好打理。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/68bff586000000001c033b7f" target="_blank" rel="noopener">终于悟了！抗皱衬衫4个颜色这样选不出错了</a><a class="title-example" href="https://www.xiaohongshu.com/explore/673a00c9000000003c0145ba" target="_blank" rel="noopener">商务衬衫到这真的可以了、200支缎面</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69032bae00000000050022e0" target="_blank" rel="noopener">对比了棉衬衫，我更喜欢这件抗皱的莫代尔</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69afba560000000028009dfb" target="_blank" rel="noopener">穿衬衫的季节到了，还是这件免烫的衬衫香</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69b25039000000000c015ac1" target="_blank" rel="noopener">衬衫还得买这种，穿一天还是平平整整的不皱</a></div>
+            </article>
+
+            <article class="cutin-card">
+              <h3>细节工艺 / 原版质感切入</h3>
+              <p><b>适合商家：</b>适合强调版型、做工、原版、门襟、领型、针脚、条纹对位和高支面料的商家。</p>
+              <p><b>核心公式：</b>细节位置 + 做工难点 + 质感结果</p>
+              <p><b>标题里要写清楚：</b>写每一处细节、翻过来看、每一毫米、门襟是斜的、18针、80支。</p>
+              <p><b>不要这样写：</b>不要泛泛说高级，要告诉用户高级具体体现在衣服哪里。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/66f56a21000000002c02d9a2" target="_blank" rel="noopener">雷大大穿了10年不腻的衬衫，我做的。</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69d0d0dc000000002202b955" target="_blank" rel="noopener">~每一处细节，都试了很多遍~</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69be58e7000000001a0300b2" target="_blank" rel="noopener">~衬衫好不好，翻过来看就知道。~</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69d0d171000000002003881d" target="_blank" rel="noopener">~原版的灵魂，藏在每一毫米的细节里~</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6712b274000000001b013a5d" target="_blank" rel="noopener">细节决定胜负，凭什么吉國武80支卖199</a></div>
+            </article>
+
+            <article class="cutin-card">
+              <h3>好价 / 质价比切入</h3>
+              <p><b>适合商家：</b>适合 59/69 元衬衫、清仓福利、工厂货、原版平替、活动价和库存现货。</p>
+              <p><b>核心公式：</b>价格锚点 + 质感证据 + 现在值得买</p>
+              <p><b>标题里要写清楚：</b>写 69、59、几十、100多、商场 199、1K+ 质感、真东西和回购。</p>
+              <p><b>不要这样写：</b>不要只有低价，衬衫好价必须同时证明面料和细节没有垮。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/6967a8d6000000000e03cb14" target="_blank" rel="noopener">我去!!!被我花69💰买到真东西了 这衬衫绝了</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6901dfbb000000000402a7ff" target="_blank" rel="noopener">领导说💰100多的衬衫竟然穿出1K➕的质感🤣</a><a class="title-example" href="https://www.xiaohongshu.com/explore/697c8619000000001a03024f" target="_blank" rel="noopener">6⃣️9⃣️能买到的衬衫，我好喜欢！！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/695a59a8000000001d03e686" target="_blank" rel="noopener">69💰买到了商场里价值199的衬衫！！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69b28dea000000002202fc4b" target="_blank" rel="noopener">阿联酋毁约全清了！老美衬衫59块</a></div>
+            </article>
+
+            <article class="cutin-card">
+              <h3>少年感 / 男友穿搭切入</h3>
+              <p><b>适合商家：</b>适合学院风、蓝白搭配、男友穿搭、女生帮男生选衣、约会和日常通勤款。</p>
+              <p><b>核心公式：</b>关系或风格视角 + 单品颜色 + 清爽上身结果</p>
+              <p><b>标题里要写清楚：</b>写少年感、男朋友、对象、蓝白、清爽、男装女穿和直接照抄。</p>
+              <p><b>不要这样写：</b>不要只写男生衬衫，封面和标题要让用户看到穿上后的状态。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/68525229000000000f032c5a" target="_blank" rel="noopener">夏日少年感穿搭🧊蓝衬衫➕白裤 绝了❗️</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69a4253a000000002602c2ba" target="_blank" rel="noopener">布克兄弟👕牛津纺衬衫大降价少年感拉满！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/684e9a6a000000000303aef6" target="_blank" rel="noopener">清爽少年感穿搭！！蓝➕白绝了…</a><a class="title-example" href="https://www.xiaohongshu.com/explore/689b99bb000000001d02250e" target="_blank" rel="noopener">被问爆💥｜男生韩系松弛感穿搭公式来了‼️</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69be7e76000000001a028121" target="_blank" rel="noopener">被男朋友这一身给清爽到了🙈</a></div>
+            </article>
+
+            <article class="cutin-card">
+              <h3>度假 / 夏威夷 / 海岛切入</h3>
+              <p><b>适合商家：</b>适合夏威夷衬衫、印花短袖衬衫、亚麻度假衬衫、海岛穿搭和旅行套装。</p>
+              <p><b>核心公式：</b>目的地氛围 + 衬衫图案或面料 + 出片结果</p>
+              <p><b>标题里要写清楚：</b>写夏威夷、海岛、马尔代夫蓝、南法、度假、松弛感和穿搭合集。</p>
+              <p><b>不要这样写：</b>不要只写花衬衫，用户要知道它适合去哪里、怎么搭、会不会显土。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/6a0840e30000000035023895" target="_blank" rel="noopener">这不妥妥夏季夏威夷衬衫的代表</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6827ff16000000000303c34d" target="_blank" rel="noopener">海岛度假穿什么？度假感穿搭合集分享🥥🌴</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68c07985000000001b035886" target="_blank" rel="noopener">🏝️好期待夏天的夏威夷海边度假衬衫</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6a0dc8ed0000000007024ed9" target="_blank" rel="noopener">咖棕条纹亚麻｜自带南法松弛感的夏日搭配</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69b14a0e000000001600b34e" target="_blank" rel="noopener">WRH.301/春夏老钱度假风亚麻衬衫搭配</a></div>
+            </article>
+
+            <article class="cutin-card">
+              <h3>设计感 / 新中式切入</h3>
+              <p><b>适合商家：</b>适合镂空衬衫、盘扣、亨利领、小狗图案、新中式和有廓形设计的衬衫。</p>
+              <p><b>核心公式：</b>设计点 + 风格身份 + 不普通的理由</p>
+              <p><b>标题里要写清楚：</b>写镂空、盘扣、亨利领、新中式、小狗、花衬衫和设计感。</p>
+              <p><b>不要这样写：</b>不要只堆设计名，要说明这个设计让用户看起来更干净、更松弛或更有辨识度。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69ca57350000000021012bc0" target="_blank" rel="noopener">阿德里安同款镂空衬衫已到位！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69ec004c000000003502e32f" target="_blank" rel="noopener">🐕这件小狗衬衫真的好有设计感 太爱了</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69c0e348000000002102c366" target="_blank" rel="noopener">“亨利领的松弛感，一件衬衫就够了”</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6835740b0000000021009163" target="_blank" rel="noopener">新中式衬衫，简单干净的高级感！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6a014be200000000360032d9" target="_blank" rel="noopener">新款预告｜这花衬衫我先冲了！</a></div>
+            </article>
+            </div>
+    </section>
+    <section id="不同卖点买点">
+      <div class="section-title">
+        <h2>不同卖点买点</h2>
+        <p>卖点是面料、版型、细节、颜色和价格；买点是用户在通勤、度假、约会、办公室和日常搭配里为什么需要它。</p>
+      </div>
+      <div class="grid-2">
+            <article class="sb-card">
+              <h3>亚麻汉麻让夏季衬衫更清爽</h3>
+              <p class="buy-point">用户想夏天穿得体面，但怕衬衫闷、贴身、出汗后尴尬。</p>
+              <dl>
+                <dt>适合人群</dt><dd>夏季通勤、度假出行、怕热男生、喜欢松弛感穿搭和棉麻套装用户。</dd>
+                <dt>标题怎么写</dt><dd>用亚麻、汉麻、会呼吸、不贴身、清爽、风凉和春夏这些词承接体感。</dd>
+                <dt>内容怎么证明</dt><dd>拍真人上身、面料纹理、袖口透气感、户外自然光和套装穿搭。</dd>
+                <dt>可复用表达</dt><dd>会呼吸 / 风凉清爽 / 不贴身 / 汉麻套装 / 亚麻天花板 / 南法松弛感</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/68a48b36000000001d037356" target="_blank" rel="noopener">雨露 &amp; 亚麻，这样搭成套不想当靓仔都难！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69a19f37000000002602d34f" target="_blank" rel="noopener">不费力的高级感！100%亚麻假两件衬衫👔</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69f1c45d000000001f00756c" target="_blank" rel="noopener">夏季亚麻穿搭天花板｜鼠尾草绿太绝了</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69cac61a000000001a022cd2" target="_blank" rel="noopener">~汉麻衬衫+汉麻裤，一套就够了~</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69ded5a9000000002102ed41" target="_blank" rel="noopener">自留款｜北欧蓝100汉麻，不费力上身直接封神</a></div>
+            </article>
+
+            <article class="sb-card">
+              <h3>抗皱免烫让通勤更省心</h3>
+              <p class="buy-point">用户不想熨衣服，也怕坐一天后衬衫皱成一团、开会约会不体面。</p>
+              <dl>
+                <dt>适合人群</dt><dd>办公室通勤、商务休闲、学生实习、成熟男士和需要长袖衬衫的人群。</dd>
+                <dt>标题怎么写</dt><dd>把不皱、不起褶、穿一天平整、200支、莫代尔、免烫写成省心结果。</dd>
+                <dt>内容怎么证明</dt><dd>拍折叠恢复、坐下起身、衣身平整度、领口门襟和通勤全身照。</dd>
+                <dt>可复用表达</dt><dd>穿一天还是平整 / 抗皱免烫 / 不起褶 / 办公室体面 / 省心衬衫</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69a44fae0000000015039772" target="_blank" rel="noopener">终于做出这种不起褶子的衬衫啦🟟</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68bff586000000001c033b7f" target="_blank" rel="noopener">终于悟了！抗皱衬衫4个颜色这样选不出错了</a><a class="title-example" href="https://www.xiaohongshu.com/explore/673a00c9000000003c0145ba" target="_blank" rel="noopener">商务衬衫到这真的可以了、200支缎面</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69032bae00000000050022e0" target="_blank" rel="noopener">对比了棉衬衫，我更喜欢这件抗皱的莫代尔</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69b25039000000000c015ac1" target="_blank" rel="noopener">衬衫还得买这种，穿一天还是平平整整的不皱</a></div>
+            </article>
+
+            <article class="sb-card">
+              <h3>白蓝基础色更容易穿出干净感</h3>
+              <p class="buy-point">用户想买一件安全、不出错、能搭裤子的衬衫，但怕像工服或太正式。</p>
+              <dl>
+                <dt>适合人群</dt><dd>蓝白穿搭、cleanfit、少年感、通勤入门、约会和男友穿搭。</dd>
+                <dt>标题怎么写</dt><dd>颜色词要接干净、显白、少年感、蓝白、通勤、白裤和清爽。</dd>
+                <dt>内容怎么证明</dt><dd>拍全身搭配，裤子、鞋和场景都要出现，让用户直接照抄。</dd>
+                <dt>可复用表达</dt><dd>整个夏天的干净 / 蓝白绝了 / 显白 / 少年感拉满 / cleanfit短袖衬衫</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/68525229000000000f032c5a" target="_blank" rel="noopener">夏日少年感穿搭🧊蓝衬衫➕白裤 绝了❗️</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69f0a3ab0000000038020b74" target="_blank" rel="noopener">~一件白衬衫，整个夏天的干净~</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69fdea9e0000000038022078" target="_blank" rel="noopener">🧢谁懂啊！这蓝色衬衫也太显白了叭！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/684e9a6a000000000303aef6" target="_blank" rel="noopener">清爽少年感穿搭！！蓝➕白绝了…</a><a class="title-example" href="https://www.xiaohongshu.com/explore/697096d8000000001a02f13f" target="_blank" rel="noopener">谁懂啊…这件白衬衫穿出了我想要的少年感！</a></div>
+            </article>
+
+            <article class="sb-card">
+              <h3>细节工艺能撑起高级感</h3>
+              <p class="buy-point">用户愿意为好衬衫买单，但需要看到不是普通版型换个说法。</p>
+              <dl>
+                <dt>适合人群</dt><dd>质感党、商务男士、原版复刻用户、条纹控和高支面料用户。</dd>
+                <dt>标题怎么写</dt><dd>把门襟、领型、袖口、针脚、条纹对位和内里这些细节写出来。</dd>
+                <dt>内容怎么证明</dt><dd>拍近景、翻面、走线、领口、纽扣、条纹对位和真人上身对比。</dd>
+                <dt>可复用表达</dt><dd>翻过来看 / 每一毫米 / 细节决定胜负 / 门襟是斜的 / 18针品质</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69d0d0dc000000002202b955" target="_blank" rel="noopener">~每一处细节，都试了很多遍~</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69be58e7000000001a0300b2" target="_blank" rel="noopener">~衬衫好不好，翻过来看就知道。~</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69d0d171000000002003881d" target="_blank" rel="noopener">~原版的灵魂，藏在每一毫米的细节里~</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69c26d92000000002102d21a" target="_blank" rel="noopener">~这件衬衫的门襟是斜的~</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6712b274000000001b013a5d" target="_blank" rel="noopener">细节决定胜负，凭什么吉國武80支卖199</a></div>
+            </article>
+
+            <article class="sb-card">
+              <h3>好价货盘需要把便宜讲成捡漏</h3>
+              <p class="buy-point">用户想低价入手，但最怕买到薄、皱、没型、没质感的衬衫。</p>
+              <dl>
+                <dt>适合人群</dt><dd>价格敏感用户、学生党、通勤入门、活动福利、清仓现货和工厂货用户。</dd>
+                <dt>标题怎么写</dt><dd>价格锚点后面接真东西、商场质感、1K+质感、回购和单位有面儿。</dd>
+                <dt>内容怎么证明</dt><dd>拍吊牌、包装、成衣厚度、实穿质感、仓库现货和价格对比。</dd>
+                <dt>可复用表达</dt><dd>69买到真东西 / 59块老美衬衫 / 100多穿出1K质感 / 回购 / 商场199</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/6967a8d6000000000e03cb14" target="_blank" rel="noopener">我去!!!被我花69💰买到真东西了 这衬衫绝了</a><a class="title-example" href="https://www.xiaohongshu.com/explore/67eebb0b000000001c00618c" target="_blank" rel="noopener">Vocal‼️Vocal‼️几十💰的条纹衬衫又回购了件</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6901dfbb000000000402a7ff" target="_blank" rel="noopener">领导说💰100多的衬衫竟然穿出1K➕的质感🤣</a><a class="title-example" href="https://www.xiaohongshu.com/explore/697c8619000000001a03024f" target="_blank" rel="noopener">6⃣️9⃣️能买到的衬衫，我好喜欢！！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69b28dea000000002202fc4b" target="_blank" rel="noopener">阿联酋毁约全清了！老美衬衫59块</a></div>
+            </article>
+
+            <article class="sb-card">
+              <h3>风格款要让用户知道穿去哪</h3>
+              <p class="buy-point">用户喜欢有设计感的衬衫，但担心买回去不好搭、显花或不日常。</p>
+              <dl>
+                <dt>适合人群</dt><dd>夏威夷衬衫、海岛度假、新中式、学院风、复古格纹和设计感衬衫。</dd>
+                <dt>标题怎么写</dt><dd>写目的地、场景和身份：夏威夷、海岛、学院风、成熟男人、新中式、男友感。</dd>
+                <dt>内容怎么证明</dt><dd>拍场景穿搭、全身比例、图案近景、颜色搭配和旅行/街区背景。</dd>
+                <dt>可复用表达</dt><dd>海岛度假 / 学院风领带衬衫 / 新中式高级感 / 成熟男人底牌 / 男友这一身</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69fb2fb6000000003701ee3a" target="_blank" rel="noopener">🔵Vintage 『Campus Blue』 学院风领带衬衫</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6a0840e30000000035023895" target="_blank" rel="noopener">这不妥妥夏季夏威夷衬衫的代表</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6835740b0000000021009163" target="_blank" rel="noopener">新中式衬衫，简单干净的高级感！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68c07985000000001b035886" target="_blank" rel="noopener">🏝️好期待夏天的夏威夷海边度假衬衫</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69be7e76000000001a028121" target="_blank" rel="noopener">被男朋友这一身给清爽到了🙈</a></div>
+            </article>
+            </div>
+    </section>
+    <section id="商品图拍摄形式教程">
+      <div class="section-title">
+        <h2>商品图拍摄形式教程</h2>
+        <p>封面要让用户看见体感、上身结果、细节证明和场景风格，而不是只看到一件挂起来的衬衫。</p>
+      </div>
+
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>清爽亚麻 / 汉麻上身图</h3>
+                <p><b>适合：</b>亚麻衬衫、汉麻套装、春夏短袖衬衫、风凉清爽款和松弛感货盘。</p>
+                <ul><li>真人上身放在自然光或户外背景里，先让用户感到清爽、松弛、能呼吸。</li><li>画面里最好保留面料褶皱和垂感，不要把亚麻拍得像普通棉衬衫。</li><li>如果是套装，要拍上衣和裤子关系，让用户知道一套怎么穿。</li></ul>
+              </div>
+              <div class="image-grid">
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69e36589000000001b0029f9" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69e36589000000001b0029f9.jpg" alt="男装衬衫拍摄例图 1">
+              </a>
+              <div class="image-caption"><strong>例图 1</strong><span>男生户外上身清楚，适合讲100%亚麻的清爽和会呼吸体感。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69e36589000000001b0029f9" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69ded5a9000000002102ed41" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69ded5a9000000002102ed41.jpg" alt="男装衬衫拍摄例图 2">
+              </a>
+              <div class="image-caption"><strong>例图 2</strong><span>短裤套装上身完整，适合讲北欧蓝汉麻一套穿的清爽感。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69ded5a9000000002102ed41" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/684e9a6a000000000303aef6" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/684e9a6a000000000303aef6.jpg" alt="男装衬衫拍摄例图 3">
+              </a>
+              <div class="image-caption"><strong>例图 3</strong><span>蓝衬衫和白裤同框，适合讲夏季上身后的清爽少年感。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/684e9a6a000000000303aef6" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69b36b86000000000600ff3a" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69b36b86000000000600ff3a.jpg" alt="男装衬衫拍摄例图 4">
+              </a>
+              <div class="image-caption"><strong>例图 4</strong><span>真人上身的麻料穿搭，能看清衣服垂感和整体比例。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69b36b86000000000600ff3a" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/6843c6a300000000220079ce" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/6843c6a300000000220079ce.jpg" alt="男装衬衫拍摄例图 5">
+              </a>
+              <div class="image-caption"><strong>例图 5</strong><span>街景上身自然，适合讲春夏短袖衬衫的清爽日常感。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/6843c6a300000000220079ce" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            </div>
+            </section>
+
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>抗皱免烫 / 商务质感图</h3>
+                <p><b>适合：</b>免烫衬衫、莫代尔衬衫、牛津纺、商务长袖、200支/230支高支款。</p>
+                <ul><li>拍衣身平整度、领口、门襟和袖口，让抗皱不是一句空话。</li><li>可以加坐一天、手揉、折叠恢复或通勤场景，让省心结果可见。</li><li>商务款不要只拍棚图，最好有人穿着站立或办公场景。</li></ul>
+              </div>
+              <div class="image-grid">
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/68bff586000000001c033b7f" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/68bff586000000001c033b7f.jpg" alt="男装衬衫拍摄例图 1">
+              </a>
+              <div class="image-caption"><strong>例图 1</strong><span>四色抗皱选择清楚，适合讲通勤颜色不出错。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/68bff586000000001c033b7f" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/673a00c9000000003c0145ba" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/673a00c9000000003c0145ba.jpg" alt="男装衬衫拍摄例图 2">
+              </a>
+              <div class="image-caption"><strong>例图 2</strong><span>高支商务感明确，适合讲200支缎面的体面。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/673a00c9000000003c0145ba" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69032bae00000000050022e0" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69032bae00000000050022e0.jpg" alt="男装衬衫拍摄例图 3">
+              </a>
+              <div class="image-caption"><strong>例图 3</strong><span>莫代尔抗皱切入直接，适合讲对比棉衬衫。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69032bae00000000050022e0" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69afba560000000028009dfb" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69afba560000000028009dfb.jpg" alt="男装衬衫拍摄例图 4">
+              </a>
+              <div class="image-caption"><strong>例图 4</strong><span>免烫香不香的表达直接，适合讲省心。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69afba560000000028009dfb" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/68d68b150000000012020131" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/68d68b150000000012020131.jpg" alt="男装衬衫拍摄例图 5">
+              </a>
+              <div class="image-caption"><strong>例图 5</strong><span>领带和衬衫上身完整，适合讲商务衬衫的正式质感。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/68d68b150000000012020131" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            </div>
+            </section>
+
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>细节工艺 / 局部特写图</h3>
+                <p><b>适合：</b>原版复刻、斜门襟、条纹亚麻、领型袖口、针脚做工和高品质款。</p>
+                <ul><li>把标题里的细节点拍出来，例如门襟、领、袖口、后背、内里和走线。</li><li>可以用局部特写加小字标注，但不要挡住核心细节。</li><li>如果强调原版或高支面料，要拍出标签、面料纹理和成衣轮廓。</li></ul>
+              </div>
+              <div class="image-grid">
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/694ff63800000000220229b3" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/694ff63800000000220229b3.jpg" alt="男装衬衫拍摄例图 1">
+              </a>
+              <div class="image-caption"><strong>例图 1</strong><span>领型和门襟近景清楚，适合讲高支衬衫的细节质感。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/694ff63800000000220229b3" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/6712b274000000001b013a5d" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/6712b274000000001b013a5d.jpg" alt="男装衬衫拍摄例图 2">
+              </a>
+              <div class="image-caption"><strong>例图 2</strong><span>袖口、纽扣和面料纹理集中，适合讲细节决定胜负。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/6712b274000000001b013a5d" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69816cff000000001a021bed" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69816cff000000001a021bed.jpg" alt="男装衬衫拍摄例图 3">
+              </a>
+              <div class="image-caption"><strong>例图 3</strong><span>领口纽扣特写明确，适合讲 live 图里的真实细节。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69816cff000000001a021bed" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/697096d8000000001a02f13f" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/697096d8000000001a02f13f.jpg" alt="男装衬衫拍摄例图 4">
+              </a>
+              <div class="image-caption"><strong>例图 4</strong><span>门襟和走线被手指指出，适合讲白衬衫的做工细节。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/697096d8000000001a02f13f" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/6943c132000000001e00c128" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/6943c132000000001e00c128.jpg" alt="男装衬衫拍摄例图 5">
+              </a>
+              <div class="image-caption"><strong>例图 5</strong><span>领口、吊牌和口袋边缘都在近景里，适合讲版型和细节。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/6943c132000000001e00c128" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            </div>
+            </section>
+
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>风格场景 / 度假设计图</h3>
+                <p><b>适合：</b>夏威夷衬衫、海岛度假、南法亚麻、新中式、学院风领带和设计感衬衫。</p>
+                <ul><li>场景要服务风格：海边、街区、咖啡店、通勤或室内都要和衬衫气质一致。</li><li>图案和领型要清楚，避免用户只看到氛围看不清商品。</li><li>风格款最好拍一整套，让用户知道不会买回去闲置。</li></ul>
+              </div>
+              <div class="image-grid">
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/6827ff16000000000303c34d" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/6827ff16000000000303c34d.jpg" alt="男装衬衫拍摄例图 1">
+              </a>
+              <div class="image-caption"><strong>例图 1</strong><span>海边实景上身，适合讲海岛度假穿搭和出片场景。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/6827ff16000000000303c34d" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/68c07985000000001b035886" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/68c07985000000001b035886.jpg" alt="男装衬衫拍摄例图 2">
+              </a>
+              <div class="image-caption"><strong>例图 2</strong><span>骑车生活场景明确，适合讲夏威夷衬衫的松弛感。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/68c07985000000001b035886" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/6890b51d00000000030263de" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/6890b51d00000000030263de.jpg" alt="男装衬衫拍摄例图 3">
+              </a>
+              <div class="image-caption"><strong>例图 3</strong><span>店铺/生活场景里的全身穿搭，适合讲日常可穿的干净风格。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/6890b51d00000000030263de" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69a1b63d00000000220233e9" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69a1b63d00000000220233e9.jpg" alt="男装衬衫拍摄例图 4">
+              </a>
+              <div class="image-caption"><strong>例图 4</strong><span>街景上身完整，适合讲少年感和开工场景。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69a1b63d00000000220233e9" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69c24095000000001a031be4" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69c24095000000001a031be4.jpg" alt="男装衬衫拍摄例图 5">
+              </a>
+              <div class="image-caption"><strong>例图 5</strong><span>热带绿植场景明确，适合讲 Vacation mood 和度假设计。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69c24095000000001a031be4" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            </div>
+            </section>
+
+      <div class="note">做男装衬衫内容时，标题和封面最好讲同一个利益点：标题写清爽，封面就拍亚麻垂感和自然光；标题写抗皱，封面就拍衣身平整度；标题写好价，封面就拍吊牌、包装、现货和上身质感。</div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,995 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>男装T恤商笔内容教程</title>
+  <style>
+    :root {
+      --ink:#1d2325;
+      --muted:#677176;
+      --line:#e0e4e2;
+      --paper:#f8f6ef;
+      --soft:#eef4f0;
+      --white:#fffefb;
+      --green:#286855;
+      --rust:#9a5b3d;
+      --navy:#314f69;
+      --gold:#b18335;
+    }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body {
+      margin:0;
+      font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",Arial,sans-serif;
+      color:var(--ink);
+      background:var(--paper);
+      line-height:1.72;
+      letter-spacing:0;
+    }
+    a { color:inherit; }
+    .hero {
+      min-height:78vh;
+      display:flex;
+      align-items:end;
+      padding:54px 26px 28px;
+      color:white;
+      background:
+        linear-gradient(90deg, rgba(24,29,31,.88), rgba(40,104,85,.64) 52%, rgba(177,131,53,.36)),
+        url("outputs/covers/69d7772d0000000023010e6f.jpg") center 38% / cover no-repeat;
+    }
+    .hero-inner, main { width:100%; max-width:1180px; margin:0 auto; }
+    .eyebrow { font-size:14px; opacity:.92; margin:0 0 10px; font-weight:760; }
+    h1 { font-size:clamp(36px, 6vw, 70px); line-height:1.04; margin:0 0 16px; letter-spacing:0; max-width:980px; }
+    .hero p { max-width:790px; margin:0; font-size:18px; opacity:.94; }
+    .nav {
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px;
+      padding:22px 0 0;
+    }
+    .nav a {
+      display:inline-flex;
+      align-items:center;
+      min-height:36px;
+      padding:7px 13px;
+      border:1px solid rgba(255,255,255,.58);
+      border-radius:999px;
+      text-decoration:none;
+      font-size:14px;
+      background:rgba(255,255,255,.16);
+      backdrop-filter:blur(8px);
+    }
+    main { padding:34px 24px 72px; }
+    .section-title {
+      display:flex;
+      align-items:end;
+      justify-content:space-between;
+      gap:20px;
+      margin:42px 0 18px;
+      border-bottom:1px solid var(--line);
+      padding-bottom:12px;
+    }
+    .section-title h2 { margin:0; font-size:30px; line-height:1.2; }
+    .section-title p { margin:0; max-width:600px; color:var(--muted); font-size:15px; }
+    .grid-2 {
+      display:grid;
+      grid-template-columns:repeat(2, minmax(0,1fr));
+      gap:16px;
+      min-width:0;
+    }
+    .lesson-card, .cutin-card, .sb-card {
+      background:var(--white);
+      border:1px solid var(--line);
+      border-radius:8px;
+      padding:18px;
+      min-width:0;
+      box-shadow:0 8px 22px rgba(33,40,39,.05);
+    }
+    h3 { margin:0 0 10px; font-size:20px; line-height:1.28; }
+    p { overflow-wrap:anywhere; }
+    .lesson-card p, .cutin-card p, .sb-card p { margin:8px 0; color:#34393b; }
+    .examples {
+      display:flex;
+      flex-direction:column;
+      gap:8px;
+      margin-top:12px;
+    }
+    .title-example {
+      display:block;
+      padding:10px 12px;
+      border-radius:6px;
+      background:var(--soft);
+      border:1px solid #d8e2db;
+      text-decoration:none;
+      color:#253f37;
+      font-size:14px;
+      line-height:1.5;
+      overflow-wrap:anywhere;
+    }
+    .title-example:hover { border-color:#95b0a4; background:#e7f0ea; }
+    .sb-card .buy-point {
+      color:var(--green);
+      font-weight:760;
+      margin-bottom:12px;
+    }
+    dl {
+      display:grid;
+      grid-template-columns:86px minmax(0,1fr);
+      gap:6px 10px;
+      margin:10px 0;
+      font-size:14px;
+    }
+    dt { color:var(--rust); font-weight:760; }
+    dd { margin:0; color:#3b4042; min-width:0; overflow-wrap:anywhere; }
+    .image-section {
+      display:grid;
+      grid-template-columns:minmax(240px,320px) minmax(0,1fr);
+      gap:18px;
+      padding:20px 0;
+      border-bottom:1px solid var(--line);
+    }
+    .image-copy {
+      position:sticky;
+      top:12px;
+      align-self:start;
+      background:var(--paper);
+      padding-right:8px;
+    }
+    .image-copy ul { padding-left:20px; margin:10px 0 0; color:#3b4042; }
+    .image-grid {
+      display:grid;
+      grid-template-columns:repeat(5, minmax(0,1fr));
+      gap:12px;
+      min-width:0;
+    }
+    .image-card {
+      background:var(--white);
+      border:1px solid var(--line);
+      border-radius:8px;
+      overflow:hidden;
+      min-width:0;
+      box-shadow:0 8px 20px rgba(33,40,39,.05);
+    }
+    .image-card img {
+      display:block;
+      width:100%;
+      aspect-ratio:3/4;
+      object-fit:cover;
+      background:#eef0ec;
+    }
+    .image-caption { padding:10px 10px 4px; font-size:13px; line-height:1.45; color:#3d4244; }
+    .image-caption strong { display:block; color:var(--green); margin-bottom:2px; }
+    .image-caption span { overflow-wrap:anywhere; }
+    .source-link {
+      display:inline-flex;
+      margin:4px 10px 12px;
+      color:var(--navy);
+      font-size:12px;
+      text-decoration:none;
+      border-bottom:1px solid currentColor;
+    }
+    .note {
+      margin:30px 0 0;
+      padding:16px 18px;
+      background:#fff7ec;
+      border:1px solid #ead7ba;
+      border-radius:8px;
+      color:#5b3f28;
+    }
+    @media (max-width: 960px) {
+      .grid-2 { grid-template-columns:1fr; }
+      .section-title { align-items:start; flex-direction:column; }
+      .image-section { grid-template-columns:1fr; }
+      .image-copy { position:static; padding-right:0; }
+      .image-grid { grid-template-columns:repeat(3, minmax(0,1fr)); }
+      .hero { min-height:72vh; }
+    }
+    @media (max-width: 560px) {
+      .hero { min-height:68vh; padding:40px 18px 22px; }
+      main { padding:24px 14px 52px; }
+      h1 { font-size:36px; }
+      .hero p { font-size:16px; }
+      .section-title h2 { font-size:25px; }
+      .image-grid { grid-template-columns:repeat(2, minmax(0,1fr)); gap:10px; }
+      .lesson-card, .cutin-card, .sb-card { padding:15px; }
+      dl { grid-template-columns:1fr; }
+      dt { margin-top:4px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">小红书男装T恤商笔内容教程</p>
+      <h1>把一件T恤讲成“显瘦、有质感、好搭、夏天舒服、现在值得买”</h1>
+      <p>男装T恤不要只写基础百搭，要把版型、身材效果、面料参数、领型、穿搭场景、趣味图案和好价现货讲清楚。下面每个方法都配真实笔记例子，可以直接点开学习。</p>
+      <nav class="nav"><a href="#通用标题技巧">通用标题技巧</a><a href="#不同切入点标题教程">不同切入点标题教程</a><a href="#不同卖点买点">不同卖点买点</a><a href="#商品图拍摄形式教程">商品图拍摄形式教程</a></nav>
+    </div>
+  </header>
+  <main>
+    <section id="通用标题技巧">
+      <div class="section-title">
+        <h2>通用标题技巧</h2>
+        <p>T恤标题要把面料数字、身材痛点、版型结构、穿搭场景、关系视角、趣味图案和好价证据写成用户能马上判断的理由。</p>
+      </div>
+      <div class="grid-2">
+            <article class="lesson-card">
+              <h3>数字要接面料、价格或身材结果</h3>
+              <p><b>具体怎么写：</b>写 230g、100%新疆棉、80支、35元两件、170斤、200斤时，后面要补充重磅、不透、显瘦、凉感或好价结果。</p>
+              <p><b>适合什么卖点：</b>重磅纯棉、白T基础款、微胖版型、凉感面料、买一送一和清仓好价。</p>
+              <p><b>为什么管用：</b>T恤是高频基础品，用户需要用数字快速判断面料厚度、价格划算程度和自己能不能穿。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/68a02fbd000000001d02a333" target="_blank" rel="noopener">短袖！230g重磅纯棉【100%新疆长绒棉】</a><a class="title-example" href="https://www.xiaohongshu.com/explore/694990d1000000001f008f9e" target="_blank" rel="noopener">被这纯棉短袖狠狠拿捏了！35💰买一送一！超值</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69589b12000000001e024641" target="_blank" rel="noopener">新疆长绒棉yyds❗️纯棉短袖35买一送一真划算</a><a class="title-example" href="https://www.xiaohongshu.com/explore/67c847b50000000009016453" target="_blank" rel="noopener">【100%新疆长绒棉】230g重磅纯棉短袖T恤</a><a class="title-example" href="https://www.xiaohongshu.com/explore/685f41bb000000001203214c" target="_blank" rel="noopener">26.8+就能入手这件质感纯棉好T！？</a></div>
+            </article>
+
+            <article class="lesson-card">
+              <h3>把身材问题写成穿上后的变化</h3>
+              <p><b>具体怎么写：</b>可以写微胖、啤酒肚、胸大、溜肩、170斤、200斤、显瘦、显高，再讲哪种版型解决了它。</p>
+              <p><b>适合什么卖点：</b>大码T、方体T、正肩短袖、Polo、V领、宽松遮肉款和男友改造款。</p>
+              <p><b>为什么管用：</b>男装T恤的购买阻力常常不是款式，而是怕穿上油腻、显肚子或没精神。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/6880811f0000000013013f97" target="_blank" rel="noopener">没骗你！选对衣服200斤也能帅出圈！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/684949450000000022024076" target="_blank" rel="noopener">两个大码模版试穿效果！上身真的牛！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6874ba43000000002300716c" target="_blank" rel="noopener">啤酒肚？胸大？靠穿搭统统解决！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68a57c16000000001d01532b" target="_blank" rel="noopener">微胖男生穿这短袖可太行了！效果杠杠的！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68577e4700000000170372ac" target="_blank" rel="noopener">220斤胖仔|肚子大？油腻？看这件就对了！</a></div>
+            </article>
+
+            <article class="lesson-card">
+              <h3>面料词要翻译成上身体感</h3>
+              <p><b>具体怎么写：</b>不要只写新疆棉、匹马棉、COOLMAX、桑蚕丝、海岛棉，要接不透、凉、细腻、支撑、透气、越穿越舒服。</p>
+              <p><b>适合什么卖点：</b>高克重基础T、凉感短袖、夏季通勤T、打底衫、奢品面料和平替质感款。</p>
+              <p><b>为什么管用：</b>用户不一定懂面料名，但能理解这个面料会不会闷、会不会透、会不会显廉价。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69edf2fb000000003501e96d" target="_blank" rel="noopener">桑蚕丝与海岛棉的碰撞</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69b7fac10000000021011d0d" target="_blank" rel="noopener">这才是真正的奢品T恤 80支液氨工艺！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69a848de0000000022033f9e" target="_blank" rel="noopener">杜邦coolmax毛巾肌理短袖</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68135505000000002300f8de" target="_blank" rel="noopener">苏匹马棉质感强的同时夏天上身凉感</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69f8572a000000003601bf5e" target="_blank" rel="noopener">你从来没见过这么昂贵的材料</a></div>
+            </article>
+
+            <article class="lesson-card">
+              <h3>版型要说清楚改了哪里</h3>
+              <p><b>具体怎么写：</b>写方体、长方体、正肩、V领、捏褶、侧幅加宽、衣长、领口、支撑力时，要说明它如何遮肚、显肩或显比例。</p>
+              <p><b>适合什么卖点：</b>有版型设计的大码短袖、正肩T、Polo、亨利领、半高领和不松垮基础款。</p>
+              <p><b>为什么管用：</b>同样叫宽松T，用户真正想知道的是穿上是否有型，而不是单纯变大一号。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69e3343d000000002101260f" target="_blank" rel="noopener">分区式方体T，胖男生日常出门干净又有型！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68945451000000000500565d" target="_blank" rel="noopener">捏褶+方体设计，清爽不油腻！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6884a2dd00000000130136e0" target="_blank" rel="noopener">一件衣服做成长方体箱式版型能有多遮肉？！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69b665d30000000023014434" target="_blank" rel="noopener">男装太卷了吧！三个版型，一件衣服？！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68871eef000000001c030fac" target="_blank" rel="noopener">正方体剪裁究竟有什么魔力？居然这么遮肉</a></div>
+            </article>
+
+            <article class="lesson-card">
+              <h3>场景风格要具体到怎么穿</h3>
+              <p><b>具体怎么写：</b>写通勤、老钱风、cleanfit、夏日少年感、黄黑皮、运动通勤、卡其色穿搭，再接一套搭配或上身效果。</p>
+              <p><b>适合什么卖点：</b>纯色T、Polo、针织Polo、白T、黑T、短袖套装和可内搭外穿款。</p>
+              <p><b>为什么管用：</b>T恤太基础时，场景和风格会帮用户想象买回去搭哪条裤子、穿去哪儿。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69e7a17d00000000210047b7" target="_blank" rel="noopener">建议男生们直接复制这套高智感穿搭！！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69d7772d0000000023010e6f" target="_blank" rel="noopener">OOTD.465｜男生夏日干净卡其色短袖穿搭</a><a class="title-example" href="https://www.xiaohongshu.com/explore/683477d30000000021007681" target="_blank" rel="noopener">黄黑皮男生夏天请给我锁死这套💥</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69bd14ca0000000022029232" target="_blank" rel="noopener">高级不张扬｜把老钱风穿进日常☕️</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69d4dcbc000000001a03325d" target="_blank" rel="noopener">建议男生直接复制这一套简约穿搭！！</a></div>
+            </article>
+
+            <article class="lesson-card">
+              <h3>女友视角和男友改造要保留生活感</h3>
+              <p><b>具体怎么写：</b>可以写老婆选的、胖男友改造、男友这一套、女人眼光、直接复制这套，但标题里仍要给出穿着结果。</p>
+              <p><b>适合什么卖点：</b>男友礼物、情侣同款、女生帮男生选衣、微胖男友改造和日常穿搭款。</p>
+              <p><b>为什么管用：</b>这类标题像真实生活建议，适合把基础T恤从商品变成可执行的穿搭方案。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69a15c4a000000000d00ae0c" target="_blank" rel="noopener">要说女人的眼光比男人好呢！看这衣服！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/688327f9000000001703635c" target="_blank" rel="noopener">170斤胖男友不愿意穿搭，我只能上点手段了</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69d8ac6c000000001a023ef0" target="_blank" rel="noopener">好喜欢男友这一套啦！！太有松弛感了！！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69b65fa40000000023011aac" target="_blank" rel="noopener">建议男生们可以直接复制这一套穿搭！！！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69e5e0de000000001a027857" target="_blank" rel="noopener">改造男友这件事，我算是有天赋吧？!</a></div>
+            </article>
+
+            <article class="lesson-card">
+              <h3>好价要绑定品质证据</h3>
+              <p><b>具体怎么写：</b>写35元、买一送一、反季清仓、捡漏、破价时，同句补上纯棉、匹马棉、吊牌、奢品线或质感实拍。</p>
+              <p><b>适合什么卖点：</b>基础短袖、白T黑T、清仓撤柜、库存现货、源头工厂和平价引流款。</p>
+              <p><b>为什么管用：</b>低价T恤很容易被怀疑薄、透、变形；品质证据能让便宜不显得廉价。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69661fea000000001a02907c" target="_blank" rel="noopener">拒绝不了这件短袖✅纯棉的两件才35💰！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/698da124000000000e03c4d6" target="_blank" rel="noopener">挖到宝了❗️35元买一送一的新疆棉短袖！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/695214df000000001e00ca9e" target="_blank" rel="noopener">只有反季清仓才舍得穿 殿堂级匹马棉T恤！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69a80891000000001a02e469" target="_blank" rel="noopener">新疆长绒棉短袖35元买一送一！这性价比绝了！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/698d82c60000000009038f84" target="_blank" rel="noopener">殿堂级80支液氨匹马棉T恤 反季破价清！</a></div>
+            </article>
+
+            <article class="lesson-card">
+              <h3>趣味图案要写出情绪和身份</h3>
+              <p><b>具体怎么写：</b>不要只写印花短袖，可以写精神状态、猫狗、禁蕉绿、夏天生命力、无效社交、家有馋猫。</p>
+              <p><b>适合什么卖点：</b>印花T、IP联名、宠物图案、文字梗T、情侣趣味款和上新系列。</p>
+              <p><b>为什么管用：</b>印花T卖的是用户愿意穿出去表达的情绪，标题要先说这个图案像谁、适合什么状态。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69b7628b000000001a0320b5" target="_blank" rel="noopener">这件衣服演我精神状态💤💤</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69c7d50a0000000023024ee5" target="_blank" rel="noopener">潮男必备！！禁止「蕉」绿！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6a004e670000000038023588" target="_blank" rel="noopener">拒绝无效社交T🤣Sorry！我要回家遛狗了</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6a103392000000003601ae66" target="_blank" rel="noopener">这组T恤好有夏天的生命力！💙🐟</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69e3457d000000001a036dfb" target="_blank" rel="noopener">🐱猫咪的四点一线！不信没有你家猫猫！</a></div>
+            </article>
+            </div>
+    </section>
+    <section id="不同切入点标题教程">
+      <div class="section-title">
+        <h2>不同切入点标题教程</h2>
+        <p>不同货盘要用不同标题公式：大码讲遮肉，基础款讲克重和领口，Polo讲领型通勤，功能T讲夏天体感，印花T讲情绪表达。</p>
+      </div>
+      <div class="grid-2">
+            <article class="cutin-card">
+              <h3>大码微胖 / 显瘦遮肉切入</h3>
+              <p><b>适合商家：</b>适合大码T、方体T、正肩短袖、Polo、V领T和强调显瘦遮肚的男装基础款。</p>
+              <p><b>核心公式：</b>身材痛点 + 版型设计 + 穿上后的结果</p>
+              <p><b>标题里要写清楚：</b>写微胖、啤酒肚、胸大、溜肩、170斤、200斤、显瘦、显肩、遮肚和有型。</p>
+              <p><b>不要这样写：</b>不要只写宽松舒适，用户要知道它是宽松到没型，还是宽松但修饰身材。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/688f0a00000000002302983b" target="_blank" rel="noopener">因为太显瘦被吐槽啦！！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6880811f0000000013013f97" target="_blank" rel="noopener">没骗你！选对衣服200斤也能帅出圈！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/684949450000000022024076" target="_blank" rel="noopener">两个大码模版试穿效果！上身真的牛！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6874ba43000000002300716c" target="_blank" rel="noopener">啤酒肚？胸大？靠穿搭统统解决！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68577e4700000000170372ac" target="_blank" rel="noopener">220斤胖仔|肚子大？油腻？看这件就对了！</a></div>
+            </article>
+
+            <article class="cutin-card">
+              <h3>重磅纯棉 / 基础款质感切入</h3>
+              <p><b>适合商家：</b>适合新疆棉、长绒棉、230g重磅、白T、黑T、纯色短袖和长袖打底。</p>
+              <p><b>核心公式：</b>面料参数 + 基础款场景 + 不透不塌的体感</p>
+              <p><b>标题里要写清楚：</b>写100%纯棉、230g、重磅、不透、领口不垮、内搭外穿和一年多季可穿。</p>
+              <p><b>不要这样写：</b>不要只说基础百搭，基础款必须把面料、克重和上身质感说出来。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/6916fec00000000004016928" target="_blank" rel="noopener">秋冬灵魂单品，简约纯色长袖T，100%新疆棉</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6767c19d0000000014026aa3" target="_blank" rel="noopener">一件白T搭配万物，穿秋冬春三季，重磅纯棉</a><a class="title-example" href="https://www.xiaohongshu.com/explore/67c6d8220000000007035df2" target="_blank" rel="noopener">经典纯色短袖T恤 - 100%纯棉，柔软亲肤</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68a02fbd000000001d02a333" target="_blank" rel="noopener">短袖！230g重磅纯棉【100%新疆长绒棉】</a><a class="title-example" href="https://www.xiaohongshu.com/explore/67c847b50000000009016453" target="_blank" rel="noopener">【100%新疆长绒棉】230g重磅纯棉短袖T恤</a></div>
+            </article>
+
+            <article class="cutin-card">
+              <h3>白T / 打底内搭切入</h3>
+              <p><b>适合商家：</b>适合白T、黑白基础T、长袖打底衫、可单穿内搭款和不挑身材的纯色款。</p>
+              <p><b>核心公式：</b>基础颜色 + 穿法场景 + 质感或版型证据</p>
+              <p><b>标题里要写清楚：</b>写白T、打底、单穿内搭、三季可穿、好搭外套、不透和领口版型。</p>
+              <p><b>不要这样写：</b>不要只写万能单品，用户还需要知道这件白T为什么不像普通白T。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/67e25c4f000000001c007ba6" target="_blank" rel="noopener">基础打底纯色T，你真的选对了吗？</a><a class="title-example" href="https://www.xiaohongshu.com/explore/691ed503000000001e021f7c" target="_blank" rel="noopener">100%新疆棉长袖T，质感绝，不挑身材！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68f72f5a0000000003010cf2" target="_blank" rel="noopener">万能内搭打底衫，内搭外穿舒适又好看！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69a564960000000022023c8d" target="_blank" rel="noopener">简约到极致的白色T恤，却能穿出高级感</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69f0a88a0000000038034dbe" target="_blank" rel="noopener">~黑白T恤，永不退场的经典~</a></div>
+            </article>
+
+            <article class="cutin-card">
+              <h3>Polo / 老钱通勤切入</h3>
+              <p><b>适合商家：</b>适合Polo衫、亨利领、小立领、针织Polo、商务休闲和老钱风穿搭。</p>
+              <p><b>核心公式：</b>领型或风格 + 身材修饰 + 通勤场景</p>
+              <p><b>标题里要写清楚：</b>写Polo、亨利领、小立领、老钱、高智感、通勤、遮肉、显肩和不油腻。</p>
+              <p><b>不要这样写：</b>不要只写成熟男士，Polo要把领型、面料和搭配气质讲具体。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/6867ac4e00000000120332c5" target="_blank" rel="noopener">Polo，它来了</a><a class="title-example" href="https://www.xiaohongshu.com/explore/683686a10000000003039edc" target="_blank" rel="noopener">穿！穿的就是POLO衫！遮肉显瘦还老钱</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69e75a68000000001a032302" target="_blank" rel="noopener">小作坊 猛下料 适合160-190cm的顶男亨利领</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69ef3e59000000003601d521" target="_blank" rel="noopener">V领polo衫配丹宁牛仔裤，老钱又俏皮</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69bbd9890000000021006981" target="_blank" rel="noopener">老钱少爷感针织Polo！cleanfit高智感拉满</a></div>
+            </article>
+
+            <article class="cutin-card">
+              <h3>凉感速干 / 夏季功能切入</h3>
+              <p><b>适合商家：</b>适合COOLMAX、凉感Air、速干T、抗菌T、运动T、夏季通勤T和出汗场景。</p>
+              <p><b>核心公式：</b>炎热或运动场景 + 功能面料 + 体感结果</p>
+              <p><b>标题里要写清楚：</b>写热、出汗、透心凉、速干、不粘、凉感、抗菌、运动通勤和夏季百搭。</p>
+              <p><b>不要这样写：</b>不要只写功能名，用户更关心穿一天是否闷、汗后是否尴尬。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/6a0984e60000000035031b41" target="_blank" rel="noopener">热到红温又怎样🔥</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69a848de0000000022033f9e" target="_blank" rel="noopener">杜邦coolmax毛巾肌理短袖</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69e6013c000000002301255e" target="_blank" rel="noopener">夏天到底穿啥才能透心凉❓</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69c0c2a1000000001a028b60" target="_blank" rel="noopener">nanamica 26SS coolmax短袖T恤</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68429e24000000000303bf81" target="_blank" rel="noopener">今年最爱的防晒抗菌T恤！藏青色yyds～</a></div>
+            </article>
+
+            <article class="cutin-card">
+              <h3>印花IP / 情绪表达切入</h3>
+              <p><b>适合商家：</b>适合宠物图案、文字梗、联名IP、插画印花、情侣趣味款和上新系列。</p>
+              <p><b>核心公式：</b>情绪状态或图案身份 + 商品图案 + 穿出去的理由</p>
+              <p><b>标题里要写清楚：</b>写猫狗、精神状态、夏天生命力、无效社交、同款、联名和这件图案为什么可爱。</p>
+              <p><b>不要这样写：</b>不要只堆图案名，印花T需要把穿它的人设和情绪讲出来。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69b7628b000000001a0320b5" target="_blank" rel="noopener">这件衣服演我精神状态💤💤</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69c7d50a0000000023024ee5" target="_blank" rel="noopener">潮男必备！！禁止「蕉」绿！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6a103392000000003601ae66" target="_blank" rel="noopener">这组T恤好有夏天的生命力！💙🐟</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69e3457d000000001a036dfb" target="_blank" rel="noopener">🐱猫咪的四点一线！不信没有你家猫猫！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69e04d5f0000000022003c8e" target="_blank" rel="noopener">怎么会有这么可爱的NASA短袖啊啊啊</a></div>
+            </article>
+
+            <article class="cutin-card">
+              <h3>情侣 / 男友改造切入</h3>
+              <p><b>适合商家：</b>适合情侣同款、男友礼物、女生帮男生选衣、微胖男友改造和一套穿搭推荐。</p>
+              <p><b>核心公式：</b>关系视角 + 穿搭问题 + 改造后的结果</p>
+              <p><b>标题里要写清楚：</b>写男友、老婆、女友视角、直接复制、改造、松弛感、显瘦和不费力。</p>
+              <p><b>不要这样写：</b>不要只写送男友，封面和标题要让用户看到穿上后的变化。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69a15c4a000000000d00ae0c" target="_blank" rel="noopener">要说女人的眼光比男人好呢！看这衣服！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/688327f9000000001703635c" target="_blank" rel="noopener">170斤胖男友不愿意穿搭，我只能上点手段了</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69d8ac6c000000001a023ef0" target="_blank" rel="noopener">好喜欢男友这一套啦！！太有松弛感了！！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69b65fa40000000023011aac" target="_blank" rel="noopener">建议男生们可以直接复制这一套穿搭！！！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69e5e0de000000001a027857" target="_blank" rel="noopener">改造男友这件事，我算是有天赋吧？!</a></div>
+            </article>
+
+            <article class="cutin-card">
+              <h3>上新好价 / 货盘现货切入</h3>
+              <p><b>适合商家：</b>适合多色基础款、买一送一、清仓特价、现货补货、撤柜捡漏和系列上新。</p>
+              <p><b>核心公式：</b>到货或价格节点 + 品质证据 + 现在下单理由</p>
+              <p><b>标题里要写清楚：</b>写35元、买一送一、反季、清仓、现货、颜色、纯棉、吊牌和质感。</p>
+              <p><b>不要这样写：</b>不要只有便宜两个字，男装T恤低价必须有面料或实物证据支撑。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/698da124000000000e03c4d6" target="_blank" rel="noopener">挖到宝了❗️35元买一送一的新疆棉短袖！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/695214df000000001e00ca9e" target="_blank" rel="noopener">只有反季清仓才舍得穿 殿堂级匹马棉T恤！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69a80891000000001a02e469" target="_blank" rel="noopener">新疆长绒棉短袖35元买一送一！这性价比绝了！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/698d82c60000000009038f84" target="_blank" rel="noopener">殿堂级80支液氨匹马棉T恤 反季破价清！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6828b358000000002202cbfa" target="_blank" rel="noopener">卖了2000多件的T恤，这个夏天一定要买‼️</a></div>
+            </article>
+            </div>
+    </section>
+    <section id="不同卖点买点">
+      <div class="section-title">
+        <h2>不同卖点买点</h2>
+        <p>卖点是版型、面料、领型、图案、货盘和价格；买点是用户在通勤、约会、运动、夏天出门、男友改造和基础囤货里为什么需要它。</p>
+      </div>
+      <div class="grid-2">
+            <article class="sb-card">
+              <h3>大码微胖版型能遮肉显精神</h3>
+              <p class="buy-point">用户怕T恤贴肚子、显胸、显油腻，也怕宽松款穿成睡衣感。</p>
+              <dl>
+                <dt>适合人群</dt><dd>微胖男生、啤酒肚、胸大、溜肩、肩窄、大码用户和男友改造场景。</dd>
+                <dt>标题怎么写</dt><dd>把身材问题和版型结果写在一起，例如200斤也能帅、啤酒肚靠穿搭解决、方体T遮肉。</dd>
+                <dt>内容怎么证明</dt><dd>拍真人上身、前后对比、侧面肚子、肩线和不同体重模板，别只拍衣服本身。</dd>
+                <dt>可复用表达</dt><dd>微胖救星 / 啤酒肚遮住了 / 胖男友改造 / 正肩显壮 / 方体版型 / 谁穿谁有型</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/688f0a00000000002302983b" target="_blank" rel="noopener">因为太显瘦被吐槽啦！！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6880811f0000000013013f97" target="_blank" rel="noopener">没骗你！选对衣服200斤也能帅出圈！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/684949450000000022024076" target="_blank" rel="noopener">两个大码模版试穿效果！上身真的牛！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/688327f9000000001703635c" target="_blank" rel="noopener">170斤胖男友不愿意穿搭，我只能上点手段了</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68577e4700000000170372ac" target="_blank" rel="noopener">220斤胖仔|肚子大？油腻？看这件就对了！</a></div>
+            </article>
+
+            <article class="sb-card">
+              <h3>纯棉重磅基础款不透、不塌、能穿很久</h3>
+              <p class="buy-point">用户想买一件安全不出错的基础T，但担心薄、透、变形、领口松和洗后没质感。</p>
+              <dl>
+                <dt>适合人群</dt><dd>基础款用户、通勤男生、白T黑T需求、内搭用户和高频换洗人群。</dd>
+                <dt>标题怎么写</dt><dd>写清克重、棉种、领口、白T不透、内搭外穿和多季可穿。</dd>
+                <dt>内容怎么证明</dt><dd>拍平铺、领口、厚度、吊牌、透光对比、洗后状态和搭配外套效果。</dd>
+                <dt>可复用表达</dt><dd>230g重磅 / 100%新疆棉 / 白T不透 / 领口不垮 / 基础中的基础 / 三季可穿</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/6767c19d0000000014026aa3" target="_blank" rel="noopener">一件白T搭配万物，穿秋冬春三季，重磅纯棉</a><a class="title-example" href="https://www.xiaohongshu.com/explore/67e25c4f000000001c007ba6" target="_blank" rel="noopener">基础打底纯色T，你真的选对了吗？</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68a02fbd000000001d02a333" target="_blank" rel="noopener">短袖！230g重磅纯棉【100%新疆长绒棉】</a><a class="title-example" href="https://www.xiaohongshu.com/explore/67c847b50000000009016453" target="_blank" rel="noopener">【100%新疆长绒棉】230g重磅纯棉短袖T恤</a><a class="title-example" href="https://www.xiaohongshu.com/explore/682c198100000000030388e2" target="_blank" rel="noopener">不夸张的说，拿到手就知道，这质感不一般。</a></div>
+            </article>
+
+            <article class="sb-card">
+              <h3>凉感速干面料让夏天和运动不尴尬</h3>
+              <p class="buy-point">用户怕夏天闷热、汗湿贴身、运动后尴尬，也怕功能T看起来太运动不日常。</p>
+              <dl>
+                <dt>适合人群</dt><dd>夏季通勤、健身运动、户外出行、怕热男生和喜欢科技面料的用户。</dd>
+                <dt>标题怎么写</dt><dd>用热、出汗、凉感、速干、不粘、COOLMAX、抗菌这些词承接体感。</dd>
+                <dt>内容怎么证明</dt><dd>拍出汗测试、面料纹理、运动场景、穿一天反馈和真人上身松紧。</dd>
+                <dt>可复用表达</dt><dd>透心凉 / 不粘人 / 凉伴Air / COOLMAX / 汗后不尴尬 / 运动通勤都能穿</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/6a0984e60000000035031b41" target="_blank" rel="noopener">热到红温又怎样🔥</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6a13cc48000000003502c6b0" target="_blank" rel="noopener">谁能拒绝一件运动出汗后会显豹纹的T恤呢</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69e6013c000000002301255e" target="_blank" rel="noopener">夏天到底穿啥才能透心凉❓</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69c0c2a1000000001a028b60" target="_blank" rel="noopener">nanamica 26SS coolmax短袖T恤</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68429e24000000000303bf81" target="_blank" rel="noopener">今年最爱的防晒抗菌T恤！藏青色yyds～</a></div>
+            </article>
+
+            <article class="sb-card">
+              <h3>Polo和领型设计让T恤更通勤</h3>
+              <p class="buy-point">用户想穿得成熟干净，但又不想太商务、太老气或显油腻。</p>
+              <dl>
+                <dt>适合人群</dt><dd>通勤男士、老钱风、商务休闲、爸爸款升级、成熟男友和需要正式一点的场合。</dd>
+                <dt>标题怎么写</dt><dd>写Polo、亨利领、小立领、V领、老钱、高智感、遮肉显瘦和通勤。</dd>
+                <dt>内容怎么证明</dt><dd>拍领口近景、半身上身、搭配长裤或牛仔裤、人台和干净店铺场景。</dd>
+                <dt>可复用表达</dt><dd>老钱Polo / 小立领 / 亨利领 / V领加持 / 高智感 / 通勤不油腻</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/6867ac4e00000000120332c5" target="_blank" rel="noopener">Polo，它来了</a><a class="title-example" href="https://www.xiaohongshu.com/explore/683686a10000000003039edc" target="_blank" rel="noopener">穿！穿的就是POLO衫！遮肉显瘦还老钱</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69e75a68000000001a032302" target="_blank" rel="noopener">小作坊 猛下料 适合160-190cm的顶男亨利领</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69ef3e59000000003601d521" target="_blank" rel="noopener">V领polo衫配丹宁牛仔裤，老钱又俏皮</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69bbd9890000000021006981" target="_blank" rel="noopener">老钱少爷感针织Polo！cleanfit高智感拉满</a></div>
+            </article>
+
+            <article class="sb-card">
+              <h3>干净穿搭降低搭配成本</h3>
+              <p class="buy-point">用户买基础T不是只买衣服，而是想要一套可以直接照抄的日常方案。</p>
+              <dl>
+                <dt>适合人群</dt><dd>不擅长搭配的男生、黄黑皮、cleanfit、夏日通勤、约会和周末出门。</dd>
+                <dt>标题怎么写</dt><dd>写直接复制、夏日干净、卡其色、老钱风、高智感、少年感和一套搞定。</dd>
+                <dt>内容怎么证明</dt><dd>拍全身OOTD，裤子、鞋、包和场景要一起出现，让用户知道怎么搭。</dd>
+                <dt>可复用表达</dt><dd>直接复制这一套 / 干净男生 / 夏日少年感 / 高智感穿搭 / 一件搞定所有场合</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69e7a17d00000000210047b7" target="_blank" rel="noopener">建议男生们直接复制这套高智感穿搭！！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69d7772d0000000023010e6f" target="_blank" rel="noopener">OOTD.465｜男生夏日干净卡其色短袖穿搭</a><a class="title-example" href="https://www.xiaohongshu.com/explore/683477d30000000021007681" target="_blank" rel="noopener">黄黑皮男生夏天请给我锁死这套💥</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69bd14ca0000000022029232" target="_blank" rel="noopener">高级不张扬｜把老钱风穿进日常☕️</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69d4dcbc000000001a03325d" target="_blank" rel="noopener">建议男生直接复制这一套简约穿搭！！</a></div>
+            </article>
+
+            <article class="sb-card">
+              <h3>印花和IP让基础T有记忆点</h3>
+              <p class="buy-point">用户想要一件不普通的T恤，表达宠物、幽默、情绪或兴趣身份。</p>
+              <dl>
+                <dt>适合人群</dt><dd>情侣同款、宠物爱好者、文字梗、联名粉丝、年轻男生和礼物场景。</dd>
+                <dt>标题怎么写</dt><dd>把图案情绪写出来，例如精神状态、猫咪四点一线、夏天生命力、无效社交。</dd>
+                <dt>内容怎么证明</dt><dd>拍胸前图案近景、上身局部、整套搭配和多图案陈列，图案要清晰。</dd>
+                <dt>可复用表达</dt><dd>精神状态T / 猫狗印花 / 禁蕉绿 / 夏天生命力 / 情绪表达 / 可爱但不幼稚</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69b7628b000000001a0320b5" target="_blank" rel="noopener">这件衣服演我精神状态💤💤</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69c7d50a0000000023024ee5" target="_blank" rel="noopener">潮男必备！！禁止「蕉」绿！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6a103392000000003601ae66" target="_blank" rel="noopener">这组T恤好有夏天的生命力！💙🐟</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69e3457d000000001a036dfb" target="_blank" rel="noopener">🐱猫咪的四点一线！不信没有你家猫猫！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69e04d5f0000000022003c8e" target="_blank" rel="noopener">怎么会有这么可爱的NASA短袖啊啊啊</a></div>
+            </article>
+
+            <article class="sb-card">
+              <h3>女友视角和改造内容更像真实建议</h3>
+              <p class="buy-point">用户想帮男友、老公或自己买一件少出错的T恤，最好有直接可参考的上身效果。</p>
+              <dl>
+                <dt>适合人群</dt><dd>女生给男生买衣、情侣同款、男友改造、礼物和基础穿搭推荐。</dd>
+                <dt>标题怎么写</dt><dd>写老婆、女友、男友这一套、改造、直接复制和女人眼光，但别忘了说明穿上好在哪。</dd>
+                <dt>内容怎么证明</dt><dd>拍男女同框、女生手持衣服、男友上身前后、情侣穿搭和生活场景。</dd>
+                <dt>可复用表达</dt><dd>男友改造 / 女友视角 / 老婆选的 / 直接复制 / 男友这一套 / 送男生不踩雷</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69a15c4a000000000d00ae0c" target="_blank" rel="noopener">要说女人的眼光比男人好呢！看这衣服！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/688327f9000000001703635c" target="_blank" rel="noopener">170斤胖男友不愿意穿搭，我只能上点手段了</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69661fea000000001a02907c" target="_blank" rel="noopener">拒绝不了这件短袖✅纯棉的两件才35💰！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69d8ac6c000000001a023ef0" target="_blank" rel="noopener">好喜欢男友这一套啦！！太有松弛感了！！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69e5e0de000000001a027857" target="_blank" rel="noopener">改造男友这件事，我算是有天赋吧？!</a></div>
+            </article>
+
+            <article class="sb-card">
+              <h3>上新、现货、清仓能制造下单节点</h3>
+              <p class="buy-point">用户对基础款容易观望，看到现货、颜色齐、价格低、吊牌包装真实会更容易下单。</p>
+              <dl>
+                <dt>适合人群</dt><dd>价格敏感用户、复购用户、现货党、清仓捡漏、基础款囤货和多色选择用户。</dd>
+                <dt>标题怎么写</dt><dd>写上新、补货、现货、35元、买一送一、反季清仓、撤柜和卖了多少件。</dd>
+                <dt>内容怎么证明</dt><dd>拍货架、打包、吊牌、包装盒、多色陈列和发货现场，让用户感到真实可买。</dd>
+                <dt>可复用表达</dt><dd>现货补到 / 35元两件 / 反季清仓 / 吊牌价到手价 / 卖了2000多件 / 多色可选</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69b7fac10000000021011d0d" target="_blank" rel="noopener">这才是真正的奢品T恤 80支液氨工艺！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/695214df000000001e00ca9e" target="_blank" rel="noopener">只有反季清仓才舍得穿 殿堂级匹马棉T恤！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69a80891000000001a02e469" target="_blank" rel="noopener">新疆长绒棉短袖35元买一送一！这性价比绝了！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/698d82c60000000009038f84" target="_blank" rel="noopener">殿堂级80支液氨匹马棉T恤 反季破价清！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6828b358000000002202cbfa" target="_blank" rel="noopener">卖了2000多件的T恤，这个夏天一定要买‼️</a></div>
+            </article>
+            </div>
+    </section>
+    <section id="商品图拍摄形式教程">
+      <div class="section-title">
+        <h2>商品图拍摄形式教程</h2>
+        <p>封面要让用户看见上身结果、版型结构、面料细节、领型风格、图案记忆点、货盘现货和发货信任。</p>
+      </div>
+
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>大码微胖 / 改造对比图</h3>
+                <p><b>适合：</b>大码T、方体T、正肩短袖、宽松遮肉款、微胖男友改造和Polo显瘦款。</p>
+                <ul><li>真人上身要露出肩、胸、肚子和整体比例，最好有不同体重或前后状态对比。</li><li>文字只抓一个结果：遮肚、显瘦、显肩、显精神或去油腻。</li><li>微胖类封面不要过度修图，真实体型越明确，用户越能判断自己能不能穿。</li></ul>
+              </div>
+              <div class="image-grid">
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/688f0a00000000002302983b" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/688f0a00000000002302983b.jpg" alt="男装T恤拍摄例图 1">
+              </a>
+              <div class="image-caption"><strong>例图 1</strong><span>尺码测量和真人上身同框，适合讲显瘦被看见。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/688f0a00000000002302983b" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/6880811f0000000013013f97" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/6880811f0000000013013f97.jpg" alt="男装T恤拍摄例图 2">
+              </a>
+              <div class="image-caption"><strong>例图 2</strong><span>双人对比强，适合讲选对衣服后200斤也能有型。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/6880811f0000000013013f97" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/684949450000000022024076" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/684949450000000022024076.jpg" alt="男装T恤拍摄例图 3">
+              </a>
+              <div class="image-caption"><strong>例图 3</strong><span>两位大码模特同框，适合减少大码用户的尺码焦虑。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/684949450000000022024076" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/688327f9000000001703635c" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/688327f9000000001703635c.jpg" alt="男装T恤拍摄例图 4">
+              </a>
+              <div class="image-caption"><strong>例图 4</strong><span>男友改造前后气质差明显，适合做改造型封面。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/688327f9000000001703635c" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/68577e4700000000170372ac" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/68577e4700000000170372ac.jpg" alt="男装T恤拍摄例图 5">
+              </a>
+              <div class="image-caption"><strong>例图 5</strong><span>肚子大和商务感放在同画面，适合讲Polo遮肉去油腻。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/68577e4700000000170372ac" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            </div>
+            </section>
+
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>版型结构 / 参数标注图</h3>
+                <p><b>适合：</b>方体T、正肩T、V领、侧幅加宽、捏褶设计、衣长优化和不松垮基础款。</p>
+                <ul><li>把版型差异标在图上，例如肩线、衣长、侧幅、领口、剪裁和上身轮廓。</li><li>可以用真人加线框，也可以用商品平铺加局部特写，但不要让文字遮住版型主体。</li><li>标题里的版型词必须能在封面里看到对应画面。</li></ul>
+              </div>
+              <div class="image-grid">
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69e3343d000000002101260f" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69e3343d000000002101260f.jpg" alt="男装T恤拍摄例图 1">
+              </a>
+              <div class="image-caption"><strong>例图 1</strong><span>四个结构点直接标出，适合讲方体T设计。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69e3343d000000002101260f" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/68945451000000000500565d" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/68945451000000000500565d.jpg" alt="男装T恤拍摄例图 2">
+              </a>
+              <div class="image-caption"><strong>例图 2</strong><span>尺子和版型对比同框，适合讲新版型为什么遮肉。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/68945451000000000500565d" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/6884a2dd00000000130136e0" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/6884a2dd00000000130136e0.jpg" alt="男装T恤拍摄例图 3">
+              </a>
+              <div class="image-caption"><strong>例图 3</strong><span>长方体版型和真人体型对比，适合解释遮肉逻辑。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/6884a2dd00000000130136e0" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69b665d30000000023014434" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69b665d30000000023014434.jpg" alt="男装T恤拍摄例图 4">
+              </a>
+              <div class="image-caption"><strong>例图 4</strong><span>四钉定型海报感强，适合讲版型稳定。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69b665d30000000023014434" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/68871eef000000001c030fac" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/68871eef000000001c030fac.jpg" alt="男装T恤拍摄例图 5">
+              </a>
+              <div class="image-caption"><strong>例图 5</strong><span>正方形裁剪和真人上身结合，适合讲宽松但有型。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/68871eef000000001c030fac" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            </div>
+            </section>
+
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>干净上身 / OOTD穿搭图</h3>
+                <p><b>适合：</b>纯色T、白T、黑T、Polo、针织Polo、通勤短袖和cleanfit穿搭。</p>
+                <ul><li>用全身照让用户看清T恤和裤子、鞋、包的关系，直接给出可照抄搭配。</li><li>背景要干净，通勤、街区、店铺、咖啡店都可以，但衣服主体要清楚。</li><li>标题要写具体风格：高智感、cleanfit、老钱风、夏日少年感或卡其色穿搭。</li></ul>
+              </div>
+              <div class="image-grid">
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69e7a17d00000000210047b7" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69e7a17d00000000210047b7.jpg" alt="男装T恤拍摄例图 1">
+              </a>
+              <div class="image-caption"><strong>例图 1</strong><span>黑T配浅色裤子完整，适合讲高智感穿搭。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69e7a17d00000000210047b7" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69d7772d0000000023010e6f" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69d7772d0000000023010e6f.jpg" alt="男装T恤拍摄例图 2">
+              </a>
+              <div class="image-caption"><strong>例图 2</strong><span>卡其色短袖搭配明确，适合做夏日干净男生模板。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69d7772d0000000023010e6f" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/683477d30000000021007681" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/683477d30000000021007681.jpg" alt="男装T恤拍摄例图 3">
+              </a>
+              <div class="image-caption"><strong>例图 3</strong><span>黄黑皮适配和全身穿搭同框，适合讲肤色友好。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/683477d30000000021007681" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69bd14ca0000000022029232" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69bd14ca0000000022029232.jpg" alt="男装T恤拍摄例图 4">
+              </a>
+              <div class="image-caption"><strong>例图 4</strong><span>Polo平铺式搭配，适合讲老钱风日常化。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69bd14ca0000000022029232" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69d4dcbc000000001a03325d" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69d4dcbc000000001a03325d.jpg" alt="男装T恤拍摄例图 5">
+              </a>
+              <div class="image-caption"><strong>例图 5</strong><span>店铺场景里的简约上身，适合让用户直接复制一套。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69d4dcbc000000001a03325d" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            </div>
+            </section>
+
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>白T基础 / 平铺挂拍图</h3>
+                <p><b>适合：</b>白T、纯色T、长袖打底、基础短袖、内搭外穿款和不挑人基础款。</p>
+                <ul><li>白T要拍出领口、厚度和洁净度，挂拍或平铺都要让衣身轮廓完整。</li><li>可以叠放、手持、衣架陈列，但背景要干净，避免白衣服被环境染色。</li><li>如果标题写不透或重磅，封面要补领口近景、厚度或吊牌。</li></ul>
+              </div>
+              <div class="image-grid">
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/6767c19d0000000014026aa3" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/6767c19d0000000014026aa3.jpg" alt="男装T恤拍摄例图 1">
+              </a>
+              <div class="image-caption"><strong>例图 1</strong><span>白T挂拍加手持，适合讲一件白T多季穿。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/6767c19d0000000014026aa3" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/67e25c4f000000001c007ba6" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/67e25c4f000000001c007ba6.jpg" alt="男装T恤拍摄例图 2">
+              </a>
+              <div class="image-caption"><strong>例图 2</strong><span>手持基础白T，适合讲打底和外穿都成立。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/67e25c4f000000001c007ba6" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/691ed503000000001e021f7c" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/691ed503000000001e021f7c.jpg" alt="男装T恤拍摄例图 3">
+              </a>
+              <div class="image-caption"><strong>例图 3</strong><span>长袖白T干净清楚，适合讲不挑身材。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/691ed503000000001e021f7c" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/67c847b50000000009016453" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/67c847b50000000009016453.jpg" alt="男装T恤拍摄例图 4">
+              </a>
+              <div class="image-caption"><strong>例图 4</strong><span>多件白T挂拍，适合讲纯棉基础款的货盘稳定。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/67c847b50000000009016453" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/682c198100000000030388e2" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/682c198100000000030388e2.jpg" alt="男装T恤拍摄例图 5">
+              </a>
+              <div class="image-caption"><strong>例图 5</strong><span>三色基础款挂拍，适合讲多色同版型选择。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/682c198100000000030388e2" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            </div>
+            </section>
+
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>面料参数 / 领口细节图</h3>
+                <p><b>适合：</b>重磅纯棉、匹马棉、COOLMAX、桑蚕丝、天丝醋酸、领口不垮和凉感面料。</p>
+                <ul><li>把吊牌、领标、克重、面料纹理或领口细节拍近，让参数有画面证据。</li><li>参数旁边要写体感结果，例如不透、凉、细腻、弹力、支撑和不粘。</li><li>细节图不要只拍一块布，最好保留一点衣服轮廓，用户知道这是哪件商品。</li></ul>
+              </div>
+              <div class="image-grid">
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69edf41700000000350268b9" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69edf41700000000350268b9.jpg" alt="男装T恤拍摄例图 1">
+              </a>
+              <div class="image-caption"><strong>例图 1</strong><span>领标和成分信息靠近镜头，适合讲多种面料组合。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69edf41700000000350268b9" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69a848de0000000022033f9e" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69a848de0000000022033f9e.jpg" alt="男装T恤拍摄例图 2">
+              </a>
+              <div class="image-caption"><strong>例图 2</strong><span>领口面料近景干净，适合讲COOLMAX和毛巾肌理。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69a848de0000000022033f9e" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/68135505000000002300f8de" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/68135505000000002300f8de.jpg" alt="男装T恤拍摄例图 3">
+              </a>
+              <div class="image-caption"><strong>例图 3</strong><span>真人讲解加凉感关键词，适合讲夏季体感。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/68135505000000002300f8de" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69f8572a000000003601bf5e" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69f8572a000000003601bf5e.jpg" alt="男装T恤拍摄例图 4">
+              </a>
+              <div class="image-caption"><strong>例图 4</strong><span>领标和面料细节清楚，适合讲昂贵材料。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69f8572a000000003601bf5e" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69f99381000000001e00c4e9" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69f99381000000001e00c4e9.jpg" alt="男装T恤拍摄例图 5">
+              </a>
+              <div class="image-caption"><strong>例图 5</strong><span>领口文字标签近景，适合讲松弛感和细节设计。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69f99381000000001e00c4e9" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            </div>
+            </section>
+
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>Polo商务 / 领型上身图</h3>
+                <p><b>适合：</b>Polo衫、亨利领、小立领、V领Polo、针织Polo、商务休闲和老钱风款。</p>
+                <ul><li>Polo封面要露出领口、门襟和肩线，用户要一眼看出它比普通T更正式。</li><li>可以真人上身配长裤，也可以用人台和半身细节补充领型。</li><li>标题里写老钱、通勤、高智感时，画面要干净，不要太花。</li></ul>
+              </div>
+              <div class="image-grid">
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/6867ac4e00000000120332c5" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/6867ac4e00000000120332c5.jpg" alt="男装T恤拍摄例图 1">
+              </a>
+              <div class="image-caption"><strong>例图 1</strong><span>生活场景全身Polo，适合讲日常通勤。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/6867ac4e00000000120332c5" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/683686a10000000003039edc" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/683686a10000000003039edc.jpg" alt="男装T恤拍摄例图 2">
+              </a>
+              <div class="image-caption"><strong>例图 2</strong><span>Polo显瘦海报感强，适合讲遮肉老钱风。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/683686a10000000003039edc" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69e75a68000000001a032302" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69e75a68000000001a032302.jpg" alt="男装T恤拍摄例图 3">
+              </a>
+              <div class="image-caption"><strong>例图 3</strong><span>亨利领真人上身，适合讲160到190都能穿。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69e75a68000000001a032302" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69ef3e59000000003601d521" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69ef3e59000000003601d521.jpg" alt="男装T恤拍摄例图 4">
+              </a>
+              <div class="image-caption"><strong>例图 4</strong><span>V领Polo配牛仔裤，适合讲老钱又俏皮。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69ef3e59000000003601d521" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69bbd9890000000021006981" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69bbd9890000000021006981.jpg" alt="男装T恤拍摄例图 5">
+              </a>
+              <div class="image-caption"><strong>例图 5</strong><span>平铺式Polo套装，适合讲cleanfit高智感。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69bbd9890000000021006981" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            </div>
+            </section>
+
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>印花图案 / 趣味IP近景图</h3>
+                <p><b>适合：</b>宠物印花、文字梗T、联名IP、插画图案、情侣趣味款和系列上新。</p>
+                <ul><li>图案必须清楚，最好让胸前图案占画面中心，文字不要盖住核心印花。</li><li>多图案系列可以平铺成组，单件款可以拍局部近景或上身半身。</li><li>标题要写这件图案表达什么情绪，而不是只写印花短袖。</li></ul>
+              </div>
+              <div class="image-grid">
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69b7628b000000001a0320b5" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69b7628b000000001a0320b5.jpg" alt="男装T恤拍摄例图 1">
+              </a>
+              <div class="image-caption"><strong>例图 1</strong><span>文字梗直接占满胸前，适合讲精神状态T。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69b7628b000000001a0320b5" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69c7d50a0000000023024ee5" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69c7d50a0000000023024ee5.jpg" alt="男装T恤拍摄例图 2">
+              </a>
+              <div class="image-caption"><strong>例图 2</strong><span>香蕉图案上身明确，适合讲潮男趣味款。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69c7d50a0000000023024ee5" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/6a103392000000003601ae66" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/6a103392000000003601ae66.jpg" alt="男装T恤拍摄例图 3">
+              </a>
+              <div class="image-caption"><strong>例图 3</strong><span>四件蓝色系平铺，适合讲夏天生命力和系列感。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/6a103392000000003601ae66" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69e3457d000000001a036dfb" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69e3457d000000001a036dfb.jpg" alt="男装T恤拍摄例图 4">
+              </a>
+              <div class="image-caption"><strong>例图 4</strong><span>猫咪图案排布完整，适合讲宠物IP记忆点。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69e3457d000000001a036dfb" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            </div>
+            </section>
+
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>女友视角 / 男友穿搭图</h3>
+                <p><b>适合：</b>男友礼物、情侣同款、女生帮男生选衣、男友改造和一套穿搭推荐。</p>
+                <ul><li>画面里可以出现女生手持、情侣同框或男友上身，生活感比棚拍更重要。</li><li>如果写改造，最好拍前后状态、同一男生不同搭配或女生讲解视角。</li><li>封面文字要说穿上后的结果：干净、松弛、显瘦、好看或不踩雷。</li></ul>
+              </div>
+              <div class="image-grid">
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/68513527000000002202a695" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/68513527000000002202a695.jpg" alt="男装T恤拍摄例图 1">
+              </a>
+              <div class="image-caption"><strong>例图 1</strong><span>女生和男友同框，适合讲女友视角下的男友改造。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/68513527000000002202a695" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69cd1b1a000000001d01a95f" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69cd1b1a000000001d01a95f.jpg" alt="男装T恤拍摄例图 2">
+              </a>
+              <div class="image-caption"><strong>例图 2</strong><span>女生自拍带出男生上身，适合讲情侣视角和日常约会感。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69cd1b1a000000001d01a95f" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69b908f7000000001b0011d2" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69b908f7000000001b0011d2.jpg" alt="男装T恤拍摄例图 3">
+              </a>
+              <div class="image-caption"><strong>例图 3</strong><span>男女同款上身对比清楚，适合讲两个人一起参考的穿搭。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69b908f7000000001b0011d2" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69b65fa40000000023011aac" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69b65fa40000000023011aac.jpg" alt="男装T恤拍摄例图 4">
+              </a>
+              <div class="image-caption"><strong>例图 4</strong><span>女生和人台同框，适合讲直接复制男生穿搭。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69b65fa40000000023011aac" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69e5e0de000000001a027857" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69e5e0de000000001a027857.jpg" alt="男装T恤拍摄例图 5">
+              </a>
+              <div class="image-caption"><strong>例图 5</strong><span>改造男友主题明确，适合讲关系型种草。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69e5e0de000000001a027857" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            </div>
+            </section>
+
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>多色货盘 / 上新陈列图</h3>
+                <p><b>适合：</b>基础纯色T、多色同版型、黑白T、清冷色系、系列上新和福利现货。</p>
+                <ul><li>把颜色数量拍出来，衣架、货架、平铺矩阵都能让用户感到选择丰富。</li><li>颜色名或价格可以标在图上，但不要遮住颜色本身。</li><li>适合配合上新、补货、买一送一、系列色和多色任选标题。</li></ul>
+              </div>
+              <div class="image-grid">
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69a80891000000001a02e469" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69a80891000000001a02e469.jpg" alt="男装T恤拍摄例图 1">
+              </a>
+              <div class="image-caption"><strong>例图 1</strong><span>整排白T挂拍，适合讲基础款现货充足。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69a80891000000001a02e469" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69ee34770000000038034f89" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69ee34770000000038034f89.jpg" alt="男装T恤拍摄例图 2">
+              </a>
+              <div class="image-caption"><strong>例图 2</strong><span>同版型多蓝色挂架，适合讲色系选择。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69ee34770000000038034f89" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/680355ad000000001d000ad0" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/680355ad000000001d000ad0.jpg" alt="男装T恤拍摄例图 3">
+              </a>
+              <div class="image-caption"><strong>例图 3</strong><span>黑白多件陈列，适合讲经典基础款货盘。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/680355ad000000001d000ad0" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/6828b358000000002202cbfa" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/6828b358000000002202cbfa.jpg" alt="男装T恤拍摄例图 4">
+              </a>
+              <div class="image-caption"><strong>例图 4</strong><span>多套上身拼图，适合讲T恤选择集合。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/6828b358000000002202cbfa" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69c6342e000000002800a2b8" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69c6342e000000002800a2b8.jpg" alt="男装T恤拍摄例图 5">
+              </a>
+              <div class="image-caption"><strong>例图 5</strong><span>紫色系多件并排，适合讲同版型多色上新。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69c6342e000000002800a2b8" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            </div>
+            </section>
+
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>发货包装 / 好价信任图</h3>
+                <p><b>适合：</b>奢品线清仓、撤柜捡漏、现货到货、吊牌包装、库存发货和高价低卖款。</p>
+                <ul><li>拍包装盒、吊牌、仓库、发货台或成堆现货，让用户相信不是空口好价。</li><li>价格锚点要和实物证据放一起，例如吊牌价、现价、反季清仓和撤柜。</li><li>不要只拍快递盒，最好让商品、标签和数量同时出现。</li></ul>
+              </div>
+              <div class="image-grid">
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69b7fac10000000021011d0d" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69b7fac10000000021011d0d.jpg" alt="男装T恤拍摄例图 1">
+              </a>
+              <div class="image-caption"><strong>例图 1</strong><span>奢品包装盒和真人讲解同框，适合讲高端短袖捡漏。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69b7fac10000000021011d0d" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/695214df000000001e00ca9e" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/695214df000000001e00ca9e.jpg" alt="男装T恤拍摄例图 2">
+              </a>
+              <div class="image-caption"><strong>例图 2</strong><span>反季清仓文字加真实折叠，适合讲破价理由。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/695214df000000001e00ca9e" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69d3c333000000001a0215ac" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69d3c333000000001a0215ac.jpg" alt="男装T恤拍摄例图 3">
+              </a>
+              <div class="image-caption"><strong>例图 3</strong><span>多件现货平铺，适合讲品牌T恤库存。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69d3c333000000001a0215ac" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/696e3c2d000000000b010f8b" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/696e3c2d000000000b010f8b.jpg" alt="男装T恤拍摄例图 4">
+              </a>
+              <div class="image-caption"><strong>例图 4</strong><span>黄色盒子堆叠，适合讲撤柜好价。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/696e3c2d000000000b010f8b" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/698d82c60000000009038f84" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/698d82c60000000009038f84.jpg" alt="男装T恤拍摄例图 5">
+              </a>
+              <div class="image-caption"><strong>例图 5</strong><span>包装盒和讲解人同框，适合讲高端面料反季价。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/698d82c60000000009038f84" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            </div>
+            </section>
+
+      <div class="note">做男装T恤内容时，标题和封面最好讲同一个利益点：如果标题写显瘦，封面就拍真人体型和版型线；如果标题写重磅纯棉，封面就拍克重、领口和质感；如果标题写好价现货，封面就拍货架、吊牌和包装。</div>
+    </section>
+  </main>
+</body>
+</html>

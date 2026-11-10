@@ -1,0 +1,969 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>鞋包皮带配件商笔内容教程</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #20231f;
+      --muted: #5d625b;
+      --line: #dbe0d5;
+      --paper: #fbfbf7;
+      --soft: #eef3ea;
+      --accent: #27684f;
+      --accent-2: #a6632f;
+      --white: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+      line-height: 1.65;
+    }
+    a { color: inherit; text-decoration: none; }
+    a:hover { color: var(--accent); }
+    .hero {
+      min-height: 58vh;
+      padding: 56px 24px 36px;
+      background:
+        linear-gradient(120deg, rgba(255,255,255,.95), rgba(251,251,247,.66)),
+        url("outputs/covers/6923c1db000000001e03b02d.jpg") center 48% / cover;
+      display: flex;
+      align-items: flex-end;
+      border-bottom: 1px solid var(--line);
+    }
+    .hero-inner { width: min(1180px, 100%); margin: 0 auto; }
+    .eyebrow { color: var(--accent); font-weight: 700; font-size: 14px; }
+    h1 {
+      margin: 10px 0 14px;
+      font-size: clamp(34px, 6vw, 72px);
+      line-height: 1.08;
+      letter-spacing: 0;
+      max-width: 880px;
+    }
+    .lead { max-width: 760px; color: #454942; font-size: 18px; }
+    .nav {
+      position: sticky;
+      top: 0;
+      z-index: 4;
+      background: rgba(251,251,247,.94);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--line);
+      padding: 10px 18px;
+      overflow-x: auto;
+      white-space: nowrap;
+    }
+    .nav-inner { width: min(1180px, 100%); margin: 0 auto; display: flex; gap: 10px; }
+    .nav a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 34px;
+      padding: 6px 12px;
+      border: 1px solid var(--line);
+      background: var(--white);
+      border-radius: 999px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    main { width: min(1180px, calc(100% - 32px)); margin: 0 auto; padding: 34px 0 64px; }
+    section { padding: 30px 0 20px; }
+    .section-head {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(220px, 360px);
+      gap: 24px;
+      align-items: end;
+      margin-bottom: 18px;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 16px;
+    }
+    h2 { margin: 0; font-size: 30px; line-height: 1.25; letter-spacing: 0; }
+    .section-head p { margin: 0; color: var(--muted); font-size: 15px; }
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    .card, .point, .direction {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 18px;
+      min-width: 0;
+    }
+    .card h3, .point h3 { margin: 0 0 10px; font-size: 20px; line-height: 1.3; letter-spacing: 0; }
+    .label { font-size: 12px; font-weight: 700; color: var(--accent-2); margin-top: 12px; }
+    .muted { color: var(--muted); }
+    ul { padding-left: 18px; margin: 8px 0 0; }
+    li { margin: 5px 0; overflow-wrap: anywhere; }
+    .examples a {
+      display: block;
+      padding: 8px 0;
+      border-bottom: 1px dashed #e1e7da;
+      color: #2d5875;
+    }
+    .points { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+    .point h3 { font-size: 18px; }
+    .direction { margin-bottom: 18px; }
+    .direction-top {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(240px, 360px);
+      gap: 18px;
+      align-items: start;
+    }
+    .direction h3 { margin: 0 0 8px; font-size: 23px; line-height: 1.25; }
+    .gallery { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; margin-top: 16px; }
+    .shot {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      overflow: hidden;
+      background: var(--soft);
+      min-width: 0;
+      margin: 0;
+    }
+    .shot img {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      display: block;
+      background: #eee;
+    }
+    .shot p { margin: 0; padding: 10px; font-size: 13px; line-height: 1.45; color: #464a43; }
+    .shot .link { display: block; padding: 0 10px 10px; font-size: 13px; color: var(--accent); }
+    .formula {
+      display: inline-block;
+      margin: 6px 0 8px;
+      padding: 6px 10px;
+      background: var(--soft);
+      border-radius: 6px;
+      color: #33372f;
+      font-weight: 700;
+    }
+    @media (max-width: 1040px) {
+      .gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .points { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 860px) {
+      .hero { min-height: 54vh; padding: 42px 18px 28px; }
+      .lead { font-size: 16px; }
+      main { width: min(100% - 24px, 1180px); }
+      .section-head, .direction-top { grid-template-columns: 1fr; }
+      .grid, .points { grid-template-columns: 1fr; }
+      .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .nav-inner { width: max-content; min-width: 100%; }
+      h2 { font-size: 25px; }
+      .card h3, .direction h3 { font-size: 20px; }
+    }
+    @media (max-width: 460px) {
+      .gallery { grid-template-columns: 1fr; }
+      .card, .direction, .point { padding: 14px; }
+    }
+    </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="eyebrow">小红书商笔内容教程</div>
+      <h1>鞋包皮带配件商笔内容教程</h1>
+      <p class="lead">围绕标题、卖点买点和商品图拍摄形式，拆解鞋垫、鞋花、包挂、包带、腰带等配件商家可直接复用的表达方法。页面中的标题例子和例图都可以点回原笔记学习。</p>
+    </div>
+  </header>
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="#title-tricks">通用标题技巧</a>
+      <a href="#cutins">不同切入点标题教程</a>
+      <a href="#selling-buying">不同卖点买点</a>
+      <a href="#image-guide">商品图拍摄形式教程</a>
+    </div>
+  </nav>
+  <main>
+    <section id="title-tricks">
+      <div class="section-head">
+        <h2>通用标题技巧</h2>
+        <p>鞋包配件标题要把“小问题、小场景、小效果”讲清楚：用户先判断是不是自己的鞋、包、脚型或送礼场景能用。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <h3>先写具体小问题，再写配件解决结果</h3>
+          <div class="label">具体怎么写</div>
+          <p>不要只写鞋垫、后跟贴、包带上新，可以写扁平足、掉跟、磨脚、包只能手拎、肩带太短这些真实小问题。</p>
+          <div class="label">适合什么卖点</div>
+          <p>鞋垫、足弓垫、后跟贴、防磨贴、包带、内胆和保护膜等功能配件。</p>
+          <div class="label">为什么管用</div>
+          <p>配件客单不一定高，但购买动机很具体。标题先命中小麻烦，用户才会觉得这件小东西有必要买。</p>
+          <div class="label">标题例子</div>
+          <ul class="examples"><li><a href="https://www.xiaohongshu.com/explore/689ff7ba000000001d021398" target="_blank" rel="noopener">鞋子买大了？别慌！👠 教你1秒拯救不合脚鞋！</a></li><li><a href="https://www.xiaohongshu.com/explore/69a5a7f1000000001b017379" target="_blank" rel="noopener">高跟鞋掉跟用了后跟贴和半码垫没有用怎么办</a></li><li><a href="https://www.xiaohongshu.com/explore/68ca2af800000000130281d6" target="_blank" rel="noopener">乐福鞋走路掉跟，贴 了后跟贴没有用怎么办</a></li><li><a href="https://www.xiaohongshu.com/explore/6822177a000000000f033f00" target="_blank" rel="noopener">高跟鞋大一个手指掉跟怎么办？</a></li><li><a href="https://www.xiaohongshu.com/explore/68ede27c000000000700baa4" target="_blank" rel="noopener">前脚掌长老茧，走路磨😭😭</a></li></ul>
+        </article>
+
+        <article class="card">
+          <h3>数字要服务判断</h3>
+          <div class="label">具体怎么写</div>
+          <p>写 13W 单、1W+、500 单、30 秒、5cm、9.9、20 元时，后面要接效果、库存、安装或价格判断。</p>
+          <div class="label">适合什么卖点</div>
+          <p>热卖挂件、增高垫、清仓款、包带安装、低价钥匙扣和腰带。</p>
+          <div class="label">为什么管用</div>
+          <p>数字能把小配件从可买可不买，变成用户能马上判断的选择题。</p>
+          <div class="label">标题例子</div>
+          <ul class="examples"><li><a href="https://www.xiaohongshu.com/explore/6923d73c000000001e035b97" target="_blank" rel="noopener">为了小红马的品质，我们决定一天限量 500 单</a></li><li><a href="https://www.xiaohongshu.com/explore/69f599ef000000002301ca60" target="_blank" rel="noopener">仅9.9就有这么粉嫩的kitty钥匙扣！🎀</a></li><li><a href="https://www.xiaohongshu.com/explore/6801c9dd000000001d01a66c" target="_blank" rel="noopener">珑骧mini敲详细安装教程！30秒手提变斜跨~</a></li><li><a href="https://www.xiaohongshu.com/explore/69ac21c1000000001d024c2c" target="_blank" rel="noopener">抛洒娃娃又爆单啦💒卖了1w+咯～备婚姐妹冲❗️</a></li><li><a href="https://www.xiaohongshu.com/explore/68cb6ecc0000000014008ecc" target="_blank" rel="noopener">销量13W单了🔥请相信小个子的增高鞋垫🐮👍</a></li></ul>
+        </article>
+
+        <article class="card">
+          <h3>把人群和使用场景写出来</h3>
+          <div class="label">具体怎么写</div>
+          <p>写小个子、扁平足、备婚、新娘、生日礼物、书包、洞洞鞋、Speedy20、Carryall 等具体人群和场景。</p>
+          <div class="label">适合什么卖点</div>
+          <p>适配特定鞋型、包型、节日、婚礼或人群的小配件。</p>
+          <div class="label">为什么管用</div>
+          <p>鞋包配件最怕用户不知道是不是自己能用。场景和对象越明确，越容易让用户对号入座。</p>
+          <div class="label">标题例子</div>
+          <ul class="examples"><li><a href="https://www.xiaohongshu.com/explore/69b57f90000000001f007737" target="_blank" rel="noopener">新娘千万要记得买这个小东西！！！（真的有用</a></li><li><a href="https://www.xiaohongshu.com/explore/697c4702000000002103d769" target="_blank" rel="noopener">🇫🇷She’s Talk I适用于Lindy包包的挂件</a></li><li><a href="https://www.xiaohongshu.com/explore/698b253f000000001a024d7e" target="_blank" rel="noopener">一双增高垫就能让你体验180的身高</a></li><li><a href="https://www.xiaohongshu.com/explore/680849ea000000001d02e583" target="_blank" rel="noopener">分享我的小个子必备！匡威矮子乐🙋🏻‍♀️</a></li><li><a href="https://www.xiaohongshu.com/explore/68bea364000000001b03e99a" target="_blank" rel="noopener">摸鱼翻包｜一招学会carryall带子打结不伤包！</a></li></ul>
+        </article>
+
+        <article class="card">
+          <h3>颜值型配件要写搭配对象</h3>
+          <div class="label">具体怎么写</div>
+          <p>写洞洞鞋、骨白色鞋、书包、包包、LV、Speedy20、Lindy、腰带，而不是只写好可爱、好好看。</p>
+          <div class="label">适合什么卖点</div>
+          <p>鞋花、包挂、钥匙扣、腰带、包带和装饰类配件。</p>
+          <div class="label">为什么管用</div>
+          <p>装饰配件靠颜值吸引，但用户还要判断能不能搭自己的鞋包。搭配对象能降低想象成本。</p>
+          <div class="label">标题例子</div>
+          <ul class="examples"><li><a href="https://www.xiaohongshu.com/explore/686bd7fe0000000022030f12" target="_blank" rel="noopener">谁懂骨白色云朵和西太后鞋花的适配度</a></li><li><a href="https://www.xiaohongshu.com/explore/694775b4000000001e035088" target="_blank" rel="noopener">最适合挂书包上的东西出现了</a></li><li><a href="https://www.xiaohongshu.com/explore/68188c0b0000000023003431" target="_blank" rel="noopener">谁懂‼️因为一根肩带又重新爱上了speedy20🥹</a></li><li><a href="https://www.xiaohongshu.com/explore/69624855000000001a0322b0" target="_blank" rel="noopener">今年最爱的腰带</a></li><li><a href="https://www.xiaohongshu.com/explore/66cdebb2000000001f03fea0" target="_blank" rel="noopener">白色洞洞鞋配什么鞋花好看呀</a></li></ul>
+        </article>
+
+        <article class="card">
+          <h3>补货、发货、断货要给明确时点</h3>
+          <div class="label">具体怎么写</div>
+          <p>写补货啦、发货啦、到仓啦、卖完下架、年前最后一批、现货，用库存状态推动点击。</p>
+          <div class="label">适合什么卖点</div>
+          <p>IP 挂件、热门鞋花、婚礼抛洒娃娃、限量手作和清仓款。</p>
+          <div class="label">为什么管用</div>
+          <p>很多配件是冲动型购买，时点明确会让用户知道现在点进来有意义。</p>
+          <div class="label">标题例子</div>
+          <ul class="examples"><li><a href="https://www.xiaohongshu.com/explore/69c7c36a0000000021013a77" target="_blank" rel="noopener">淡雪白草莓美乐蒂挂 补货啦…🤍！</a></li><li><a href="https://www.xiaohongshu.com/explore/69365a62000000001e00e66e" target="_blank" rel="noopener">黑皮长腿kitty发货啦🥰</a></li><li><a href="https://www.xiaohongshu.com/explore/69319034000000001e0354b0" target="_blank" rel="noopener">小马真的要断货了😢卖完这200单下架</a></li><li><a href="https://www.xiaohongshu.com/explore/69cf9e0c000000001a02f1e0" target="_blank" rel="noopener">久等了！！nanaco糖球补货到仓啦！📦</a></li><li><a href="https://www.xiaohongshu.com/explore/691b43ea000000001b024205" target="_blank" rel="noopener">📣等了好久的黑皮kitty有现货啦!!</a></li></ul>
+        </article>
+
+        <article class="card">
+          <h3>对比和避坑要让用户看懂差异</h3>
+          <div class="label">具体怎么写</div>
+          <p>用买错、Pxx 再见、我们的 vs 别人的、正版、改造前后、没有对比就没有伤害，后面接具体差异。</p>
+          <div class="label">适合什么卖点</div>
+          <p>足弓垫、增高垫、后跟贴、包带改造、原创鞋花和保护膜。</p>
+          <div class="label">为什么管用</div>
+          <p>配件容易出现便宜替代品。对比标题能把质量、适配和效果差异讲得更快。</p>
+          <div class="label">标题例子</div>
+          <ul class="examples"><li><a href="https://www.xiaohongshu.com/explore/68e685dc0000000007021271" target="_blank" rel="noopener">别再买错啦！我们的足弓垫真的不一样！😭</a></li><li><a href="https://www.xiaohongshu.com/explore/66fdfdd2000000002a0353d4" target="_blank" rel="noopener">Pxx再见‼️增高垫果然没有对比就没有伤害…</a></li><li><a href="https://www.xiaohongshu.com/explore/6824b0f4000000002301cd2b" target="_blank" rel="noopener">😭😭谢谢宝宝们支持我们正版的足弓垫</a></li><li><a href="https://www.xiaohongshu.com/explore/66810425000000001f007d07" target="_blank" rel="noopener">speedy20肩带改造后💗真的越背越上头</a></li><li><a href="https://www.xiaohongshu.com/explore/6735ae18000000001a01fdda" target="_blank" rel="noopener">再讲1w次‼️lv sidrtrunk都去配这个保护膜！</a></li></ul>
+        </article>
+
+        <article class="card">
+          <h3>礼物和情绪价值要写收礼反应</h3>
+          <div class="label">具体怎么写</div>
+          <p>可以写谁收到会喜欢、好闺闺、生日礼物、好运、开运、备婚姐妹、伴娘团都在问。</p>
+          <div class="label">适合什么卖点</div>
+          <p>包挂、钥匙扣、婚礼抛洒娃娃、IP 礼盒和可爱挂件。</p>
+          <div class="label">为什么管用</div>
+          <p>装饰型配件不只卖功能，也卖情绪价值。标题写收礼反应，比只写可爱更有购买理由。</p>
+          <div class="label">标题例子</div>
+          <ul class="examples"><li><a href="https://www.xiaohongshu.com/explore/69bed7a6000000001a036c5f" target="_blank" rel="noopener">🎀 谁收到这份Kitty生日礼物会不迷糊啊！</a></li><li><a href="https://www.xiaohongshu.com/explore/69ef0df10000000038022804" target="_blank" rel="noopener">一举高粽✨高/中考好运小粽子挂件</a></li><li><a href="https://www.xiaohongshu.com/explore/697c56fb000000000a02dfe2" target="_blank" rel="noopener">是谁收到好闺闺送的🍔憨八嘎kitty了..</a></li><li><a href="https://www.xiaohongshu.com/explore/69ec0ef0000000002301fa97" target="_blank" rel="noopener">🎂拜托！谁收到这份生日礼物会不迷糊呀～</a></li><li><a href="https://www.xiaohongshu.com/explore/69bcd17500000000210381e2" target="_blank" rel="noopener">整个伴娘团都在问我要链接…好用到哭😭</a></li></ul>
+        </article>
+
+        <article class="card">
+          <h3>教程型标题要给动作结果</h3>
+          <div class="label">具体怎么写</div>
+          <p>写安装、改造、怎么选、怎么系、怎么贴、30 秒变斜挎，让用户知道点进去能学会什么。</p>
+          <div class="label">适合什么卖点</div>
+          <p>包带、肩带、鞋花、保护膜、分趾垫、防磨贴和需要教育使用方法的配件。</p>
+          <div class="label">为什么管用</div>
+          <p>很多配件需要用户理解怎么用。教程标题把商品内容变成实用内容，更容易被收藏和转发。</p>
+          <div class="label">标题例子</div>
+          <ul class="examples"><li><a href="https://www.xiaohongshu.com/explore/6801c9dd000000001d01a66c" target="_blank" rel="noopener">珑骧mini敲详细安装教程！30秒手提变斜跨~</a></li><li><a href="https://www.xiaohongshu.com/explore/68d8b8da000000001201ec6a" target="_blank" rel="noopener">Speedy20的几款肩带怎么选❗️❓</a></li><li><a href="https://www.xiaohongshu.com/explore/67dbf384000000001d0255b1" target="_blank" rel="noopener">Speedy20超全改造攻略来啦🔥码住！！</a></li><li><a href="https://www.xiaohongshu.com/explore/66ffac65000000002c016301" target="_blank" rel="noopener">沉浸式安装洞洞鞋鞋花vlog✨</a></li><li><a href="https://www.xiaohongshu.com/explore/66691d91000000000d00ee93" target="_blank" rel="noopener">Carryall带子经典系法，你学会了吗⁉️</a></li></ul>
+        </article>
+        </div>
+    </section>
+    <section id="cutins">
+      <div class="section-head">
+        <h2>不同切入点标题教程</h2>
+        <p>每一种切入点都配真实标题例子，商家可以按自己的配件类型、适配对象和使用场景直接套用。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <h3>鞋垫 / 足弓 / 直腿切入</h3>
+          <p class="muted">适合足弓垫、矫正鞋垫、久走鞋垫、支撑鞋垫和脚型相关配件。</p>
+          <div class="formula">脚型问题 + 鞋垫功能 + 走路或腿型结果</div>
+          <div class="label">标题里要写清楚</div>
+          <p>写扁平足、足弓、久走、暴走、腿弯、直腿、脚底支撑，不要只写舒服。</p>
+          <div class="label">不要这样写</div>
+          <p>不要只说鞋垫黑科技，用户要知道它解决哪种脚的问题。</p>
+          <div class="label">标题例子</div>
+          <ul class="examples"><li><a href="https://www.xiaohongshu.com/explore/6923c1db000000001e03b02d" target="_blank" rel="noopener">谁懂啊！这个鞋垫真的太牛了！</a></li><li><a href="https://www.xiaohongshu.com/explore/696a06a4000000000a02bffb" target="_blank" rel="noopener">鞋垫界的黑科技，真的被惊艳到了！</a></li><li><a href="https://www.xiaohongshu.com/explore/69844a72000000000a029ea7" target="_blank" rel="noopener">谁懂啊！扁平足终于找到救命鞋垫了！</a></li><li><a href="https://www.xiaohongshu.com/explore/69649d95000000001a0330f1" target="_blank" rel="noopener">发现一个超好的足弓直腿垫！</a></li><li><a href="https://www.xiaohongshu.com/explore/69743c59000000002801dd30" target="_blank" rel="noopener">扁平足久走暴走都不酸，足弓鞋垫 yyds！</a></li></ul>
+        </article>
+
+        <article class="card">
+          <h3>增高 / 小个子 / 鞋型适配切入</h3>
+          <p class="muted">适合增高垫、半垫、全垫、不同鞋型专用垫和小个子显高配件。</p>
+          <div class="formula">身高/鞋型 + 增高数字 + 不累脚或不露馅证明</div>
+          <div class="label">标题里要写清楚</div>
+          <p>把 158、小个子、萨洛蒙、德训、Gazelle、匡威、增高几厘米写到前半句。</p>
+          <div class="label">不要这样写</div>
+          <p>不要只写显高神器，鞋垫类标题要说明适配什么鞋、会不会累脚。</p>
+          <div class="label">标题例子</div>
+          <ul class="examples"><li><a href="https://www.xiaohongshu.com/explore/67de2100000000001201c216" target="_blank" rel="noopener">新手小白千万不要错过的增高垫大测评🙏🏻</a></li><li><a href="https://www.xiaohongshu.com/explore/67ca8b7c000000001203d29d" target="_blank" rel="noopener">158小个子的萨洛蒙专用增高垫来啦🤲🏻</a></li><li><a href="https://www.xiaohongshu.com/explore/68d751e3000000001302ad6b" target="_blank" rel="noopener">158小土豆自用增高垫（德训spezial版😃）</a></li><li><a href="https://www.xiaohongshu.com/explore/68cb6ecc0000000014008ecc" target="_blank" rel="noopener">销量13W单了🔥请相信小个子的增高鞋垫🐮👍</a></li><li><a href="https://www.xiaohongshu.com/explore/67a703aa0000000017039eb8" target="_blank" rel="noopener">158穿gazelle草莓熊搭配增高垫测评</a></li></ul>
+        </article>
+
+        <article class="card">
+          <h3>掉跟 / 磨脚 / 不合脚补救切入</h3>
+          <p class="muted">适合后跟贴、防磨贴、半码垫、前掌垫、分趾贴和婚鞋/高跟鞋补救配件。</p>
+          <div class="formula">具体疼点 + 小配件 + 立刻改善结果</div>
+          <div class="label">标题里要写清楚</div>
+          <p>写掉跟、磨脚、鞋大了、老茧、前脚掌疼、高跟鞋、婚礼，不要只写保护贴。</p>
+          <div class="label">不要这样写</div>
+          <p>不要只拍产品小件，标题和画面都要让用户知道贴在哪里、解决什么。</p>
+          <div class="label">标题例子</div>
+          <ul class="examples"><li><a href="https://www.xiaohongshu.com/explore/69e0ff2e000000001a025a2c" target="_blank" rel="noopener">这个后跟贴像是有很多小吸盘牢牢吸住脚后跟</a></li><li><a href="https://www.xiaohongshu.com/explore/685425bb000000001301274e" target="_blank" rel="noopener">就这个像小牙齿的硅胶后跟贴拯救了掉跟的鞋</a></li><li><a href="https://www.xiaohongshu.com/explore/69aed5a1000000001d01349b" target="_blank" rel="noopener">用过最好用的防脱跟后跟贴嘎嘎好使</a></li><li><a href="https://www.xiaohongshu.com/explore/689ff7ba000000001d021398" target="_blank" rel="noopener">鞋子买大了？别慌！👠 教你1秒拯救不合脚鞋！</a></li><li><a href="https://www.xiaohongshu.com/explore/68ff62ba000000000300d52e" target="_blank" rel="noopener">穿高跟鞋磨脚的都去用它!! 真的巨好用👍</a></li></ul>
+        </article>
+
+        <article class="card">
+          <h3>洞洞鞋 / 鞋花 / DIY 装饰切入</h3>
+          <p class="muted">适合洞洞鞋鞋花、芭蕾鞋装饰、鞋扣、鞋链、成套 DIY 配件和风格化鞋花。</p>
+          <div class="formula">鞋型/颜色 + 鞋花风格 + 上脚或安装结果</div>
+          <div class="label">标题里要写清楚</div>
+          <p>写洞洞鞋、骨白、黑色、重工、蝴蝶、珍珠、安装、适配度和上脚效果。</p>
+          <div class="label">不要这样写</div>
+          <p>不要只写新品鞋花，要把它搭哪双鞋、能变成什么风格说清楚。</p>
+          <div class="label">标题例子</div>
+          <ul class="examples"><li><a href="https://www.xiaohongshu.com/explore/6819cf78000000001200143a" target="_blank" rel="noopener">沉浸式diy洞洞鞋配饰｜清冷冰花来噜‼️</a></li><li><a href="https://www.xiaohongshu.com/explore/699eac320000000022031cd8" target="_blank" rel="noopener">一个视频解锁【暗夜荆棘】黑紫重工鞋花细节💜</a></li><li><a href="https://www.xiaohongshu.com/explore/69e60283000000001b002508" target="_blank" rel="noopener">洞洞鞋基础 鞋花就不基础</a></li><li><a href="https://www.xiaohongshu.com/explore/686bd7fe0000000022030f12" target="_blank" rel="noopener">谁懂骨白色云朵和西太后鞋花的适配度</a></li><li><a href="https://www.xiaohongshu.com/explore/69b61951000000002200cd45" target="_blank" rel="noopener">骨白洞洞鞋的天选CP🤍白月光珍珠鞋花</a></li></ul>
+        </article>
+
+        <article class="card">
+          <h3>包挂 / 钥匙扣 / IP 情绪价值切入</h3>
+          <p class="muted">适合毛绒挂件、IP 包挂、钥匙扣、车挂、书包挂和手作挂件。</p>
+          <div class="formula">IP/情绪词 + 挂在哪里 + 送礼或陪伴理由</div>
+          <div class="label">标题里要写清楚</div>
+          <p>写包挂、书包、钥匙扣、生日礼物、好运、开运、可爱、被问链接。</p>
+          <div class="label">不要这样写</div>
+          <p>不要只说可爱，最好让用户知道挂在哪里、送给谁、为什么想买。</p>
+          <div class="label">标题例子</div>
+          <ul class="examples"><li><a href="https://www.xiaohongshu.com/explore/69f4b2f30000000037037616" target="_blank" rel="noopener">谢谢大家支持😭我们的蛋挞挂件卖了一万单</a></li><li><a href="https://www.xiaohongshu.com/explore/69bed7a6000000001a036c5f" target="_blank" rel="noopener">🎀 谁收到这份Kitty生日礼物会不迷糊啊！</a></li><li><a href="https://www.xiaohongshu.com/explore/69d48c000000000021010058" target="_blank" rel="noopener">🧿随身携带的平安符 | 蜜蜡挂件</a></li><li><a href="https://www.xiaohongshu.com/explore/694775b4000000001e035088" target="_blank" rel="noopener">最适合挂书包上的东西出现了</a></li><li><a href="https://www.xiaohongshu.com/explore/69b428b0000000001b0012d4" target="_blank" rel="noopener">yukio幸运星挂件 | 挂上它，好运就来了❗️❗️</a></li></ul>
+        </article>
+
+        <article class="card">
+          <h3>包带 / 肩带 / 包包改造切入</h3>
+          <p class="muted">适合 Speedy20、珑骧 mini、Carryall、Lindy 等包型的肩带、手柄、内胆和改造配件。</p>
+          <div class="formula">具体包型 + 改造动作 + 背法或使用结果</div>
+          <div class="label">标题里要写清楚</div>
+          <p>写包型名、肩带、手提变斜挎、怎么系、怎么选、改造前后、30 秒。</p>
+          <div class="label">不要这样写</div>
+          <p>不要只写肩带好看，包包配件要讲清楚能让包多一种用法。</p>
+          <div class="label">标题例子</div>
+          <ul class="examples"><li><a href="https://www.xiaohongshu.com/explore/6801c9dd000000001d01a66c" target="_blank" rel="noopener">珑骧mini敲详细安装教程！30秒手提变斜跨~</a></li><li><a href="https://www.xiaohongshu.com/explore/68d8b8da000000001201ec6a" target="_blank" rel="noopener">Speedy20的几款肩带怎么选❗️❓</a></li><li><a href="https://www.xiaohongshu.com/explore/67dbf384000000001d0255b1" target="_blank" rel="noopener">Speedy20超全改造攻略来啦🔥码住！！</a></li><li><a href="https://www.xiaohongshu.com/explore/68188c0b0000000023003431" target="_blank" rel="noopener">谁懂‼️因为一根肩带又重新爱上了speedy20🥹</a></li><li><a href="https://www.xiaohongshu.com/explore/69685148000000002103f73c" target="_blank" rel="noopener">谁说珑骧mini只能手拎？看我改造解放双手~</a></li></ul>
+        </article>
+
+        <article class="card">
+          <h3>皮带 / 腰带 / 穿搭视觉中心切入</h3>
+          <p class="muted">适合腰带、皮带、腰封、编织腰带、复古腰带和穿搭配饰。</p>
+          <div class="formula">风格/材质 + 腰带类型 + 一套穿搭里的视觉结果</div>
+          <div class="label">标题里要写清楚</div>
+          <p>写头层牛皮、双面、Vintage、花腰带、视觉中心、A or B、价格和搭配场景。</p>
+          <div class="label">不要这样写</div>
+          <p>不要只拍一条腰带，腰带用户更想看上身比例和搭配变化。</p>
+          <div class="label">标题例子</div>
+          <ul class="examples"><li><a href="https://www.xiaohongshu.com/explore/697af0a2000000000a0325d0" target="_blank" rel="noopener">老货｜花腰带 💰20</a></li><li><a href="https://www.xiaohongshu.com/explore/69624855000000001a0322b0" target="_blank" rel="noopener">今年最爱的腰带</a></li><li><a href="https://www.xiaohongshu.com/explore/69c3cff8000000001f006137" target="_blank" rel="noopener">视觉中心点 #腰带</a></li><li><a href="https://www.xiaohongshu.com/explore/69c677b4000000001d01849b" target="_blank" rel="noopener">夏天的编织腰带，认准头层牛皮。</a></li><li><a href="https://www.xiaohongshu.com/explore/69e82db3000000002200e772" target="_blank" rel="noopener">高品质 双面头层牛皮 女士真皮皮带💰49‼️</a></li></ul>
+        </article>
+
+        <article class="card">
+          <h3>补货 / 爆单 / 清仓信任切入</h3>
+          <p class="muted">适合热门挂件、手作 IP、婚礼抛洒娃娃、鞋花、清仓和限量库存。</p>
+          <div class="formula">库存状态 + 商品亮点 + 现在下单理由</div>
+          <div class="label">标题里要写清楚</div>
+          <p>写清仓、补货、发货、爆单、1W+、限量、现货、卖完下架，让用户看到时点。</p>
+          <div class="label">不要这样写</div>
+          <p>不要只说上新，配件类内容要把是否有货、什么时候发、为什么抢讲清楚。</p>
+          <div class="label">标题例子</div>
+          <ul class="examples"><li><a href="https://www.xiaohongshu.com/explore/697f1e4a0000000021028a05" target="_blank" rel="noopener">清仓降价‼️12.9黑户熊升级充棉1.5倍一只啦</a></li><li><a href="https://www.xiaohongshu.com/explore/6923d73c000000001e035b97" target="_blank" rel="noopener">为了小红马的品质，我们决定一天限量 500 单</a></li><li><a href="https://www.xiaohongshu.com/explore/69c7c36a0000000021013a77" target="_blank" rel="noopener">淡雪白草莓美乐蒂挂 补货啦…🤍！</a></li><li><a href="https://www.xiaohongshu.com/explore/69319034000000001e0354b0" target="_blank" rel="noopener">小马真的要断货了😢卖完这200单下架</a></li><li><a href="https://www.xiaohongshu.com/explore/69ac21c1000000001d024c2c" target="_blank" rel="noopener">抛洒娃娃又爆单啦💒卖了1w+咯～备婚姐妹冲❗️</a></li></ul>
+        </article>
+        </div>
+    </section>
+    <section id="selling-buying">
+      <div class="section-head">
+        <h2>不同卖点买点</h2>
+        <p>卖点是配件有什么，买点是用户为什么需要它。鞋包配件尤其要把适配对象、使用位置、效果和情绪价值讲清楚。</p>
+      </div>
+      <div class="points">
+        <article class="point">
+          <h3>足弓支撑、矫正、久走舒服</h3>
+          <div class="label">买点</div>
+          <p>用户有扁平足、足弓塌、久走酸、腿型不直等焦虑，想用一个小配件改善脚感和走路状态。</p>
+          <div class="label">适合人群</div>
+          <p>扁平足、通勤久站、运动健身、小个子、想改善腿型的人。</p>
+          <div class="label">标题怎么写</div>
+          <p>从脚型问题开头，再写足弓垫、鞋垫、支撑、直腿、暴走不酸。</p>
+          <div class="label">内容怎么证明</div>
+          <p>拍上脚位置、鞋垫弧度、足弓支撑点、腿型对比和走路反馈。</p>
+          <div class="label">可复用表达</div>
+          <p>扁平足救命 / 足弓支撑 / 久走不酸 / 直腿垫 / 鞋垫黑科技</p>
+          <div class="label">标题例子</div>
+          <ul class="examples"><li><a href="https://www.xiaohongshu.com/explore/69844a72000000000a029ea7" target="_blank" rel="noopener">谁懂啊！扁平足终于找到救命鞋垫了！</a></li><li><a href="https://www.xiaohongshu.com/explore/69743c59000000002801dd30" target="_blank" rel="noopener">扁平足久走暴走都不酸，足弓鞋垫 yyds！</a></li><li><a href="https://www.xiaohongshu.com/explore/69d4ba0b0000000021013457" target="_blank" rel="noopener">酱你是懂直腿的！我愿称它为足弓垫天花板！</a></li><li><a href="https://www.xiaohongshu.com/explore/680657c6000000001d0244f9" target="_blank" rel="noopener">为了这双腿！我把它焊死在我每双鞋里</a></li><li><a href="https://www.xiaohongshu.com/explore/69be4bdb0000000022025b45" target="_blank" rel="noopener">腿直不直不是练出来的 是脚说了算！！！</a></li></ul>
+        </article>
+
+        <article class="point">
+          <h3>增高数字、鞋型专用、不露馅</h3>
+          <div class="label">买点</div>
+          <p>小个子想显高，但担心增高垫硌脚、露出来、放进某双鞋不合适。</p>
+          <div class="label">适合人群</div>
+          <p>小个子、德训鞋/萨洛蒙/Gazelle/匡威用户、想显高但怕累脚的人。</p>
+          <div class="label">标题怎么写</div>
+          <p>写身高、鞋型和增高数字，例如 158、Gazelle 专用、增高 4cm、有效增高。</p>
+          <div class="label">内容怎么证明</div>
+          <p>拍垫子厚度、放进鞋里的效果、上脚前后对比和不同鞋型适配。</p>
+          <div class="label">可复用表达</div>
+          <p>小个子必备 / 增高真实对比 / 专用增高垫 / 好穿不累脚 / 不露馅</p>
+          <div class="label">标题例子</div>
+          <ul class="examples"><li><a href="https://www.xiaohongshu.com/explore/67de2100000000001201c216" target="_blank" rel="noopener">新手小白千万不要错过的增高垫大测评🙏🏻</a></li><li><a href="https://www.xiaohongshu.com/explore/67ca8b7c000000001203d29d" target="_blank" rel="noopener">158小个子的萨洛蒙专用增高垫来啦🤲🏻</a></li><li><a href="https://www.xiaohongshu.com/explore/68d751e3000000001302ad6b" target="_blank" rel="noopener">158小土豆自用增高垫（德训spezial版😃）</a></li><li><a href="https://www.xiaohongshu.com/explore/68cb6ecc0000000014008ecc" target="_blank" rel="noopener">销量13W单了🔥请相信小个子的增高鞋垫🐮👍</a></li><li><a href="https://www.xiaohongshu.com/explore/67a703aa0000000017039eb8" target="_blank" rel="noopener">158穿gazelle草莓熊搭配增高垫测评</a></li></ul>
+        </article>
+
+        <article class="point">
+          <h3>防磨、后跟贴、掉跟补救</h3>
+          <div class="label">买点</div>
+          <p>用户鞋子大半码、穿高跟鞋磨脚、婚鞋疼、走路掉跟，想快速解决不合脚。</p>
+          <div class="label">适合人群</div>
+          <p>高跟鞋、乐福鞋、婚鞋、通勤鞋和新鞋磨脚用户。</p>
+          <div class="label">标题怎么写</div>
+          <p>把疼点写直白：鞋子买大了、掉跟、前脚掌长老茧、高跟鞋磨脚。</p>
+          <div class="label">内容怎么证明</div>
+          <p>拍贴的位置、脚后跟/前掌特写、使用前后、婚礼或通勤场景。</p>
+          <div class="label">可复用表达</div>
+          <p>鞋大了别慌 / 拯救掉跟 / 高跟鞋磨脚 / 防磨贴 / 前掌垫</p>
+          <div class="label">标题例子</div>
+          <ul class="examples"><li><a href="https://www.xiaohongshu.com/explore/69e0ff2e000000001a025a2c" target="_blank" rel="noopener">这个后跟贴像是有很多小吸盘牢牢吸住脚后跟</a></li><li><a href="https://www.xiaohongshu.com/explore/685425bb000000001301274e" target="_blank" rel="noopener">就这个像小牙齿的硅胶后跟贴拯救了掉跟的鞋</a></li><li><a href="https://www.xiaohongshu.com/explore/689ff7ba000000001d021398" target="_blank" rel="noopener">鞋子买大了？别慌！👠 教你1秒拯救不合脚鞋！</a></li><li><a href="https://www.xiaohongshu.com/explore/68ff62ba000000000300d52e" target="_blank" rel="noopener">穿高跟鞋磨脚的都去用它!! 真的巨好用👍</a></li><li><a href="https://www.xiaohongshu.com/explore/68ede27c000000000700baa4" target="_blank" rel="noopener">前脚掌长老茧，走路磨😭😭</a></li></ul>
+        </article>
+
+        <article class="point">
+          <h3>鞋花、鞋扣、鞋链提升鞋子颜值</h3>
+          <div class="label">买点</div>
+          <p>用户已经有洞洞鞋或基础款鞋，想通过小配件把普通鞋变得更可爱、更精致、更有风格。</p>
+          <div class="label">适合人群</div>
+          <p>洞洞鞋、芭蕾鞋、凉鞋、甜酷穿搭、DIY 配饰用户。</p>
+          <div class="label">标题怎么写</div>
+          <p>写鞋型/颜色 + 鞋花风格 + 上脚效果，例如骨白洞洞鞋天选 CP、黑色鞋花更酷。</p>
+          <div class="label">内容怎么证明</div>
+          <p>拍安装过程、上脚俯拍、成套鞋花卡片、不同颜色鞋子的搭配。</p>
+          <div class="label">可复用表达</div>
+          <p>鞋花 / 洞洞鞋 DIY / 天选 CP / 重工蝴蝶 / 安装教程 / 上脚太可爱</p>
+          <div class="label">标题例子</div>
+          <ul class="examples"><li><a href="https://www.xiaohongshu.com/explore/6819cf78000000001200143a" target="_blank" rel="noopener">沉浸式diy洞洞鞋配饰｜清冷冰花来噜‼️</a></li><li><a href="https://www.xiaohongshu.com/explore/69e60283000000001b002508" target="_blank" rel="noopener">洞洞鞋基础 鞋花就不基础</a></li><li><a href="https://www.xiaohongshu.com/explore/69b61951000000002200cd45" target="_blank" rel="noopener">骨白洞洞鞋的天选CP🤍白月光珍珠鞋花</a></li><li><a href="https://www.xiaohongshu.com/explore/66ffac65000000002c016301" target="_blank" rel="noopener">沉浸式安装洞洞鞋鞋花vlog✨</a></li><li><a href="https://www.xiaohongshu.com/explore/69db59fe0000000023025eb3" target="_blank" rel="noopener">又又又爆💥单的「银翼蝴蝶」鞋花花⛓️</a></li></ul>
+        </article>
+
+        <article class="point">
+          <h3>包挂、钥匙扣、IP 造型和情绪价值</h3>
+          <div class="label">买点</div>
+          <p>用户想让包、书包、钥匙更有陪伴感，也想买一个适合送人的小礼物。</p>
+          <div class="label">适合人群</div>
+          <p>喜欢 IP 挂件、手作小物、礼物、开运、书包和包包装饰的人。</p>
+          <div class="label">标题怎么写</div>
+          <p>写挂在哪里、送给谁、有什么寓意，例如书包挂、生日礼物、好运、开运。</p>
+          <div class="label">内容怎么证明</div>
+          <p>拍手持比例、挂在包上的效果、包装卡片、货盘和发货实物。</p>
+          <div class="label">可复用表达</div>
+          <p>包挂 / 钥匙扣 / 好运挂件 / 生日礼物 / 书包上的东西 / 可爱到迷糊</p>
+          <div class="label">标题例子</div>
+          <ul class="examples"><li><a href="https://www.xiaohongshu.com/explore/69bed7a6000000001a036c5f" target="_blank" rel="noopener">🎀 谁收到这份Kitty生日礼物会不迷糊啊！</a></li><li><a href="https://www.xiaohongshu.com/explore/69d48c000000000021010058" target="_blank" rel="noopener">🧿随身携带的平安符 | 蜜蜡挂件</a></li><li><a href="https://www.xiaohongshu.com/explore/69ef0df10000000038022804" target="_blank" rel="noopener">一举高粽✨高/中考好运小粽子挂件</a></li><li><a href="https://www.xiaohongshu.com/explore/67e0f80b000000001201f84f" target="_blank" rel="noopener">包挂一定要选这种脸甜的！！才可爱😍</a></li><li><a href="https://www.xiaohongshu.com/explore/69b428b0000000001b0012d4" target="_blank" rel="noopener">yukio幸运星挂件 | 挂上它，好运就来了❗️❗️</a></li></ul>
+        </article>
+
+        <article class="point">
+          <h3>包带、肩带、手柄和包包改造</h3>
+          <div class="label">买点</div>
+          <p>用户已有包不好背、只能手拎、肩带不合适，想让旧包变得更实用或更好看。</p>
+          <div class="label">适合人群</div>
+          <p>Speedy20、珑骧 mini、Carryall、Lindy、通勤包和中古包用户。</p>
+          <div class="label">标题怎么写</div>
+          <p>直接写包型名和动作：30 秒手提变斜挎、肩带怎么选、带子怎么系。</p>
+          <div class="label">内容怎么证明</div>
+          <p>拍改造前后、肩带安装步骤、上身背法和不同颜色/长度选择。</p>
+          <div class="label">可复用表达</div>
+          <p>肩带改造 / 手提变斜挎 / 包带怎么选 / 改造前后 / 一包多背</p>
+          <div class="label">标题例子</div>
+          <ul class="examples"><li><a href="https://www.xiaohongshu.com/explore/6801c9dd000000001d01a66c" target="_blank" rel="noopener">珑骧mini敲详细安装教程！30秒手提变斜跨~</a></li><li><a href="https://www.xiaohongshu.com/explore/67dbf384000000001d0255b1" target="_blank" rel="noopener">Speedy20超全改造攻略来啦🔥码住！！</a></li><li><a href="https://www.xiaohongshu.com/explore/66810425000000001f007d07" target="_blank" rel="noopener">speedy20肩带改造后💗真的越背越上头</a></li><li><a href="https://www.xiaohongshu.com/explore/66691d91000000000d00ee93" target="_blank" rel="noopener">Carryall带子经典系法，你学会了吗⁉️</a></li><li><a href="https://www.xiaohongshu.com/explore/6969bcb8000000000e03e429" target="_blank" rel="noopener">LV speedy20肩带改造后💗真的越背越上头</a></li></ul>
+        </article>
+
+        <article class="point">
+          <h3>包包保护膜、内胆、分区和防磨保护</h3>
+          <div class="label">买点</div>
+          <p>用户怕贵价包磨损、塌形、乱放东西，也怕保护配件贴不好、用不上。</p>
+          <div class="label">适合人群</div>
+          <p>LV、Speedy、sidetrunk、BB 包、通勤包和贵价包用户。</p>
+          <div class="label">标题怎么写</div>
+          <p>写具体包型和保护结果，例如 sidetrunk 必贴、All in BB 不能没有内胆。</p>
+          <div class="label">内容怎么证明</div>
+          <p>拍贴膜位置、内胆装进去的状态、包内分区、保护前后和安装步骤。</p>
+          <div class="label">可复用表达</div>
+          <p>保护膜 / 内胆 / 必贴 / 改造包 / 不伤包 / 分区收纳</p>
+          <div class="label">标题例子</div>
+          <ul class="examples"><li><a href="https://www.xiaohongshu.com/explore/66bb07fd0000000025031342" target="_blank" rel="noopener">买lv包，一定要早贴膜！sidetrunk必贴！！</a></li><li><a href="https://www.xiaohongshu.com/explore/69673ee0000000000b010aea" target="_blank" rel="noopener">All in BB果然不能没有内胆…谁懂！</a></li><li><a href="https://www.xiaohongshu.com/explore/6735ae18000000001a01fdda" target="_blank" rel="noopener">再讲1w次‼️lv sidrtrunk都去配这个保护膜！</a></li><li><a href="https://www.xiaohongshu.com/explore/66e251b80000000012012509" target="_blank" rel="noopener">lv sidetrunk一定要贴保护膜！！</a></li><li><a href="https://www.xiaohongshu.com/explore/67fd229f000000000b01cfa8" target="_blank" rel="noopener">✨磨脚克星！贴哪哪开挂的隐形铠甲💃</a></li></ul>
+        </article>
+
+        <article class="point">
+          <h3>腰带、皮带、腰封的材质和搭配感</h3>
+          <div class="label">买点</div>
+          <p>用户想让基础穿搭有视觉中心，也想知道腰带材质、宽度和价格值不值。</p>
+          <div class="label">适合人群</div>
+          <p>复古穿搭、通勤穿搭、牛仔裤、连衣裙、腰线修饰和低预算配饰用户。</p>
+          <div class="label">标题怎么写</div>
+          <p>写风格、材质或选择题：花腰带、头层牛皮、视觉中心、A or B、20 元老货。</p>
+          <div class="label">内容怎么证明</div>
+          <p>拍上身腰线、皮带扣近景、材质背面、不同穿搭和多色选择。</p>
+          <div class="label">可复用表达</div>
+          <p>腰带 / 皮带 / 头层牛皮 / 视觉中心 / Vintage / A or B</p>
+          <div class="label">标题例子</div>
+          <ul class="examples"><li><a href="https://www.xiaohongshu.com/explore/69624855000000001a0322b0" target="_blank" rel="noopener">今年最爱的腰带</a></li><li><a href="https://www.xiaohongshu.com/explore/69c3cff8000000001f006137" target="_blank" rel="noopener">视觉中心点 #腰带</a></li><li><a href="https://www.xiaohongshu.com/explore/69c677b4000000001d01849b" target="_blank" rel="noopener">夏天的编织腰带，认准头层牛皮。</a></li><li><a href="https://www.xiaohongshu.com/explore/69e82db3000000002200e772" target="_blank" rel="noopener">高品质 双面头层牛皮 女士真皮皮带💰49‼️</a></li><li><a href="https://www.xiaohongshu.com/explore/6929976a000000001f00a381" target="_blank" rel="noopener">A or B</a></li></ul>
+        </article>
+        </div>
+    </section>
+    <section id="image-guide">
+      <div class="section-head">
+        <h2>商品图拍摄形式教程</h2>
+        <p>鞋包配件封面不能只拍一个小物。要用不同拍法证明适配、安装、功能、搭配、货盘和到手信任。</p>
+      </div>
+
+        <article class="direction">
+          <div class="direction-top">
+            <div>
+              <h3>鞋垫功能 / 足弓标注图</h3>
+              <p class="muted">适合鞋垫、足弓垫、支撑垫和需要解释脚感原理的功能配件。</p>
+            </div>
+            <div>
+              <div class="label">怎么拍</div>
+              <ul><li>把鞋垫放在脚底或鞋内，足弓位置和支撑弧度要清楚。</li><li>可以加一两句标注，但不要挡住鞋垫主体。</li><li>封面要让用户看懂是解决扁平足、久走酸还是脚型支撑。</li></ul>
+            </div>
+          </div>
+          <div class="gallery">
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/6985a5f6000000002800a336" target="_blank" rel="noopener"><img src="outputs/covers/6985a5f6000000002800a336.jpg" alt="鞋垫功能 / 足弓标注图 例图"></a>
+              <p>例图 1: 成品鞋垫组合清楚，适合讲足弓垫结构。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/6985a5f6000000002800a336" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/68a73da9000000001d005835" target="_blank" rel="noopener"><img src="outputs/covers/68a73da9000000001d005835.jpg" alt="鞋垫功能 / 足弓标注图 例图"></a>
+              <p>例图 2: 足弓垫包装和实物同框，适合讲正品和使用说明。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/68a73da9000000001d005835" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/69a2b04a000000002800824f" target="_blank" rel="noopener"><img src="outputs/covers/69a2b04a000000002800824f.jpg" alt="鞋垫功能 / 足弓标注图 例图"></a>
+              <p>例图 3: 久站足跟减压画面明确，适合打工人脚感痛点。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/69a2b04a000000002800824f" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/67de2100000000001201c216" target="_blank" rel="noopener"><img src="outputs/covers/67de2100000000001201c216.jpg" alt="鞋垫功能 / 足弓标注图 例图"></a>
+              <p>例图 4: 增高垫前后对比清楚，适合做测评型封面。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/67de2100000000001201c216" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/68cb6ecc0000000014008ecc" target="_blank" rel="noopener"><img src="outputs/covers/68cb6ecc0000000014008ecc.jpg" alt="鞋垫功能 / 足弓标注图 例图"></a>
+              <p>例图 5: 销量和参数同框，适合讲小个子增高鞋垫。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/68cb6ecc0000000014008ecc" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+            </div>
+        </article>
+
+        <article class="direction">
+          <div class="direction-top">
+            <div>
+              <h3>增高 / 腿型对比图</h3>
+              <p class="muted">适合增高垫、直腿垫、腿型修饰和需要展示前后变化的配件。</p>
+            </div>
+            <div>
+              <div class="label">怎么拍</div>
+              <ul><li>用左右对比或前后对比展示腿型、身高、鞋内高度变化。</li><li>标注数字时要和上脚画面一起出现，避免变成纯文字海报。</li><li>如果讲腿型，画面要露出膝盖、小腿和脚踝关系。</li></ul>
+            </div>
+          </div>
+          <div class="gallery">
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/69b00ec60000000006031ae7" target="_blank" rel="noopener"><img src="outputs/covers/69b00ec60000000006031ae7.jpg" alt="增高 / 腿型对比图 例图"></a>
+              <p>例图 1: 全腿对比明显，适合讲腿越走越直。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/69b00ec60000000006031ae7" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/6960a76b000000001a028c2a" target="_blank" rel="noopener"><img src="outputs/covers/6960a76b000000001a028c2a.jpg" alt="增高 / 腿型对比图 例图"></a>
+              <p>例图 2: 训练前后对比图，适合讲腿型变化。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/6960a76b000000001a028c2a" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/691c42f9000000000d03405e" target="_blank" rel="noopener"><img src="outputs/covers/691c42f9000000000d03405e.jpg" alt="增高 / 腿型对比图 例图"></a>
+              <p>例图 3: 腿型问题直接标注，适合直腿垫切入。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/691c42f9000000000d03405e" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/69bcc3a8000000002003a743" target="_blank" rel="noopener"><img src="outputs/covers/69bcc3a8000000002003a743.jpg" alt="增高 / 腿型对比图 例图"></a>
+              <p>例图 4: 腿部结构图清楚，适合解释走路发力。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/69bcc3a8000000002003a743" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/69be4bdb0000000022025b45" target="_blank" rel="noopener"><img src="outputs/covers/69be4bdb0000000022025b45.jpg" alt="增高 / 腿型对比图 例图"></a>
+              <p>例图 5: 腿和脚同框，适合讲脚感影响腿型。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/69be4bdb0000000022025b45" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+            </div>
+        </article>
+
+        <article class="direction">
+          <div class="direction-top">
+            <div>
+              <h3>后跟贴 / 防磨补救图</h3>
+              <p class="muted">适合后跟贴、防磨贴、半码垫、前掌垫和婚鞋高跟鞋补救配件。</p>
+            </div>
+            <div>
+              <div class="label">怎么拍</div>
+              <ul><li>拍贴在鞋后跟、前掌或脚上的具体位置，让用户知道怎么用。</li><li>搭配掉跟、磨脚、鞋大了、婚礼久站等痛点文字更直观。</li><li>实拍脚和鞋，比只拍一片透明贴更容易建立信任。</li></ul>
+            </div>
+          </div>
+          <div class="gallery">
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/69e0ff2e000000001a025a2c" target="_blank" rel="noopener"><img src="outputs/covers/69e0ff2e000000001a025a2c.jpg" alt="后跟贴 / 防磨补救图 例图"></a>
+              <p>例图 1: 后跟贴在鞋内位置清楚，适合讲防掉跟。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/69e0ff2e000000001a025a2c" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/685425bb000000001301274e" target="_blank" rel="noopener"><img src="outputs/covers/685425bb000000001301274e.jpg" alt="后跟贴 / 防磨补救图 例图"></a>
+              <p>例图 2: 硅胶后跟贴特写，适合解释固定感。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/685425bb000000001301274e" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/689ff7ba000000001d021398" target="_blank" rel="noopener"><img src="outputs/covers/689ff7ba000000001d021398.jpg" alt="后跟贴 / 防磨补救图 例图"></a>
+              <p>例图 3: 鞋子大了的补救场景直接，适合教程型封面。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/689ff7ba000000001d021398" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/68ff62ba000000000300d52e" target="_blank" rel="noopener"><img src="outputs/covers/68ff62ba000000000300d52e.jpg" alt="后跟贴 / 防磨补救图 例图"></a>
+              <p>例图 4: 高跟鞋磨脚痛点明确，适合做问题解决封面。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/68ff62ba000000000300d52e" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/68ede27c000000000700baa4" target="_blank" rel="noopener"><img src="outputs/covers/68ede27c000000000700baa4.jpg" alt="后跟贴 / 防磨补救图 例图"></a>
+              <p>例图 5: 前脚掌受力位置清楚，适合讲前掌垫和防磨。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/68ede27c000000000700baa4" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+            </div>
+        </article>
+
+        <article class="direction">
+          <div class="direction-top">
+            <div>
+              <h3>洞洞鞋鞋花 / 上脚搭配图</h3>
+              <p class="muted">适合鞋花、鞋扣、珍珠链、蝴蝶结和洞洞鞋装饰配件。</p>
+            </div>
+            <div>
+              <div class="label">怎么拍</div>
+              <ul><li>低头拍上脚，鞋花颜色和洞洞鞋底色要有对比。</li><li>同一双鞋可以拍不同鞋花组合，让用户看到搭配空间。</li><li>画面里保留袜子、裤脚或裙摆，帮助用户判断风格。</li></ul>
+            </div>
+          </div>
+          <div class="gallery">
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/6819cf78000000001200143a" target="_blank" rel="noopener"><img src="outputs/covers/6819cf78000000001200143a.jpg" alt="洞洞鞋鞋花 / 上脚搭配图 例图"></a>
+              <p>例图 1: 洞洞鞋上脚带 DIY 字样，适合讲沉浸式搭配。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/6819cf78000000001200143a" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/69b61951000000002200cd45" target="_blank" rel="noopener"><img src="outputs/covers/69b61951000000002200cd45.jpg" alt="洞洞鞋鞋花 / 上脚搭配图 例图"></a>
+              <p>例图 2: 骨白鞋和珍珠鞋花同框，适合讲颜色适配。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/69b61951000000002200cd45" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/6998431d000000000a02fd94" target="_blank" rel="noopener"><img src="outputs/covers/6998431d000000000a02fd94.jpg" alt="洞洞鞋鞋花 / 上脚搭配图 例图"></a>
+              <p>例图 3: 黑色洞洞鞋配重工鞋花，适合甜酷风格。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/6998431d000000000a02fd94" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/69db59fe0000000023025eb3" target="_blank" rel="noopener"><img src="outputs/covers/69db59fe0000000023025eb3.jpg" alt="洞洞鞋鞋花 / 上脚搭配图 例图"></a>
+              <p>例图 4: 手持鞋花卡和上脚结合，适合讲成套选择。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/69db59fe0000000023025eb3" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/69abde95000000002602e428" target="_blank" rel="noopener"><img src="outputs/covers/69abde95000000002602e428.jpg" alt="洞洞鞋鞋花 / 上脚搭配图 例图"></a>
+              <p>例图 5: 满钻蝴蝶鞋花上脚明显，适合讲精致感。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/69abde95000000002602e428" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+            </div>
+        </article>
+
+        <article class="direction">
+          <div class="direction-top">
+            <div>
+              <h3>包挂 / 钥匙扣手持图</h3>
+              <p class="muted">适合毛绒包挂、钥匙扣、车挂、书包挂和手作小挂件。</p>
+            </div>
+            <div>
+              <div class="label">怎么拍</div>
+              <ul><li>用手拿住挂件，保留挂绳、扣环和整体比例。</li><li>可以放在包、车内、电梯、咖啡店等真实使用场景里。</li><li>如果有寓意或 IP 设定，画面要让角色脸和细节看清楚。</li></ul>
+            </div>
+          </div>
+          <div class="gallery">
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/69d48c000000000021010058" target="_blank" rel="noopener"><img src="outputs/covers/69d48c000000000021010058.jpg" alt="包挂 / 钥匙扣手持图 例图"></a>
+              <p>例图 1: 手持挂件和包装同框，适合讲随身携带。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/69d48c000000000021010058" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/69bf4e61000000001f00303b" target="_blank" rel="noopener"><img src="outputs/covers/69bf4e61000000001f00303b.jpg" alt="包挂 / 钥匙扣手持图 例图"></a>
+              <p>例图 2: 登山钥匙扣和雪山背景同框，适合讲户外纪念感。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/69bf4e61000000001f00303b" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/67e0f80b000000001201f84f" target="_blank" rel="noopener"><img src="outputs/covers/67e0f80b000000001201f84f.jpg" alt="包挂 / 钥匙扣手持图 例图"></a>
+              <p>例图 3: 手拎包挂比例清楚，适合讲脸甜和可爱。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/67e0f80b000000001201f84f" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/69b428b0000000001b0012d4" target="_blank" rel="noopener"><img src="outputs/covers/69b428b0000000001b0012d4.jpg" alt="包挂 / 钥匙扣手持图 例图"></a>
+              <p>例图 4: 挂件和好运文案结合，适合开运类配件。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/69b428b0000000001b0012d4" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/6979ddcc00000000220098bf" target="_blank" rel="noopener"><img src="outputs/covers/6979ddcc00000000220098bf.jpg" alt="包挂 / 钥匙扣手持图 例图"></a>
+              <p>例图 5: 一整套钥匙扣手持，适合讲全套搭配。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/6979ddcc00000000220098bf" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+            </div>
+        </article>
+
+        <article class="direction">
+          <div class="direction-top">
+            <div>
+              <h3>多款货盘 / 仓库补货图</h3>
+              <p class="muted">适合手作挂件、IP 小物、婚礼抛洒娃娃、鞋花和限量补货款。</p>
+            </div>
+            <div>
+              <div class="label">怎么拍</div>
+              <ul><li>把同系列多款摆满画面，颜色、款式和数量都要看得见。</li><li>仓库、货架、包装袋可以入镜，强化现货和发货信任。</li><li>标题写补货或爆单时，画面要同步出现真实库存。</li></ul>
+            </div>
+          </div>
+          <div class="gallery">
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/69f4b2f30000000037037616" target="_blank" rel="noopener"><img src="outputs/covers/69f4b2f30000000037037616.jpg" alt="多款货盘 / 仓库补货图 例图"></a>
+              <p>例图 1: 货架陈列整齐，适合讲一万单和热卖。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/69f4b2f30000000037037616" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/6899d4ab0000000005009489" target="_blank" rel="noopener"><img src="outputs/covers/6899d4ab0000000005009489.jpg" alt="多款货盘 / 仓库补货图 例图"></a>
+              <p>例图 2: 婚礼抛洒娃娃数量明确，适合备婚场景。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/6899d4ab0000000005009489" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/69ad9ac8000000001600b1ff" target="_blank" rel="noopener"><img src="outputs/covers/69ad9ac8000000001600b1ff.jpg" alt="多款货盘 / 仓库补货图 例图"></a>
+              <p>例图 3: 包装好的多款货盘，适合讲爆单和发货。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/69ad9ac8000000001600b1ff" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/690c222a000000000302c65a" target="_blank" rel="noopener"><img src="outputs/covers/690c222a000000000302c65a.jpg" alt="多款货盘 / 仓库补货图 例图"></a>
+              <p>例图 4: 成箱配件正在整理，适合现货补货内容。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/690c222a000000000302c65a" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/69f5ad9a000000003701d7b9" target="_blank" rel="noopener"><img src="outputs/covers/69f5ad9a000000003701d7b9.jpg" alt="多款货盘 / 仓库补货图 例图"></a>
+              <p>例图 5: 店内货架满屏陈列，适合证明款式丰富。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/69f5ad9a000000003701d7b9" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+            </div>
+        </article>
+
+        <article class="direction">
+          <div class="direction-top">
+            <div>
+              <h3>包带 / 肩带改造图</h3>
+              <p class="muted">适合包带、肩带、手柄、链条和能改变背法的包包配件。</p>
+            </div>
+            <div>
+              <div class="label">怎么拍</div>
+              <ul><li>包型和配件要同时出现，最好能看到装上前后的区别。</li><li>真人上身能说明肩带长度、斜挎位置和包包比例。</li><li>适合写 30 秒、怎么选、怎么系、改造前后这些教程标题。</li></ul>
+            </div>
+          </div>
+          <div class="gallery">
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/6801c9dd000000001d01a66c" target="_blank" rel="noopener"><img src="outputs/covers/6801c9dd000000001d01a66c.jpg" alt="包带 / 肩带改造图 例图"></a>
+              <p>例图 1: 包带安装步骤和上身图同框，适合讲手提变斜挎。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/6801c9dd000000001d01a66c" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/67dbf384000000001d0255b1" target="_blank" rel="noopener"><img src="outputs/covers/67dbf384000000001d0255b1.jpg" alt="包带 / 肩带改造图 例图"></a>
+              <p>例图 2: 改造攻略封面清楚，适合 Speedy20 教程。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/67dbf384000000001d0255b1" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/66810425000000001f007d07" target="_blank" rel="noopener"><img src="outputs/covers/66810425000000001f007d07.jpg" alt="包带 / 肩带改造图 例图"></a>
+              <p>例图 3: 改造前后对比直接，适合让用户看到变化。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/66810425000000001f007d07" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/66691d91000000000d00ee93" target="_blank" rel="noopener"><img src="outputs/covers/66691d91000000000d00ee93.jpg" alt="包带 / 肩带改造图 例图"></a>
+              <p>例图 4: 带子系法放大，适合讲 Carryall 操作。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/66691d91000000000d00ee93" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/6969bcb8000000000e03e429" target="_blank" rel="noopener"><img src="outputs/covers/6969bcb8000000000e03e429.jpg" alt="包带 / 肩带改造图 例图"></a>
+              <p>例图 5: 改造前后并排，适合讲同一只包换肩带后的效果。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/6969bcb8000000000e03e429" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+            </div>
+        </article>
+
+        <article class="direction">
+          <div class="direction-top">
+            <div>
+              <h3>包包保护 / 内胆功能图</h3>
+              <p class="muted">适合保护膜、内胆、底垫、防磨贴、分区收纳和贵价包保护配件。</p>
+            </div>
+            <div>
+              <div class="label">怎么拍</div>
+              <ul><li>把配件贴在包上或装进包里，位置一定要明确。</li><li>可以用箭头、圈选、前后对比解释保护哪里。</li><li>贵价包配件要拍清楚包型，用户才知道是否适配。</li></ul>
+            </div>
+          </div>
+          <div class="gallery">
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/66bb07fd0000000025031342" target="_blank" rel="noopener"><img src="outputs/covers/66bb07fd0000000025031342.jpg" alt="包包保护 / 内胆功能图 例图"></a>
+              <p>例图 1: 保护膜贴在包角位置，适合贵价包保护。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/66bb07fd0000000025031342" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/69673ee0000000000b010aea" target="_blank" rel="noopener"><img src="outputs/covers/69673ee0000000000b010aea.jpg" alt="包包保护 / 内胆功能图 例图"></a>
+              <p>例图 2: 包和内胆同框，适合讲 All in BB 必备。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/69673ee0000000000b010aea" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/69b57f90000000001f007737" target="_blank" rel="noopener"><img src="outputs/covers/69b57f90000000001f007737.jpg" alt="包包保护 / 内胆功能图 例图"></a>
+              <p>例图 3: 新娘小配件问题卡，适合备婚刚需提醒。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/69b57f90000000001f007737" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/6735ae18000000001a01fdda" target="_blank" rel="noopener"><img src="outputs/covers/6735ae18000000001a01fdda.jpg" alt="包包保护 / 内胆功能图 例图"></a>
+              <p>例图 4: 保护膜安装位置直观，适合 sidetrunk 用户。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/6735ae18000000001a01fdda" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/66e251b80000000012012509" target="_blank" rel="noopener"><img src="outputs/covers/66e251b80000000012012509.jpg" alt="包包保护 / 内胆功能图 例图"></a>
+              <p>例图 5: 贴膜动作清楚，适合做教程型封面。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/66e251b80000000012012509" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+            </div>
+        </article>
+
+        <article class="direction">
+          <div class="direction-top">
+            <div>
+              <h3>腰带 / 皮带上身图</h3>
+              <p class="muted">适合腰带、皮带、腰封、编织带和穿搭属性强的配饰。</p>
+            </div>
+            <div>
+              <div class="label">怎么拍</div>
+              <ul><li>拍腰部和上半身比例，让用户看到腰线和穿搭风格。</li><li>材质、扣头、宽度可以做局部特写，但要保留上身结果。</li><li>多款腰带可以用 A/B 或价格标注做选择型封面。</li></ul>
+            </div>
+          </div>
+          <div class="gallery">
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/69624855000000001a0322b0" target="_blank" rel="noopener"><img src="outputs/covers/69624855000000001a0322b0.jpg" alt="腰带 / 皮带上身图 例图"></a>
+              <p>例图 1: 腰带上身占画面主体，适合讲今年最爱。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/69624855000000001a0322b0" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/69c3cff8000000001f006137" target="_blank" rel="noopener"><img src="outputs/covers/69c3cff8000000001f006137.jpg" alt="腰带 / 皮带上身图 例图"></a>
+              <p>例图 2: 腰带作为视觉中心，适合穿搭配饰内容。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/69c3cff8000000001f006137" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/69c677b4000000001d01849b" target="_blank" rel="noopener"><img src="outputs/covers/69c677b4000000001d01849b.jpg" alt="腰带 / 皮带上身图 例图"></a>
+              <p>例图 3: 基础穿搭配腰带，适合讲编织和头层牛皮。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/69c677b4000000001d01849b" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/69e82db3000000002200e772" target="_blank" rel="noopener"><img src="outputs/covers/69e82db3000000002200e772.jpg" alt="腰带 / 皮带上身图 例图"></a>
+              <p>例图 4: 皮带和鞋同框，适合讲材质和价格。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/69e82db3000000002200e772" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/6929976a000000001f00a381" target="_blank" rel="noopener"><img src="outputs/covers/6929976a000000001f00a381.jpg" alt="腰带 / 皮带上身图 例图"></a>
+              <p>例图 5: A or B 上身选择题，适合做选款封面。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/6929976a000000001f00a381" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+            </div>
+        </article>
+
+        <article class="direction">
+          <div class="direction-top">
+            <div>
+              <h3>礼盒 / 送礼 / 备婚图</h3>
+              <p class="muted">适合礼物型挂件、婚礼小物、生日礼盒、伴娘团和节日配件。</p>
+            </div>
+            <div>
+              <div class="label">怎么拍</div>
+              <ul><li>包装、卡片、礼盒和实物一起出现，让用户看到送礼完整度。</li><li>备婚类要拍数量、场景和使用方式，不只拍单个小物。</li><li>标题可以写送谁、什么时候用、收到后的反应。</li></ul>
+            </div>
+          </div>
+          <div class="gallery">
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/69bed7a6000000001a036c5f" target="_blank" rel="noopener"><img src="outputs/covers/69bed7a6000000001a036c5f.jpg" alt="礼盒 / 送礼 / 备婚图 例图"></a>
+              <p>例图 1: 生日礼物套装完整，适合讲收礼惊喜。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/69bed7a6000000001a036c5f" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/68cc33f2000000000e00f335" target="_blank" rel="noopener"><img src="outputs/covers/68cc33f2000000000e00f335.jpg" alt="礼盒 / 送礼 / 备婚图 例图"></a>
+              <p>例图 2: 备婚小物数量丰富，适合婚礼准备清单。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/68cc33f2000000000e00f335" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/697c56fb000000000a02dfe2" target="_blank" rel="noopener"><img src="outputs/covers/697c56fb000000000a02dfe2.jpg" alt="礼盒 / 送礼 / 备婚图 例图"></a>
+              <p>例图 3: 礼盒打开状态清楚，适合送闺蜜场景。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/697c56fb000000000a02dfe2" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/69fc7def00000000350316be" target="_blank" rel="noopener"><img src="outputs/covers/69fc7def00000000350316be.jpg" alt="礼盒 / 送礼 / 备婚图 例图"></a>
+              <p>例图 4: 礼盒和挂件组合，适合讲高性价比礼物。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/69fc7def00000000350316be" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+
+            <figure class="shot">
+              <a href="https://www.xiaohongshu.com/explore/69699ed4000000000a028344" target="_blank" rel="noopener"><img src="outputs/covers/69699ed4000000000a028344.jpg" alt="礼盒 / 送礼 / 备婚图 例图"></a>
+              <p>例图 5: 纯文字提醒配小物主题，适合备婚刚需。</p>
+              <a class="link" href="https://www.xiaohongshu.com/explore/69699ed4000000000a028344" target="_blank" rel="noopener">查看原笔记</a>
+            </figure>
+            </div>
+        </article>
+
+    </section>
+  </main>
+</body>
+</html>

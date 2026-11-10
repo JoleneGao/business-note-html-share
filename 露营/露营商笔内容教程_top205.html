@@ -1,0 +1,951 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>露营商笔内容教程</title>
+  <style>
+    :root {
+      --ink:#17211f;
+      --muted:#5f6c67;
+      --line:#dbe4df;
+      --paper:#fbfaf5;
+      --soft:#eef6f1;
+      --white:#fffefb;
+      --green:#1e6b52;
+      --sun:#b96730;
+      --blue:#3c6e87;
+      --rose:#8d5562;
+    }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body {
+      margin:0;
+      font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",Arial,sans-serif;
+      color:var(--ink);
+      background:var(--paper);
+      line-height:1.72;
+      letter-spacing:0;
+    }
+    a { color:inherit; }
+    .hero {
+      min-height:78vh;
+      display:flex;
+      align-items:end;
+      padding:54px 26px 28px;
+      color:white;
+      background:
+        linear-gradient(90deg, rgba(13,29,24,.86), rgba(30,107,82,.55) 48%, rgba(185,103,48,.34)),
+        url("outputs/covers/67f637e1000000001c03f440.jpg") center 48% / cover no-repeat;
+    }
+    .hero-inner, main { width:100%; max-width:1180px; margin:0 auto; }
+    .eyebrow { font-size:14px; opacity:.88; margin:0 0 10px; font-weight:700; }
+    h1 { font-size:clamp(36px, 6vw, 72px); line-height:1.04; margin:0 0 16px; letter-spacing:0; max-width:980px; }
+    .hero p { max-width:780px; margin:0; font-size:18px; opacity:.94; }
+    .nav {
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px;
+      padding:22px 0 0;
+    }
+    .nav a {
+      display:inline-flex;
+      align-items:center;
+      min-height:36px;
+      padding:7px 13px;
+      border:1px solid rgba(255,255,255,.58);
+      border-radius:999px;
+      text-decoration:none;
+      font-size:14px;
+      background:rgba(255,255,255,.15);
+      backdrop-filter:blur(8px);
+    }
+    main { padding:34px 24px 72px; }
+    .section-title {
+      display:flex;
+      align-items:end;
+      justify-content:space-between;
+      gap:20px;
+      margin:42px 0 18px;
+      border-bottom:1px solid var(--line);
+      padding-bottom:12px;
+    }
+    .section-title h2 { margin:0; font-size:30px; line-height:1.2; }
+    .section-title p { margin:0; max-width:580px; color:var(--muted); font-size:15px; }
+    .grid-2 {
+      display:grid;
+      grid-template-columns:repeat(2, minmax(0,1fr));
+      gap:16px;
+      min-width:0;
+    }
+    .lesson-card, .cutin-card, .sb-card {
+      background:var(--white);
+      border:1px solid var(--line);
+      border-radius:8px;
+      padding:18px;
+      min-width:0;
+      box-shadow:0 8px 22px rgba(34,50,44,.05);
+    }
+    h3 { margin:0 0 10px; font-size:20px; line-height:1.28; }
+    p { overflow-wrap:anywhere; }
+    .lesson-card p, .cutin-card p, .sb-card p { margin:8px 0; color:#303a36; }
+    .examples {
+      display:flex;
+      flex-direction:column;
+      gap:8px;
+      margin-top:12px;
+    }
+    .title-example {
+      display:block;
+      padding:10px 12px;
+      border-radius:6px;
+      background:var(--soft);
+      border:1px solid #d2e3d9;
+      text-decoration:none;
+      color:#173d31;
+      font-size:14px;
+      line-height:1.5;
+      overflow-wrap:anywhere;
+    }
+    .title-example:hover { border-color:#98b8aa; background:#e6f2eb; }
+    .sb-card .buy-point {
+      color:var(--green);
+      font-weight:700;
+      margin-bottom:12px;
+    }
+    dl {
+      display:grid;
+      grid-template-columns:86px minmax(0,1fr);
+      gap:6px 10px;
+      margin:10px 0;
+      font-size:14px;
+    }
+    dt { color:var(--sun); font-weight:700; }
+    dd { margin:0; color:#39443f; min-width:0; overflow-wrap:anywhere; }
+    .image-section {
+      display:grid;
+      grid-template-columns:minmax(240px,320px) minmax(0,1fr);
+      gap:18px;
+      padding:20px 0;
+      border-bottom:1px solid var(--line);
+    }
+    .image-copy {
+      position:sticky;
+      top:12px;
+      align-self:start;
+      background:var(--paper);
+      padding-right:8px;
+    }
+    .image-copy ul { padding-left:20px; margin:10px 0 0; color:#37423d; }
+    .image-grid {
+      display:grid;
+      grid-template-columns:repeat(5, minmax(0,1fr));
+      gap:12px;
+      min-width:0;
+    }
+    .image-card {
+      background:var(--white);
+      border:1px solid var(--line);
+      border-radius:8px;
+      overflow:hidden;
+      min-width:0;
+      box-shadow:0 8px 20px rgba(34,50,44,.05);
+    }
+    .image-card img {
+      display:block;
+      width:100%;
+      aspect-ratio:3/4;
+      object-fit:cover;
+      background:#eef1ed;
+    }
+    .image-caption { padding:10px 10px 4px; font-size:13px; line-height:1.45; color:#35403a; }
+    .image-caption strong { display:block; color:var(--green); margin-bottom:2px; }
+    .image-caption span { overflow-wrap:anywhere; }
+    .source-link {
+      display:inline-flex;
+      margin:4px 10px 12px;
+      color:var(--blue);
+      font-size:12px;
+      text-decoration:none;
+      border-bottom:1px solid currentColor;
+    }
+    .note {
+      margin:30px 0 0;
+      padding:16px 18px;
+      background:#fff7eb;
+      border:1px solid #efd3aa;
+      border-radius:8px;
+      color:#5a412a;
+    }
+    @media (max-width: 960px) {
+      .grid-2 { grid-template-columns:1fr; }
+      .section-title { align-items:start; flex-direction:column; }
+      .image-section { grid-template-columns:1fr; }
+      .image-copy { position:static; padding-right:0; }
+      .image-grid { grid-template-columns:repeat(3, minmax(0,1fr)); }
+      .hero { min-height:72vh; }
+    }
+    @media (max-width: 560px) {
+      .hero { min-height:68vh; padding:40px 18px 22px; }
+      main { padding:24px 14px 52px; }
+      h1 { font-size:36px; }
+      .hero p { font-size:16px; }
+      .section-title h2 { font-size:25px; }
+      .image-grid { grid-template-columns:repeat(2, minmax(0,1fr)); gap:10px; }
+      .lesson-card, .cutin-card, .sb-card { padding:15px; }
+      dl { grid-template-columns:1fr; }
+      dt { margin-top:4px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">小红书露营商笔内容教程</p>
+      <h1>把帐篷和睡袋从“露营用品”讲成“好搭、能睡暖、带娃省心、出行可信”</h1>
+      <p>露营内容要同时讲清楚场景、搭建、空间、防晒防雨、轻量收纳、温标蓬松度和补货信任。下面每个方法都配有真实笔记例子，可以直接点开学习。</p>
+      <nav class="nav"><a href="#通用标题技巧">通用标题技巧</a><a href="#不同切入点标题教程">不同切入点标题教程</a><a href="#不同卖点买点">不同卖点买点</a><a href="#商品图拍摄形式教程">商品图拍摄形式教程</a></nav>
+    </div>
+  </header>
+  <main>
+    <section id="通用标题技巧">
+      <div class="section-title">
+        <h2>通用标题技巧</h2>
+        <p>露营标题不要只写“露营必备”，要把具体场景、搭建动作、空间防护、温标参数和当下购买理由写出来。</p>
+      </div>
+      <div class="grid-2">
+            <article class="lesson-card">
+              <h3>先写露营场景，再写帐篷或睡袋解决什么</h3>
+              <p><b>具体怎么写：</b>用亲子露营、公园、武功山、春游、五一、雪地、重装徒步这些场景开头，再接空间、防晒、防雨、保暖或轻量。</p>
+              <p><b>适合什么卖点：</b>家庭帐篷、天幕帐篷、登山帐、营地住宿、羽绒睡袋和春秋睡袋。</p>
+              <p><b>为什么管用：</b>用户买露营用品前会先判断自己在哪用。场景越具体，用户越容易把商品代入自己的行程。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/68b558ad000000001d028d8b" target="_blank" rel="noopener">亲子露营丨在户外搭一个“移动城堡”🏠</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6902184d0000000005032e78" target="_blank" rel="noopener">武功山唯一带卫生间的星空房</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6927f3b5000000001e011280" target="_blank" rel="noopener">有娃家庭请冲这个帐篷‼️你会来谢我的🥰</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69f03348000000003601f88e" target="_blank" rel="noopener">五一露营季，就选它了</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6965e67d000000000e00dabd" target="_blank" rel="noopener">春节徒步麦理浩径，睡袋必不可少！</a></div>
+            </article>
+
+            <article class="lesson-card">
+              <h3>便携要写成搭建动作</h3>
+              <p><b>具体怎么写：</b>不要只写便携，可以写一秒速开、1分钟完成、自动开花、免搭建、女生也能搭、收纳简单。</p>
+              <p><b>适合什么卖点：</b>自动帐篷、速开帐篷、充气帐篷、天幕一体帐、轻量徒步帐和压缩睡袋。</p>
+              <p><b>为什么管用：</b>露营新手最怕搭建和收纳，动作词能直接降低购买顾虑。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/68f36314000000000300d75a" target="_blank" rel="noopener">自动帐篷的安装和收纳，全程无剪辑</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69aed537000000001a024b02" target="_blank" rel="noopener">“蔚蓝之翼” 一秒速开帐篷</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6760de58000000001300de98" target="_blank" rel="noopener">一分钟完成搭建的天幕你敢信？</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68abcce6000000001b031458" target="_blank" rel="noopener">🌲1分钟搞定！“自动开花”神器！！！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/690ab2c0000000000301a886" target="_blank" rel="noopener">Vidalido星愿屋|极速搭建，重塑露营体验</a></div>
+            </article>
+
+            <article class="lesson-card">
+              <h3>价格钩子后面要补使用结果</h3>
+              <p><b>具体怎么写：</b>写百元档、100+、200+、花小钱、清仓时，后面补适合家庭、能防晒、够大、好搭、保暖或轻量。</p>
+              <p><b>适合什么卖点：</b>新手入门帐篷、公园帐篷、家庭天幕、睡袋清仓、羽绒睡袋和补货款。</p>
+              <p><b>为什么管用：</b>低价能抓点击，但露营用品有安全和耐用顾虑，必须让用户看到便宜之外的理由。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69d07495000000001a03747b" target="_blank" rel="noopener">探险者帐篷天幕二合一露营小白闭眼入百元档</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68076db3000000001c03537c" target="_blank" rel="noopener">一百多的帐篷太香了‼️我可太会买了吧😂</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68c6c300000000001b022bbb" target="_blank" rel="noopener">挑战6百元内最有性价比的帐篷</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69cfd6390000000022028e5d" target="_blank" rel="noopener">200块搞定探险者这款帐篷天幕二合一</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6978518e000000002203044f" target="_blank" rel="noopener">不买贵的，只买对的！高性价比睡袋在这里</a></div>
+            </article>
+
+            <article class="lesson-card">
+              <h3>参数要和体感利益绑在一起</h3>
+              <p><b>具体怎么写：</b>写重量、尺寸、蓬松度、温标、10D、835蓬、750蓬时，同句说明轻、暖、空间大、适合几人或能扛什么温度。</p>
+              <p><b>适合什么卖点：</b>超轻帐篷、登山帐、黑胶帐篷、羽绒睡袋、木乃伊睡袋和高蓬松度睡袋。</p>
+              <p><b>为什么管用：</b>参数本身不等于购买理由，和体感结果放在一起，用户才知道这个数字值在哪里。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69c09cc6000000001b022be5" target="_blank" rel="noopener">山月2·七星版正式发布</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69ba83e0000000001b00097c" target="_blank" rel="noopener">2.2*2.4米纳米银涂层六角帐篷 露营必备</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69abd4220000000015030156" target="_blank" rel="noopener">巴掌大的睡袋，居然可以扛到零下！！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69146774000000000702055e" target="_blank" rel="noopener">千万不要错过这条750蓬的睡袋！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69d38c54000000001d01b0dc" target="_blank" rel="noopener">净重量仅有1.27千克的静星望岳2</a></div>
+            </article>
+
+            <article class="lesson-card">
+              <h3>避坑和真实体验要说清楚试错成本</h3>
+              <p><b>具体怎么写：</b>可以写退了三回、N次踩坑、说几句大实话、后悔没早买、终于找到，但要接具体好用在哪里。</p>
+              <p><b>适合什么卖点：</b>公园帐篷、家庭帐篷、速开帐篷、睡袋选购和新手露营入门款。</p>
+              <p><b>为什么管用：</b>露营用品不好退换且占空间，真实试错型标题能帮用户减少选择焦虑。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/67f73f79000000001b026d25" target="_blank" rel="noopener">退了三回才找到好用的公园帐篷‼️无敌了</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69daeb09000000001d0195f2" target="_blank" rel="noopener">关于探险者帐篷，说几句大实话</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68d2197400000000110141f3" target="_blank" rel="noopener">N次踩坑后，终于找到神级好用的家庭帐篷</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6808929f000000001c01e452" target="_blank" rel="noopener">退了3回才找到好用的帐篷！不愧是公园帐霸主</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68b02067000000001d0263d0" target="_blank" rel="noopener">新手也能秒上手的屋脊帐篷！百元轻松搞定！</a></div>
+            </article>
+
+            <article class="lesson-card">
+              <h3>亲子家庭款要把人群写到标题里</h3>
+              <p><b>具体怎么写：</b>写有娃家庭、带娃露营、家人宝宝、一家三口、孩子春游，后面接空间大、免搭建、遮阳防蚊。</p>
+              <p><b>适合什么卖点：</b>家庭帐篷、六角帐篷、天幕一体帐、儿童春游帐篷和可室内玩耍的帐篷。</p>
+              <p><b>为什么管用：</b>亲子用户买帐篷更在意安全、省事和空间，标题直接点名人群会更快筛到目标买家。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/68b558ad000000001d028d8b" target="_blank" rel="noopener">亲子露营丨在户外搭一个“移动城堡”🏠</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6927f3b5000000001e011280" target="_blank" rel="noopener">有娃家庭请冲这个帐篷‼️你会来谢我的🥰</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68ef05b7000000000700a731" target="_blank" rel="noopener">带娃露营就冲这个速开帐篷‼️100r💰+搞定</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6853c3ee000000001203f43c" target="_blank" rel="noopener">一家三口户外露营，这套就够，百元轻松搞定</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69ba786f000000001d01cba5" target="_blank" rel="noopener">这周末带上家人宝宝一起去郊游吧六角帐篷</a></div>
+            </article>
+
+            <article class="lesson-card">
+              <h3>睡袋标题要同时讲温度和材质</h3>
+              <p><b>具体怎么写：</b>把750蓬、835蓬、90%鸭绒、10D、零下、保暖、防风、轻量写在一起，不要只说暖。</p>
+              <p><b>适合什么卖点：</b>羽绒睡袋、木乃伊睡袋、秋冬睡袋、重装徒步睡袋、可机洗睡袋和电热睡袋。</p>
+              <p><b>为什么管用：</b>睡袋是强信任商品，用户会看蓬松度、温标和面料来判断能不能真的睡暖。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/6960deb2000000000d00afa3" target="_blank" rel="noopener">怕冷又怕贵？750蓬的高性价比睡袋</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68de509f000000000301f89e" target="_blank" rel="noopener">750蓬绿色木乃睡袋已经上架！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69abd4220000000015030156" target="_blank" rel="noopener">巴掌大的睡袋，居然可以扛到零下！！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69146774000000000702055e" target="_blank" rel="noopener">千万不要错过这条750蓬的睡袋！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6979e0e6000000000a03201e" target="_blank" rel="noopener">踏踏实实的835蓬睡袋</a></div>
+            </article>
+
+            <article class="lesson-card">
+              <h3>上新到货要制造明确行动理由</h3>
+              <p><b>具体怎么写：</b>写正式发布、上架啦、到货、预售、补货上架、错过再等一个月、清仓捡漏，让用户知道现在为什么要点开。</p>
+              <p><b>适合什么卖点：</b>新品帐篷、新配色、系列帐篷、睡袋到货、睡袋清仓和长期断货款。</p>
+              <p><b>为什么管用：</b>露营用品有季节性和出行节点，明确到货/补货信息能把种草变成下单提醒。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69cb666e000000001f000667" target="_blank" rel="noopener">上架啦！静星望岳2两款空间介绍和搭建教程</a><a class="title-example" href="https://www.xiaohongshu.com/explore/696e0a9e000000000e03d831" target="_blank" rel="noopener">绿色750蓬木乃伊睡袋“到货”</a><a class="title-example" href="https://www.xiaohongshu.com/explore/693159ac000000001e00897b" target="_blank" rel="noopener">终于！等了一个月的MD黑色睡袋要到货了！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69eafe23000000001a037cab" target="_blank" rel="noopener">雪径户外微山X2和X3已开启预售 欢迎支持</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69c5f437000000001d01cd73" target="_blank" rel="noopener">补货上架｜错过再等一个月</a></div>
+            </article>
+            </div>
+    </section>
+    <section id="不同切入点标题教程">
+      <div class="section-title">
+        <h2>不同切入点标题教程</h2>
+        <p>切入点要对应货盘：家庭帐篷、天幕车尾、速开免搭、徒步轻量、充气大空间、营地住宿和睡袋选购，标题公式不能混用。</p>
+      </div>
+      <div class="grid-2">
+            <article class="cutin-card">
+              <h3>公园帐篷 / 家庭露营切入</h3>
+              <p><b>适合商家：</b>适合公园帐篷、六角帐篷、家庭帐篷、亲子春游帐篷和入门露营套装。</p>
+              <p><b>核心公式：</b>家庭/公园场景 + 空间或遮阳卖点 + 省心结果</p>
+              <p><b>标题里要写清楚：</b>写有娃家庭、带娃露营、一家三口、空间大、遮阳、防蚊、免搭建和百元价位。</p>
+              <p><b>不要这样写：</b>不要只写帐篷好看，家庭用户更关心能不能坐得下、搭得快、孩子能不能用。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/67f73f79000000001b026d25" target="_blank" rel="noopener">退了三回才找到好用的公园帐篷‼️无敌了</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6927f3b5000000001e011280" target="_blank" rel="noopener">有娃家庭请冲这个帐篷‼️你会来谢我的🥰</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68ef05b7000000000700a731" target="_blank" rel="noopener">带娃露营就冲这个速开帐篷‼️100r💰+搞定</a><a class="title-example" href="https://www.xiaohongshu.com/explore/684ce0e200000000220370e8" target="_blank" rel="noopener">200出头💰带娃又方便的秒开帐篷没法拒绝</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6853c3ee000000001203f43c" target="_blank" rel="noopener">一家三口户外露营，这套就够，百元轻松搞定</a></div>
+            </article>
+
+            <article class="cutin-card">
+              <h3>天幕帐篷二合一 / 车尾切入</h3>
+              <p><b>适合商家：</b>适合天幕一体帐、车尾帐篷、遮阳天幕、黑胶帐篷和需要讲露营空间的商品。</p>
+              <p><b>核心公式：</b>一帐多用 + 遮阳/空间/车尾场景 + 到手省事</p>
+              <p><b>标题里要写清楚：</b>写帐篷天幕二合一、车尾帐、防晒防雨、空间大、适合家庭和露营自由。</p>
+              <p><b>不要这样写：</b>不要只写二合一，要让用户看懂多出来的天幕或车尾空间怎么用。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69d07495000000001a03747b" target="_blank" rel="noopener">探险者帐篷天幕二合一露营小白闭眼入百元档</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69cfd6390000000022028e5d" target="_blank" rel="noopener">200块搞定探险者这款帐篷天幕二合一</a><a class="title-example" href="https://www.xiaohongshu.com/explore/67f637e1000000001c03f440" target="_blank" rel="noopener">家庭露营这套就够了，天幕帐篷百元搞定‼</a><a class="title-example" href="https://www.xiaohongshu.com/explore/67fdc503000000001c0022d0" target="_blank" rel="noopener">露营干货✅六角天幕一体帐篷搭建指南</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69595b0d0000000022008bcf" target="_blank" rel="noopener">🎁野营神器！车尾帐篷太方便</a></div>
+            </article>
+
+            <article class="cutin-card">
+              <h3>速开免搭 / 新手友好切入</h3>
+              <p><b>适合商家：</b>适合自动帐篷、速开帐篷、充气帐篷、一体式支架和女生可独立搭建的款式。</p>
+              <p><b>核心公式：</b>搭建时间/动作 + 新手身份 + 使用结果</p>
+              <p><b>标题里要写清楚：</b>写一秒速开、1分钟搭建、自动开花、全程无剪辑、女生也能搭、收纳简单。</p>
+              <p><b>不要这样写：</b>不要只说方便，封面和标题要展示具体快在哪里。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/68f36314000000000300d75a" target="_blank" rel="noopener">自动帐篷的安装和收纳，全程无剪辑</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69aed537000000001a024b02" target="_blank" rel="noopener">“蔚蓝之翼” 一秒速开帐篷</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6760de58000000001300de98" target="_blank" rel="noopener">一分钟完成搭建的天幕你敢信？</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68abcce6000000001b031458" target="_blank" rel="noopener">🌲1分钟搞定！“自动开花”神器！！！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/690ab2c0000000000301a886" target="_blank" rel="noopener">Vidalido星愿屋|极速搭建，重塑露营体验</a></div>
+            </article>
+
+            <article class="cutin-card">
+              <h3>徒步轻量 / 登山帐切入</h3>
+              <p><b>适合商家：</b>适合单人帐、双人徒步帐、超轻帐篷、金字塔帐、山脊线帐和重装徒步装备。</p>
+              <p><b>核心公式：</b>徒步路线/重量参数 + 帐篷结构 + 扛得住的结果</p>
+              <p><b>标题里要写清楚：</b>写净重、轻量化、单人/双人、门厅、山地、防风防雨、重装徒步和具体系列名。</p>
+              <p><b>不要这样写：</b>不要把高山帐写成普通公园帐，徒步用户会看重量和结构证据。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69ec1e300000000020038683" target="_blank" rel="noopener">真重装徒步不摆拍帐篷 因为真的没精力</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69ec7a23000000001a02c532" target="_blank" rel="noopener">雪径户外微山X2超轻双人徒步轻量化帐篷解说</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69eb333000000000230079b7" target="_blank" rel="noopener">雪径户外微山X3轻量化徒步帐篷搭建说明</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69cc78c4000000001d01ca34" target="_blank" rel="noopener">仅重619克单人金字塔搭建小技巧</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69e1944c000000001a0305e3" target="_blank" rel="noopener">是谁还没拥有超轻露营帐篷？</a></div>
+            </article>
+
+            <article class="cutin-card">
+              <h3>充气帐 / 别墅帐 / 大空间切入</h3>
+              <p><b>适合商家：</b>适合充气帐篷、别墅帐、大地棕帐篷、星愿屋和大空间家庭露营款。</p>
+              <p><b>核心公式：</b>空间感/房子感 + 搭建方式 + 舒适体验</p>
+              <p><b>标题里要写清楚：</b>写充气、公园、别墅帐、房子感、空间大、通风、防晒和家庭多人使用。</p>
+              <p><b>不要这样写：</b>不要只拍外观，用户要知道空间为什么大、搭建是不是麻烦。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/689c222e000000001c0130fa" target="_blank" rel="noopener">山约6+6平充气帐篷</a><a class="title-example" href="https://www.xiaohongshu.com/explore/680a055a000000001d009c2f" target="_blank" rel="noopener">自充气帐篷，搭建2分钟，五一出去露营吧</a><a class="title-example" href="https://www.xiaohongshu.com/explore/66519da50000000016010053" target="_blank" rel="noopener">618帐篷推荐｜充气帐篷久用不过时要做足攻</a><a class="title-example" href="https://www.xiaohongshu.com/explore/690afa750000000004020886" target="_blank" rel="noopener">我们为什么需要一顶充气帐</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6822fbda0000000021000ab3" target="_blank" rel="noopener">别墅帐露营玩家看过来👀如何get新色</a></div>
+            </article>
+
+            <article class="cutin-card">
+              <h3>营地住宿 / 星空房切入</h3>
+              <p><b>适合商家：</b>适合景区营地、星空房、武功山住宿、床帐和可售卖住宿体验的商品或服务。</p>
+              <p><b>核心公式：</b>地点/住宿稀缺点 + 房型体验 + 价格或便利理由</p>
+              <p><b>标题里要写清楚：</b>写武功山、金顶、星空房、带卫生间、避开夜爬、降价和人均价格。</p>
+              <p><b>不要这样写：</b>不要只写住宿推荐，用户要看到它比普通帐篷或普通住宿解决了什么痛点。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/6902184d0000000005032e78" target="_blank" rel="noopener">武功山唯一带卫生间的星空房</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68c77026000000001b035c57" target="_blank" rel="noopener">武功山金顶住宿推荐</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68b303b0000000001c00de2a" target="_blank" rel="noopener">武功山金顶最豪华的星空房</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68be609e000000001c00ca81" target="_blank" rel="noopener">金顶区域唯一可以避开夜爬的住宿</a><a class="title-example" href="https://www.xiaohongshu.com/explore/696605e7000000001a022cc2" target="_blank" rel="noopener">武功山金顶小星空房降价啦</a></div>
+            </article>
+
+            <article class="cutin-card">
+              <h3>睡袋保暖 / 温标切入</h3>
+              <p><b>适合商家：</b>适合羽绒睡袋、秋冬睡袋、木乃伊睡袋、加热睡袋和低温露营睡袋。</p>
+              <p><b>核心公式：</b>温度或怕冷痛点 + 材质参数 + 睡暖结果</p>
+              <p><b>标题里要写清楚：</b>写零下、750蓬、835蓬、90%鸭绒、保暖、防风、锁温和不挨冻。</p>
+              <p><b>不要这样写：</b>不要只写柔软舒服，睡袋用户首先要判断能不能扛住夜晚温度。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/6960deb2000000000d00afa3" target="_blank" rel="noopener">怕冷又怕贵？750蓬的高性价比睡袋</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69abd4220000000015030156" target="_blank" rel="noopener">巴掌大的睡袋，居然可以扛到零下！！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/694fad1e0000000022030bd8" target="_blank" rel="noopener">零下依然暖烘烘的睡袋</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6979e0e6000000000a03201e" target="_blank" rel="noopener">踏踏实实的835蓬睡袋</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68e0e61a0000000005013478" target="_blank" rel="noopener">❄️秋冬露营不挨冻！防风保暖不输羽绒被！</a></div>
+            </article>
+
+            <article class="cutin-card">
+              <h3>睡袋轻量 / 收纳 / 选购切入</h3>
+              <p><b>适合商家：</b>适合轻量化睡袋、压缩袋、隔脏内胆、可机洗睡袋、不同型号对比和选购教程。</p>
+              <p><b>核心公式：</b>选择问题 + 参数/收纳证据 + 不踩坑结果</p>
+              <p><b>标题里要写清楚：</b>写怎么选、区别、轻量化、收纳小、压缩、防水、隔脏和适合路线。</p>
+              <p><b>不要这样写：</b>不要只写睡袋上新，选购型用户需要知道买哪一款、为什么。</p>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/692ebd61000000000d00f767" target="_blank" rel="noopener">好纠结！这三款睡袋到底怎么选？</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6970a7c1000000001a02a142" target="_blank" rel="noopener">轻量化+性价比的睡袋，喜欢吗？</a><a class="title-example" href="https://www.xiaohongshu.com/explore/696a191d000000001a0216b4" target="_blank" rel="noopener">梅里东坡睡袋怎么选？</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68ee143b000000000300e486" target="_blank" rel="noopener">AD睡袋与MD睡袋的区别，注意查收！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6954bbe4000000001e03642c" target="_blank" rel="noopener">DCF超轻防水带排气多功能压缩袋</a></div>
+            </article>
+            </div>
+    </section>
+    <section id="不同卖点买点">
+      <div class="section-title">
+        <h2>不同卖点买点</h2>
+        <p>卖点是搭建方式、空间、防护、轻量、温标和货源；买点是用户在公园、山地、亲子出行或夜晚睡眠时为什么需要它。</p>
+      </div>
+      <div class="grid-2">
+            <article class="sb-card">
+              <h3>速开免搭，一个人也能完成</h3>
+              <p class="buy-point">露营新手怕搭建复杂、收纳费劲，尤其是带娃或短途出行时不想把时间耗在支架和地钉上。</p>
+              <dl>
+                <dt>适合人群</dt><dd>露营新手、亲子家庭、女生独立出行、周末公园露营和短途自驾用户。</dd>
+                <dt>标题怎么写</dt><dd>把一秒速开、1分钟搭建、自动开花、免搭建、收纳简单写在标题前半句。</dd>
+                <dt>内容怎么证明</dt><dd>拍从收纳袋到展开的连续过程，最好有人手持或真人演示，封面标出关键动作。</dd>
+                <dt>可复用表达</dt><dd>一秒速开 / 1分钟搭建 / 自动开花 / 新手闭眼入 / 全程无剪辑 / 收纳简单</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/68f36314000000000300d75a" target="_blank" rel="noopener">自动帐篷的安装和收纳，全程无剪辑</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69aed537000000001a024b02" target="_blank" rel="noopener">“蔚蓝之翼” 一秒速开帐篷</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6760de58000000001300de98" target="_blank" rel="noopener">一分钟完成搭建的天幕你敢信？</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68abcce6000000001b031458" target="_blank" rel="noopener">🌲1分钟搞定！“自动开花”神器！！！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/690ab2c0000000000301a886" target="_blank" rel="noopener">Vidalido星愿屋|极速搭建，重塑露营体验</a></div>
+            </article>
+
+            <article class="sb-card">
+              <h3>大空间和亲子家庭适配</h3>
+              <p class="buy-point">家庭用户需要孩子能玩、大人能坐、东西能放，还希望遮阳防蚊、搭建不折腾。</p>
+              <dl>
+                <dt>适合人群</dt><dd>有娃家庭、一家三口、春游野餐、周末公园和城市轻露营用户。</dd>
+                <dt>标题怎么写</dt><dd>写有娃家庭、移动城堡、带娃露营、家人宝宝、空间大和一套就够。</dd>
+                <dt>内容怎么证明</dt><dd>拍人坐进帐篷、孩子玩耍、野餐垫和桌椅同框，让空间感在封面里成立。</dd>
+                <dt>可复用表达</dt><dd>有娃家庭 / 移动城堡 / 一家三口 / 带娃露营 / 空间大 / 公园帐篷</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/68b558ad000000001d028d8b" target="_blank" rel="noopener">亲子露营丨在户外搭一个“移动城堡”🏠</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6927f3b5000000001e011280" target="_blank" rel="noopener">有娃家庭请冲这个帐篷‼️你会来谢我的🥰</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68ef05b7000000000700a731" target="_blank" rel="noopener">带娃露营就冲这个速开帐篷‼️100r💰+搞定</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6853c3ee000000001203f43c" target="_blank" rel="noopener">一家三口户外露营，这套就够，百元轻松搞定</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69ba786f000000001d01cba5" target="_blank" rel="noopener">这周末带上家人宝宝一起去郊游吧六角帐篷</a></div>
+            </article>
+
+            <article class="sb-card">
+              <h3>遮阳防雨防蚊，适合夏季露营</h3>
+              <p class="buy-point">用户在户外最怕晒、闷、蚊虫和突然下雨，尤其亲子露营会更在意防护感。</p>
+              <dl>
+                <dt>适合人群</dt><dd>夏季露营、公园野餐、湖边草地、亲子出行和车尾露营用户。</dd>
+                <dt>标题怎么写</dt><dd>把防晒、防雨、防蚊、黑胶、四面网纱、天幕一体和夏天露营写在一起。</dd>
+                <dt>内容怎么证明</dt><dd>拍黑胶顶、网纱门窗、雨水或遮阴范围，户外实景比单品图更有信任感。</dd>
+                <dt>可复用表达</dt><dd>黑胶防晒 / 四面网纱 / 防雨防蚊 / 天幕一体 / 夏天露营 / 车尾帐</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69ba83e0000000001b00097c" target="_blank" rel="noopener">2.2*2.4米纳米银涂层六角帐篷 露营必备</a><a class="title-example" href="https://www.xiaohongshu.com/explore/682433bf0000000023002033" target="_blank" rel="noopener">夏天雨季，您需一顶山牧防暴雨六角双层帐篷</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69595b0d0000000022008bcf" target="_blank" rel="noopener">🎁野营神器！车尾帐篷太方便</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68736af2000000001c0331a5" target="_blank" rel="noopener">🏕️四面网纱防蚊，夏天露营神器！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/692fb8a4000000001b0269d2" target="_blank" rel="noopener">山趣户外穹顶天幕帐篷二合一全自动速开防晒</a></div>
+            </article>
+
+            <article class="sb-card">
+              <h3>轻量化和徒步路线友好</h3>
+              <p class="buy-point">徒步用户背包空间有限，会先看重量、收纳体积、防风防雨和真实路线适配。</p>
+              <dl>
+                <dt>适合人群</dt><dd>单人徒步、双人徒步、武功山/五台山/麦理浩径路线、轻量化玩家和登山新手。</dd>
+                <dt>标题怎么写</dt><dd>写净重、轻量化、单人/双人、徒步路线、门厅和防风防雨，不要只写露营帐篷。</dd>
+                <dt>内容怎么证明</dt><dd>拍上称、收纳包、山地实景、门厅空间和背包对比，让轻量不是空话。</dd>
+                <dt>可复用表达</dt><dd>轻量化 / 净重 / 单人帐 / 双人徒步帐 / 门厅大 / 重装徒步</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69ec1e300000000020038683" target="_blank" rel="noopener">真重装徒步不摆拍帐篷 因为真的没精力</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69ec7a23000000001a02c532" target="_blank" rel="noopener">雪径户外微山X2超轻双人徒步轻量化帐篷解说</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69eb333000000000230079b7" target="_blank" rel="noopener">雪径户外微山X3轻量化徒步帐篷搭建说明</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69cc78c4000000001d01ca34" target="_blank" rel="noopener">仅重619克单人金字塔搭建小技巧</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69e1944c000000001a0305e3" target="_blank" rel="noopener">是谁还没拥有超轻露营帐篷？</a></div>
+            </article>
+
+            <article class="sb-card">
+              <h3>充气帐和大空间结构升级</h3>
+              <p class="buy-point">用户想要更像房子的舒适空间，但又担心充气搭建麻烦、太重或不耐用。</p>
+              <dl>
+                <dt>适合人群</dt><dd>精致露营、家庭露营、营地玩家、自驾露营和想升级大空间帐篷的用户。</dd>
+                <dt>标题怎么写</dt><dd>写充气、公园帐篷、别墅帐、星愿屋、空间大、通风和重塑露营体验。</dd>
+                <dt>内容怎么证明</dt><dd>拍帐篷内外空间、充气管、门窗、床垫或桌椅同框，说明它为什么像一间房。</dd>
+                <dt>可复用表达</dt><dd>充气帐 / 别墅帐 / 星愿屋 / 空间大 / 重塑露营体验 / 家庭露营</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/689c222e000000001c0130fa" target="_blank" rel="noopener">山约6+6平充气帐篷</a><a class="title-example" href="https://www.xiaohongshu.com/explore/680a055a000000001d009c2f" target="_blank" rel="noopener">自充气帐篷，搭建2分钟，五一出去露营吧</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6937e882000000001d03dd1d" target="_blank" rel="noopener">千万不要在家露营‼️已经在客厅睡3晚了</a><a class="title-example" href="https://www.xiaohongshu.com/explore/690afa750000000004020886" target="_blank" rel="noopener">我们为什么需要一顶充气帐</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6822fbda0000000021000ab3" target="_blank" rel="noopener">别墅帐露营玩家看过来👀如何get新色</a></div>
+            </article>
+
+            <article class="sb-card">
+              <h3>百元好价和补货清仓</h3>
+              <p class="buy-point">用户想低成本入门露营，但担心便宜没好货、错过季节或库存很快断。</p>
+              <dl>
+                <dt>适合人群</dt><dd>预算有限的新手、家庭入门、春夏出行、补货蹲守和清仓捡漏用户。</dd>
+                <dt>标题怎么写</dt><dd>价格后面接百元档、100+、200+、清仓、补货上架、错过再等一个月和好用结果。</dd>
+                <dt>内容怎么证明</dt><dd>拍实物、到货、清仓通知、补货信息和真实使用场景，低价要配信任证据。</dd>
+                <dt>可复用表达</dt><dd>百元档 / 100+ / 200+ / 清仓捡漏 / 补货上架 / 错过再等一个月</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/69d07495000000001a03747b" target="_blank" rel="noopener">探险者帐篷天幕二合一露营小白闭眼入百元档</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68076db3000000001c03537c" target="_blank" rel="noopener">一百多的帐篷太香了‼️我可太会买了吧😂</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68c6c300000000001b022bbb" target="_blank" rel="noopener">挑战6百元内最有性价比的帐篷</a><a class="title-example" href="https://www.xiaohongshu.com/explore/696b105c000000001a028080" target="_blank" rel="noopener">年末将至|瑕疵睡袋清仓捡漏</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69c5f437000000001d01cd73" target="_blank" rel="noopener">补货上架｜错过再等一个月</a></div>
+            </article>
+
+            <article class="sb-card">
+              <h3>睡袋保暖和高蓬松度</h3>
+              <p class="buy-point">用户怕夜里冷，也怕买到虚标睡袋，所以会看蓬松度、含绒量、温标和实际睡感。</p>
+              <dl>
+                <dt>适合人群</dt><dd>秋冬露营、山地徒步、怕冷人群、羽绒睡袋升级和低温旅行用户。</dd>
+                <dt>标题怎么写</dt><dd>写750蓬、835蓬、90%鸭绒、零下、锁温、保暖和秋冬露营不挨冻。</dd>
+                <dt>内容怎么证明</dt><dd>拍睡袋蓬松度、上身钻入、温标参数、绒子细节和雪地/帐篷内实景。</dd>
+                <dt>可复用表达</dt><dd>750蓬 / 835蓬 / 90%鸭绒 / 零下 / 锁温 / 秋冬露营不挨冻</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/6960deb2000000000d00afa3" target="_blank" rel="noopener">怕冷又怕贵？750蓬的高性价比睡袋</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69abd4220000000015030156" target="_blank" rel="noopener">巴掌大的睡袋，居然可以扛到零下！！</a><a class="title-example" href="https://www.xiaohongshu.com/explore/694fad1e0000000022030bd8" target="_blank" rel="noopener">零下依然暖烘烘的睡袋</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6979e0e6000000000a03201e" target="_blank" rel="noopener">踏踏实实的835蓬睡袋</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68e0e61a0000000005013478" target="_blank" rel="noopener">❄️秋冬露营不挨冻！防风保暖不输羽绒被！</a></div>
+            </article>
+
+            <article class="sb-card">
+              <h3>睡袋轻量收纳和多场景使用</h3>
+              <p class="buy-point">用户想睡得暖但不想背得重，还希望能旅行隔脏、机洗、压缩收纳或当空调被用。</p>
+              <dl>
+                <dt>适合人群</dt><dd>轻量化徒步、旅行隔脏、春秋露营、宿舍/酒店使用和预算型睡袋用户。</dd>
+                <dt>标题怎么写</dt><dd>写轻量化、收纳小、不到700克、压缩袋、隔脏内胆、一袋三用和可机洗。</dd>
+                <dt>内容怎么证明</dt><dd>拍手掌大小收纳包、压缩前后、重量上称、真人手持和展开后的蓬松度。</dd>
+                <dt>可复用表达</dt><dd>轻量化 / 收纳小 / 不到700克 / 压缩袋 / 隔脏内胆 / 一袋三用</dd>
+              </dl>
+              <div class="examples"><a class="title-example" href="https://www.xiaohongshu.com/explore/6970a7c1000000001a02a142" target="_blank" rel="noopener">轻量化+性价比的睡袋，喜欢吗？</a><a class="title-example" href="https://www.xiaohongshu.com/explore/68d626820000000014008049" target="_blank" rel="noopener">旅行隔脏睡袋内胆</a><a class="title-example" href="https://www.xiaohongshu.com/explore/6954bbe4000000001e03642c" target="_blank" rel="noopener">DCF超轻防水带排气多功能压缩袋</a><a class="title-example" href="https://www.xiaohongshu.com/explore/69d3da5a000000001d0199da" target="_blank" rel="noopener">户外轻量化睡袋可机洗拼接露营睡袋空调被</a><a class="title-example" href="https://www.xiaohongshu.com/explore/66a961a000000000270133c9" target="_blank" rel="noopener">不到700克的轻量化睡袋户外专用睡袋舒适</a></div>
+            </article>
+            </div>
+    </section>
+    <section id="商品图拍摄形式教程">
+      <div class="section-title">
+        <h2>商品图拍摄形式教程</h2>
+        <p>露营封面要让用户看见真实搭建、空间大小、亲子使用、轻量收纳、睡袋蓬松和补货清仓信任。</p>
+      </div>
+
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>帐篷天幕 / 草地实景图</h3>
+                <p><b>适合：</b>家庭帐篷、天幕一体帐、六角帐篷、车尾帐和主打露营氛围的款式。</p>
+                <ul><li>画面要出现草地、湖边、车尾或营地，让用户第一眼知道帐篷摆出来的样子。</li><li>尽量把人、野餐垫、桌椅或孩子放进画面，空间感会比空帐篷更强。</li><li>文字只突出一个结果：空间大、适合带娃、天幕一体或百元搞定。</li></ul>
+              </div>
+              <div class="image-grid">
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/68b558ad000000001d028d8b" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/68b558ad000000001d028d8b.jpg" alt="露营拍摄例图 1">
+              </a>
+              <div class="image-caption"><strong>例图 1</strong><span>亲子露营和帐篷同框，适合讲家庭移动城堡。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/68b558ad000000001d028d8b" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/684ce0e200000000220370e8" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/684ce0e200000000220370e8.jpg" alt="露营拍摄例图 2">
+              </a>
+              <div class="image-caption"><strong>例图 2</strong><span>草地帐篷搭建完整，适合展示空间和使用氛围。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/684ce0e200000000220370e8" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/67f637e1000000001c03f440" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/67f637e1000000001c03f440.jpg" alt="露营拍摄例图 3">
+              </a>
+              <div class="image-caption"><strong>例图 3</strong><span>帐篷加天幕和人物同框，适合讲家庭露营套装。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/67f637e1000000001c03f440" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/68d2197400000000110141f3" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/68d2197400000000110141f3.jpg" alt="露营拍摄例图 4">
+              </a>
+              <div class="image-caption"><strong>例图 4</strong><span>帐篷侧面加桌椅，适合讲天幕空间和营地感。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/68d2197400000000110141f3" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/681c5730000000002100ef06" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/681c5730000000002100ef06.jpg" alt="露营拍摄例图 5">
+              </a>
+              <div class="image-caption"><strong>例图 5</strong><span>家庭帐篷和天幕完整出现，适合讲夏日家庭露营。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/681c5730000000002100ef06" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            </div>
+            </section>
+
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>速开免搭 / 搭建过程图</h3>
+                <p><b>适合：</b>自动帐篷、速开帐篷、充气帐篷、天幕一体帐和新手入门帐。</p>
+                <ul><li>真人手部或全身动作要出现，封面就能看出正在搭建或收纳。</li><li>用 1 分钟、全程无剪辑、一按伸缩、自动开花这类文字标出便利点。</li><li>最好同时露出搭好后的形态，避免用户只看到过程看不到结果。</li></ul>
+              </div>
+              <div class="image-grid">
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/68f36314000000000300d75a" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/68f36314000000000300d75a.jpg" alt="露营拍摄例图 1">
+              </a>
+              <div class="image-caption"><strong>例图 1</strong><span>封面直接写安装收纳，全程教程感很强。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/68f36314000000000300d75a" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/6760de58000000001300de98" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/6760de58000000001300de98.jpg" alt="露营拍摄例图 2">
+              </a>
+              <div class="image-caption"><strong>例图 2</strong><span>真人搭建加文字教程，适合讲六角帐篷新手上手。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/6760de58000000001300de98" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/68abcce6000000001b031458" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/68abcce6000000001b031458.jpg" alt="露营拍摄例图 3">
+              </a>
+              <div class="image-caption"><strong>例图 3</strong><span>自动开花画面明确，适合讲速开帐篷。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/68abcce6000000001b031458" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/68736af2000000001c0331a5" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/68736af2000000001c0331a5.jpg" alt="露营拍摄例图 4">
+              </a>
+              <div class="image-caption"><strong>例图 4</strong><span>结构按钮和帐篷同框，适合解释免穿杆快速搭建。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/68736af2000000001c0331a5" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/6814228c0000000022036a24" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/6814228c0000000022036a24.jpg" alt="露营拍摄例图 5">
+              </a>
+              <div class="image-caption"><strong>例图 5</strong><span>真人收纳过程清楚，适合解决不好收的顾虑。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/6814228c0000000022036a24" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            </div>
+            </section>
+
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>白底单品 / 款式参数图</h3>
+                <p><b>适合：</b>新品帐篷、登山帐、睡袋、收纳包和需要讲重量、尺寸、版本的商品。</p>
+                <ul><li>主体要完整，帐篷轮廓、门窗、睡袋形状或收纳袋都要清楚。</li><li>参数文字只放重量、尺寸、温标、蓬松度或适合人数，避免遮住主体。</li><li>白底图适合做新品发布、款式对比和详情页首图。</li></ul>
+              </div>
+              <div class="image-grid">
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69c09cc6000000001b022be5" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69c09cc6000000001b022be5.jpg" alt="露营拍摄例图 1">
+              </a>
+              <div class="image-caption"><strong>例图 1</strong><span>白底帐篷加重量参数，适合新品发布和轻量卖点。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69c09cc6000000001b022be5" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/68e547ed000000000503968f" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/68e547ed000000000503968f.jpg" alt="露营拍摄例图 2">
+              </a>
+              <div class="image-caption"><strong>例图 2</strong><span>橙色帐篷白底单品，轮廓清楚适合讲款式。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/68e547ed000000000503968f" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/68f062fd000000000700ae04" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/68f062fd000000000700ae04.jpg" alt="露营拍摄例图 3">
+              </a>
+              <div class="image-caption"><strong>例图 3</strong><span>商品卡片式白底图，适合讲价格和到手信息。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/68f062fd000000000700ae04" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/690ab2c0000000000301a886" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/690ab2c0000000000301a886.jpg" alt="露营拍摄例图 4">
+              </a>
+              <div class="image-caption"><strong>例图 4</strong><span>充气帐篷白底预告，适合新品和空间感展示。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/690ab2c0000000000301a886" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69462d70000000001e03918e" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69462d70000000001e03918e.jpg" alt="露营拍摄例图 5">
+              </a>
+              <div class="image-caption"><strong>例图 5</strong><span>单人帐篷白底图，适合讲轻量和适合人数。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69462d70000000001e03918e" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            </div>
+            </section>
+
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>对比选购 / 参数表图</h3>
+                <p><b>适合：</b>多型号帐篷、睡袋温标、AD/MD 区别、充气帐选购和新旧版本说明。</p>
+                <ul><li>把对比对象放在同一画面，用户不用进详情也能知道差异。</li><li>参数维度控制在 3 到 5 个：价格、重量、人数、温标、蓬松度或空间。</li><li>标题可以用怎么选、区别、注意查收、选购指南来承接图片。</li></ul>
+              </div>
+              <div class="image-grid">
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69daeb09000000001d0195f2" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69daeb09000000001d0195f2.jpg" alt="露营拍摄例图 1">
+              </a>
+              <div class="image-caption"><strong>例图 1</strong><span>小红书和淘宝款对比，适合讲同类商品差异。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69daeb09000000001d0195f2" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/692ebd61000000000d00f767" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/692ebd61000000000d00f767.jpg" alt="露营拍摄例图 2">
+              </a>
+              <div class="image-caption"><strong>例图 2</strong><span>三款睡袋同框，适合做选购型封面。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/692ebd61000000000d00f767" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69146774000000000702055e" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69146774000000000702055e.jpg" alt="露营拍摄例图 3">
+              </a>
+              <div class="image-caption"><strong>例图 3</strong><span>睡袋参数卡清楚，适合讲温标和配置。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69146774000000000702055e" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/66519da50000000016010053" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/66519da50000000016010053.jpg" alt="露营拍摄例图 4">
+              </a>
+              <div class="image-caption"><strong>例图 4</strong><span>充气帐篷参数表，适合讲 618 选购。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/66519da50000000016010053" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/68ee143b000000000300e486" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/68ee143b000000000300e486.jpg" alt="露营拍摄例图 5">
+              </a>
+              <div class="image-caption"><strong>例图 5</strong><span>两款睡袋 VS 图，适合讲 AD/MD 区别。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/68ee143b000000000300e486" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            </div>
+            </section>
+
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>亲子家庭 / 室内外使用图</h3>
+                <p><b>适合：</b>带娃帐篷、公园帐篷、家庭天幕、儿童春游帐篷和家里也能玩的款式。</p>
+                <ul><li>人群要明确，孩子、家长、野餐垫、玩具或客厅场景能强化亲子需求。</li><li>拍室内使用时要让帐篷完整出现，说明它不是只适合户外。</li><li>标题要配带娃、家人宝宝、一家三口、春游这些人群词。</li></ul>
+              </div>
+              <div class="image-grid">
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/6927f3b5000000001e011280" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/6927f3b5000000001e011280.jpg" alt="露营拍摄例图 1">
+              </a>
+              <div class="image-caption"><strong>例图 1</strong><span>孩子和帐篷同框，适合讲带娃露营。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/6927f3b5000000001e011280" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/68ef05b7000000000700a731" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/68ef05b7000000000700a731.jpg" alt="露营拍摄例图 2">
+              </a>
+              <div class="image-caption"><strong>例图 2</strong><span>帐篷内外空间完整，适合讲百元家庭款。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/68ef05b7000000000700a731" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69c3dbba0000000023007bdc" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69c3dbba0000000023007bdc.jpg" alt="露营拍摄例图 3">
+              </a>
+              <div class="image-caption"><strong>例图 3</strong><span>一家人坐在帐篷前，适合讲亲子露营。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69c3dbba0000000023007bdc" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/6937e882000000001d03dd1d" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/6937e882000000001d03dd1d.jpg" alt="露营拍摄例图 4">
+              </a>
+              <div class="image-caption"><strong>例图 4</strong><span>客厅帐篷场景，适合讲家里也能露营。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/6937e882000000001d03dd1d" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/67bc215f000000000903b8bc" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/67bc215f000000000903b8bc.jpg" alt="露营拍摄例图 5">
+              </a>
+              <div class="image-caption"><strong>例图 5</strong><span>儿童春游帐篷画面可爱，适合讲孩子第一顶帐篷。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/67bc215f000000000903b8bc" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            </div>
+            </section>
+
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>徒步轻量 / 高山场景图</h3>
+                <p><b>适合：</b>单人帐、双人登山帐、超轻帐篷、金字塔帐和重装徒步路线内容。</p>
+                <ul><li>尽量用山地、雪线、草甸、湖边这些真实路线场景，不要拍成普通公园帐。</li><li>帐篷要保持主体清楚，远景可以有，但不能小到看不出结构。</li><li>封面文字写净重、单人/双人、门厅、防风防雨或具体路线。</li></ul>
+              </div>
+              <div class="image-grid">
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69ec1e300000000020038683" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69ec1e300000000020038683.jpg" alt="露营拍摄例图 1">
+              </a>
+              <div class="image-caption"><strong>例图 1</strong><span>高山雪线帐篷实景，适合讲重装徒步。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69ec1e300000000020038683" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/68cccb1b000000000b013d29" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/68cccb1b000000000b013d29.jpg" alt="露营拍摄例图 2">
+              </a>
+              <div class="image-caption"><strong>例图 2</strong><span>雪地橙色帐篷实景，适合讲高海拔和防风场景。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/68cccb1b000000000b013d29" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69eb1a610000000023007258" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69eb1a610000000023007258.jpg" alt="露营拍摄例图 3">
+              </a>
+              <div class="image-caption"><strong>例图 3</strong><span>山地草坡帐篷画面明确，适合讲短线徒步露营。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69eb1a610000000023007258" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69c2e54900000000280098b6" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69c2e54900000000280098b6.jpg" alt="露营拍摄例图 4">
+              </a>
+              <div class="image-caption"><strong>例图 4</strong><span>高原路线单人帐实拍，适合讲轻量徒步和山地使用。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69c2e54900000000280098b6" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/68d0efca000000000702a53f" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/68d0efca000000000702a53f.jpg" alt="露营拍摄例图 5">
+              </a>
+              <div class="image-caption"><strong>例图 5</strong><span>山脊线帐篷实景，适合讲防风和山地露营。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/68d0efca000000000702a53f" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            </div>
+            </section>
+
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>睡袋单品 / 蓬松温标图</h3>
+                <p><b>适合：</b>羽绒睡袋、木乃伊睡袋、秋冬睡袋、不同温标睡袋和新品到货款。</p>
+                <ul><li>睡袋要完整展开或立起来，蓬松度和形状要看得清。</li><li>参数只突出一个核心：750蓬、835蓬、10D、90%鸭绒、温标或重量。</li><li>颜色多的款式可以同框展示，适合做选择题和到货通知。</li></ul>
+              </div>
+              <div class="image-grid">
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/695f49bb000000000e00ff6e" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/695f49bb000000000e00ff6e.jpg" alt="露营拍摄例图 1">
+              </a>
+              <div class="image-caption"><strong>例图 1</strong><span>蓝色木乃伊睡袋完整展示，适合讲颜色和蓬松度。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/695f49bb000000000e00ff6e" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/686664fb000000002001a5cc" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/686664fb000000002001a5cc.jpg" alt="露营拍摄例图 2">
+              </a>
+              <div class="image-caption"><strong>例图 2</strong><span>灰底参数海报，适合讲保暖和材质。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/686664fb000000002001a5cc" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69ba8056000000001d01b598" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69ba8056000000001d01b598.jpg" alt="露营拍摄例图 3">
+              </a>
+              <div class="image-caption"><strong>例图 3</strong><span>10D 面料睡袋平铺，适合讲轻量和高蓬松度。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69ba8056000000001d01b598" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69529d83000000001e0074ba" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69529d83000000001e0074ba.jpg" alt="露营拍摄例图 4">
+              </a>
+              <div class="image-caption"><strong>例图 4</strong><span>赤金棕睡袋实拍，适合讲专业户外和颜色质感。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69529d83000000001e0074ba" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69d74ffb000000001a02aa51" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69d74ffb000000001a02aa51.jpg" alt="露营拍摄例图 5">
+              </a>
+              <div class="image-caption"><strong>例图 5</strong><span>多色睡袋同框，适合做颜色选择和到货展示。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69d74ffb000000001a02aa51" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            </div>
+            </section>
+
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>睡袋实钻 / 保暖体验图</h3>
+                <p><b>适合：</b>秋冬睡袋、双人睡袋、加热睡袋、怕冷人群和真实露营睡眠场景。</p>
+                <ul><li>真人钻进睡袋，用户才能判断宽松度、包裹感和室内外使用感。</li><li>帐篷内、雪地、床上或营地夜晚都可以，但要让睡袋成为画面主体。</li><li>文字要接保暖、锁温、柔软、双人同眠或秋冬不挨冻。</li></ul>
+              </div>
+              <div class="image-grid">
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69a1729d000000000e00d848" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69a1729d000000000e00d848.jpg" alt="露营拍摄例图 1">
+              </a>
+              <div class="image-caption"><strong>例图 1</strong><span>帐篷内睡袋实拍，适合讲露营睡眠氛围。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69a1729d000000000e00d848" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/690d48030000000003011175" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/690d48030000000003011175.jpg" alt="露营拍摄例图 2">
+              </a>
+              <div class="image-caption"><strong>例图 2</strong><span>双人睡袋室内实钻，适合讲宽敞和保暖。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/690d48030000000003011175" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/68b6b66f000000001d00c8b5" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/68b6b66f000000001d00c8b5.jpg" alt="露营拍摄例图 3">
+              </a>
+              <div class="image-caption"><strong>例图 3</strong><span>真人躺进睡袋，适合讲舒适和包裹感。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/68b6b66f000000001d00c8b5" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/6951072f000000001e02d541" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/6951072f000000001e02d541.jpg" alt="露营拍摄例图 4">
+              </a>
+              <div class="image-caption"><strong>例图 4</strong><span>雪山背景睡袋体验，适合讲累后休息感。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/6951072f000000001e02d541" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/68e0e61a0000000005013478" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/68e0e61a0000000005013478.jpg" alt="露营拍摄例图 5">
+              </a>
+              <div class="image-caption"><strong>例图 5</strong><span>双人睡袋床上实拍，适合讲秋冬保暖。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/68e0e61a0000000005013478" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            </div>
+            </section>
+
+            <section class="image-section">
+              <div class="image-copy">
+                <h3>收纳便携 / 手拎压缩图</h3>
+                <p><b>适合：</b>压缩睡袋、轻量化睡袋、帐篷收纳包、压缩袋和需要讲体积的商品。</p>
+                <ul><li>用手拎、手掌对比、上称或收纳袋同框，让用户直观看到体积。</li><li>如果写轻量化，最好把重量数字和真人手持一起拍出来。</li><li>收纳图要和展开图搭配使用，避免用户只看到小包不知道展开效果。</li></ul>
+              </div>
+              <div class="image-grid">
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69abd4220000000015030156" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69abd4220000000015030156.jpg" alt="露营拍摄例图 1">
+              </a>
+              <div class="image-caption"><strong>例图 1</strong><span>手掌大小睡袋，适合讲巴掌大和低温能力。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69abd4220000000015030156" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/69b505a30000000023026414" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/69b505a30000000023026414.jpg" alt="露营拍摄例图 2">
+              </a>
+              <div class="image-caption"><strong>例图 2</strong><span>收纳袋白底图，适合讲压缩体积。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/69b505a30000000023026414" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/6970a7c1000000001a02a142" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/6970a7c1000000001a02a142.jpg" alt="露营拍摄例图 3">
+              </a>
+              <div class="image-caption"><strong>例图 3</strong><span>多款收纳方式，适合讲睡袋最轻便的收纳方案。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/6970a7c1000000001a02a142" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/6808929f000000001c01e452" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/6808929f000000001c01e452.jpg" alt="露营拍摄例图 4">
+              </a>
+              <div class="image-caption"><strong>例图 4</strong><span>帐篷收纳袋手拎，适合讲出门携带。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/6808929f000000001c01e452" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+
+
+            <article class="image-card">
+              <a href="https://www.xiaohongshu.com/explore/6954bbe4000000001e03642c" target="_blank" rel="noopener" aria-label="查看原笔记">
+                <img src="outputs/covers/6954bbe4000000001e03642c.jpg" alt="露营拍摄例图 5">
+              </a>
+              <div class="image-caption"><strong>例图 5</strong><span>压缩袋小体积实拍，适合讲 DCF 和防水收纳。</span></div>
+              <a class="source-link" href="https://www.xiaohongshu.com/explore/6954bbe4000000001e03642c" target="_blank" rel="noopener">查看原笔记</a>
+            </article>
+            </div>
+            </section>
+
+      <div class="note">做露营内容时，先用“具体出行场景”建立点击，再用搭建过程、空间结构、防晒防雨、温标参数和补货证据补信任。标题和封面讲同一个利益点，用户才会继续看下去。</div>
+    </section>
+  </main>
+</body>
+</html>
